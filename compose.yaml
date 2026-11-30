@@ -1,0 +1,17 @@
+name: scopus-2026
+services:
+  portal:
+    build:
+      context: ./.scopus/source
+      dockerfile: portal/Dockerfile
+    ports:
+      - "127.0.0.1:${SCOPUS_PORT:-8080}:8080"
+    volumes:
+      - applications:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/api/health', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+volumes:
+  applications:
