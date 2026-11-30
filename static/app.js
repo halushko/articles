@@ -328,8 +328,9 @@ function paperwork(snapshot) {
  return box;
 }
 function execution(snapshot) {
- const box=section(t('work'));
+ const box=section(t(role==='subscriber' && snapshot.inventory?.internet?.state==='active'?'activeService':'work'));
  const order=snapshot.order;
+ box.append(pair(t('plan'),offerName(order)),pair(t('monthly'),money(order.monthlyMinor)),pair(t('ipv4'),t(order.ipv4?(snapshot.inventory?.ipv4?.state||'pending'):'notRequested')));
  box.append(pair(t('readiness'),t(order.workReady?'ready':'planned')));
  if(snapshot.inventory) {
   box.append(pair(t('activationResult'),t(snapshot.inventory.state)),
