@@ -1,0 +1,12 @@
+{
+  "name": "linea-v0-acceptance",
+  "private": true,
+  "scripts": {
+    "test:ui": "node v0_ui_test.cjs",
+    "test:time": "node time_test.mjs",
+    "test:rest": "python3 v0_test.py"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}
