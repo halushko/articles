@@ -1,54 +1,42 @@
-# Scopus 2026 — подключение домашнего интернета
+# Scopus 2026 ISP research baseline v2
 
-## Стенд
+The experiment traces documentation changes into process behavior, implementation and tests, including external failure causes.
 
-Из корня гилки `scopus-2026` выполните `bash prepare.sh`, затем
-`docker compose up -d --build --wait`. Откройте http://localhost:8080.
-Если порт занят, задайте `SCOPUS_PORT` для Compose и укажите тот же
-порт при запуске проверок. Для остановки выполните `docker compose down`.
-Заявки сохраняются в томе SQLite при перезапуске.
+English is the default UI language. Ukrainian is selectable and persisted in the browser.
+The subscriber submits an application, signs its agreement and pays a UAH 300 invoice.
+The employee workspace lists all orders and allows activation only after payment.
+Additional simulation controls produce subscriber refusal, signing-provider failure and bank decline.
+These failures terminate an application. A new application starts a new attempt.
+Provider failure is modeled as a rejected signature with reason provider_unavailable.
+This baseline uses simulated roles without authentication and one container with SQLite persistence.
 
-Скрипт извлекает зафиксированные Git-коммиты из `components.lock`.
-Незакоммиченные правки в worktree не попадут в сборку. Все компоненты
-исполняются в одном контейнере. Кабинет сохраняет ID своих заявок в браузере.
-Оператор видит все заявки. Эти два режима демонстрационные, без авторизации.
-Используйте вымышленные имена и адреса. Порт опубликован на localhost.
+## REST contract
 
-## Сценарии в интерфейсе
+POST /api/applications accepts name and address (1–200 characters), returns 201.
+GET /api/applications lists applications. GET /api/applications/{id} retrieves one.
+POST /api/applications/{id}/signature accepts decision approve or reject.
+POST /api/applications/{id}/payment accepts decision approve or reject.
+Optional reason is confirmed, subscriber_refused, provider_unavailable or bank_declined.
+POST /api/applications/{id}/activate accepts {}.
+GET /api/events returns chronological identifiers, UTC timestamps, application IDs, actions, states and reasons, newest first.
+POST /api/reset requires {"confirm":"RESET"}. It clears data and records a reset event.
 
-1. В кабинете абонента подайте заявку с именем и адресом. Появится договор.
-2. Подпишите договор. Появится счёт на 300 ₴.
-3. Подтвердите оплату. В портале оператора заявка готова к активации.
-4. Нажмите «Активировать услугу». В обеих вкладках статус станет «Услуга активна».
+States follow awaiting_signature → awaiting_payment → ready_to_activate → active.
+Rejected signature leads to signature_refused. Rejected payment leads to payment_declined.
+Invalid transitions return 409. Invalid input returns 400. Missing records return 404.
+Each accepted transition and its event commit atomically. Existing v1 records remain readable.
+Events begin with v2 deployment, without inventing historical events.
 
-Отказ от подписания завершает заявку до выставления счёта. Отклонение оплаты
-завершает заявку после подписания. Активация в обоих случаях недоступна.
-Для повторной попытки создайте новую заявку.
+## Reproduction
 
-## REST API
+From scopus-2026 run bash prepare.sh and docker compose up -d --build --wait.
+Open http://localhost:8080. Source comes from components.lock commits.
+Run python3 .scopus/source/api-tests/rest_test.py and
+npx --yes newman@6.2.3 run .scopus/source/api-tests/scopus.postman_collection.json.
+Docker compose down preserves the data volume.
 
-| Метод и путь | Тело JSON | Результат |
-| --- | --- | --- |
-| GET `/api/health` | — | Доступность стенда |
-| POST `/api/applications` | `{"name":"Иван","address":"ул. Примерная, 1"}` | 201, заявка с договором |
-| GET `/api/applications` | — | Список заявок |
-| GET `/api/applications/{id}` | — | Заявка с договором и счётом |
-| POST `/api/applications/{id}/signature` | `{"decision":"approve"}` или `{"decision":"reject"}` | Подпись или отказ |
-| POST `/api/applications/{id}/payment` | `{"decision":"approve"}` или `{"decision":"reject"}` | Оплата или отклонение |
-| POST `/api/applications/{id}/activate` | `{}` | Активация оплаченной услуги |
+## Progress
 
-Изменения статуса возвращают 200 и обновлённую заявку. Недопустимый
-переход возвращает 409, некорректное тело — 400, неизвестный ID — 404.
-Поле `payment` равно `null` до подписания договора. Сумма счёта указана
-в копейках в поле `amount_minor`.
-
-## Проверки
-
-```bash
-python3 .scopus/source/api-tests/rest_test.py
-npx --yes newman@6.2.3 run .scopus/source/api-tests/scopus.postman_collection.json
-```
-
-Коллекцию можно импортировать в Postman и запустить через Run collection.
-Переменная `baseUrl` по умолчанию указывает на локальный стенд.
-Оба запуска создают собственные заявки.
+Implemented baseline lifecycle, refusal variants, external failure reason, operator activation,
+English/Ukrainian UI, documentation tab, persisted event journal and explicit reset.
+Components live in their designated worktrees and are pinned in the base branch.
