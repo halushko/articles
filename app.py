@@ -10,11 +10,16 @@ from uuid import uuid4
 import billing
 import contracts
 import signing
+import storage
+import v0
 
 DATABASE = Path(os.environ.get("DATABASE", "scopus.sqlite"))
 STATIC = Path(__file__).parent / "static"
 ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
+    "/time.js": ("time.js", "text/javascript; charset=utf-8"),
+    "/i18n.js": ("i18n.js", "text/javascript; charset=utf-8"),
+    "/inter.ttf": ("inter.ttf", "font/ttf"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
     "/style.css": ("style.css", "text/css; charset=utf-8"),
 }
@@ -107,8 +112,20 @@ class Handler(BaseHTTPRequestHandler):
         return data
 
     def route(self, db, path):
-        if path == "/api/version" and self.command == "GET":
-            return 200, json.loads((Path(__file__).parent / "version.json").read_text())
+        if path == "/api/openapi-v0.json" and self.command == "GET":
+            return 200, json.loads(Path(os.environ.get("OPENAPI_FILE", str(Path(__file__).parent / "openapi-v0.json"))).read_text())
+        if path in ("/api/version", "/api/v0/version") and self.command == "GET":
+            version_path = Path(os.environ.get("VERSION_FILE", str(Path(__file__).parent / "version.json")))
+            return 200, json.loads(version_path.read_text())
+        if path.startswith("/api/v0/"):
+            try:
+                return v0.Service(db, self.headers).execute(
+                    self.command, path.removeprefix("/api/v0"),
+                    self.read_json() if self.command == "POST" else None)
+            except v0.Error as error:
+                return_error = APIError(error.status, str(error))
+                return_error.payload = error.payload
+                raise return_error from None
         if path == "/api/health" and self.command == "GET":
             db.execute("SELECT 1 FROM applications LIMIT 1").fetchone()
             return 200, {"status": "ok"}
@@ -147,7 +164,7 @@ class Handler(BaseHTTPRequestHandler):
             with closing(sqlite3.connect(DATABASE)) as db, db:
                 code, payload = self.route(db, path)
         except APIError as error:
-            code, payload = error.code, {"error": str(error)}
+            code, payload = error.code, getattr(error, "payload", {"error": str(error)})
         self.reply(code, "application/json; charset=utf-8", json.dumps(payload, ensure_ascii=False).encode())
 
     do_GET = dispatch
@@ -157,6 +174,7 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     DATABASE.parent.mkdir(parents=True, exist_ok=True)
     with closing(sqlite3.connect(DATABASE)) as db, db:
+        storage.initialize(db)
         db.execute("CREATE TABLE IF NOT EXISTS applications (id TEXT NOT NULL UNIQUE, data TEXT NOT NULL)")
         db.execute("CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY, created_at TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')), application_id TEXT, action TEXT, state TEXT, reason TEXT)")
-    ThreadingHTTPServer((os.environ.get("HOST", "127.0.0.1"), 8080), Handler).serve_forever()
+    ThreadingHTTPServer((os.environ.get("HOST", "127.0.0.1"), int(os.environ.get("PORT", "8080"))), Handler).serve_forever()

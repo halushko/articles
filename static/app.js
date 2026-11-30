@@ -1,281 +1,594 @@
-const saved = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
-let lang = localStorage.getItem('language') === 'uk' ? 'uk' : 'en';
-let view = 'subscriber';
+import {dictionary} from './i18n.js';
+import {kyivISO} from './time.js';
+
+function stored(key, fallback) {
+ try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
+}
+let language = localStorage.getItem('language') === 'uk' ? 'uk' : 'en';
+let role = 'subscriber';
+let operator = 'operator-1';
+let page = 'workspace';
 let selected = null;
-let filter = '';
+let archiveMode = false;
+let archiveSelection = null;
 let busy = false;
-const own = new Set(saved('scopusApplications') || []);
-const settings = saved('scopusSimulation') || {signature:'confirmed', payment:'confirmed'};
-const copy = {
- en: {
- subscriber:'Subscriber', operator:'Operator', docs:'Documentation', lab:'Research Lab',
- title:'Your home, connected.', subtitle:'Home internet with a clear path from application to activation.',
- plan:'Home 100', speed:'100 Mbps', fee:'UAH 300 connection fee', name:'Full name', address:'Service address',
- submit:'Request connection', orders:'Your connections', empty:'No connection requests yet.',
- operatorTitle:'Connection desk', operatorIntro:'Review subscriber requests, check agreements and payments, and activate ready connections.',
- search:'Search subscriber, address or order', all:'All orders', ready:'Ready to activate', active:'Active services',
- attention:'Needs attention', customer:'Subscriber', status:'Status', order:'Order', details:'Connection details',
- select:'Select an order to review its details.', agreement:'Service agreement', invoice:'Connection invoice',
- sign:'Sign agreement', refuse:'Decline agreement', pay:'Pay UAH 300', activate:'Activate connection',
- refresh:'Refresh', pending:'Pending', signed:'Signed', refused:'Refused', paid:'Paid', declined:'Declined',
- waiting:'Waiting for the next step', done:'Your connection is active.', stopped:'This request has ended. Create a new request to try again.',
- labTitle:'Experiment controls', labIntro:'Choose an external outcome, then perform the corresponding action in the subscriber account. The outcome is sent with that REST request.',
- signature:'Signing outcome', payment:'Payment outcome', success:'Successful response', bank:'Bank declines payment',
- provider:'Signing provider unavailable', applied:'Simulation settings apply to the next matching action in this browser.',
- events:'Event evidence', noEvents:'No recorded events.', time:'Time (UTC)', action:'Action', reason:'Reason',
- reset:'Reset test data', confirm:'Type RESET to remove all applications and event evidence', resetHint:'Removes all requests and starts a new event journal.',
- version:'Pinned baseline', source:'Component commits', docsTitle:'Baseline specification', docsIntro:'Rules link the connection process to implementation and repeatable REST checks.',
- flow:'Connection process', application:'Application', signatureStep:'Signature', paymentStep:'Payment', activation:'Activation',
- rule:'Requirement', behavior:'Expected behavior', evidence:'Implementation / verification',
- req1:'A valid name and service address create an application and a pending agreement.',
- req2:'A confirmed signature creates one invoice. Refusal ends the request.',
- req3:'A successful payment makes the connection ready. Bank decline ends the request.',
- req4:'Only a paid connection can be activated by the operator.',
- req5:'Accepted transitions and their event evidence are saved atomically.',
- req6:'External signing failure records provider_unavailable and ends the request.',
- req7:'Reset requires explicit confirmation and records a new reset event.',
- scope:'Current research scope', scopeText:'This baseline provides a reproducible object for documentation experiments. Impact analysis, version comparison and automatic failure explanation are planned research capabilities.',
- awaiting_signature:'Awaiting signature', awaiting_payment:'Awaiting payment', ready_to_activate:'Ready for activation',
- activeState:'Active', signature_refused:'Signature refused', payment_declined:'Payment declined',
- confirmed:'Confirmed', subscriber_refused:'Subscriber refused', bank_declined:'Bank declined', provider_unavailable:'Provider unavailable',
- subscriber_request:'Subscriber request', researcher_reset:'Researcher reset', application_created:'Application created', resetAction:'Data reset',
- },
- uk: {
- subscriber:'Абонент',operator:'Оператор',docs:'Документація',lab:'Дослідницька лабораторія',
- title:'Ваш дім на зв’язку.',subtitle:'Домашній інтернет від заявки до активації.',
- plan:'Домашній 100',speed:'100 Мбіт/с',fee:'Підключення 300 ₴',name:'Повне ім’я',address:'Адреса підключення',
- submit:'Замовити підключення',orders:'Ваші підключення',empty:'Заявок на підключення ще немає.',
- operatorTitle:'Центр підключень',operatorIntro:'Переглядайте заявки, перевіряйте договори й оплату та активуйте готові підключення.',
- search:'Пошук за абонентом, адресою або заявкою',all:'Усі заявки',ready:'Готові до активації',active:'Активні послуги',
- attention:'Потребують уваги',customer:'Абонент',status:'Стан',order:'Заявка',details:'Деталі підключення',
- select:'Оберіть заявку для перегляду.',agreement:'Договір на послугу',invoice:'Рахунок за підключення',
- sign:'Підписати договір',refuse:'Відмовитися від договору',pay:'Сплатити 300 ₴',activate:'Активувати підключення',
- refresh:'Оновити',pending:'Очікується',signed:'Підписано',refused:'Відхилено',paid:'Сплачено',declined:'Відхилено',
- waiting:'Очікується наступний крок',done:'Ваше підключення активне.',stopped:'Цю заявку завершено. Для повторної спроби створіть нову.',
- labTitle:'Керування експериментом',labIntro:'Оберіть зовнішній результат, а потім виконайте відповідну дію в кабінеті абонента. Результат передається з REST-запитом.',
- signature:'Результат підписання',payment:'Результат оплати',success:'Успішна відповідь',bank:'Банк відхиляє оплату',
- provider:'Сервіс підпису недоступний',applied:'Налаштування застосовуються до наступної відповідної дії в цьому браузері.',
- events:'Свідчення подій',noEvents:'Подій ще немає.',time:'Час (UTC)',action:'Дія',reason:'Причина',
- reset:'Скинути тестові дані',confirm:'Введіть RESET для видалення всіх заявок і подій',resetHint:'Видаляє всі заявки та починає новий журнал.',
- version:'Зафіксований еталон',source:'Коміти компонентів',docsTitle:'Специфікація еталона',docsIntro:'Правила пов’язують процес підключення з реалізацією та REST-перевірками.',
- flow:'Процес підключення',application:'Заявка',signatureStep:'Підпис',paymentStep:'Оплата',activation:'Активація',
- rule:'Вимога',behavior:'Очікувана поведінка',evidence:'Реалізація / перевірка',
- req1:'Коректні ім’я та адреса створюють заявку й договір для підписання.',
- req2:'Підтвердження підпису створює один рахунок. Відмова завершує заявку.',
- req3:'Успішна оплата готує підключення до активації. Відмова банку завершує заявку.',
- req4:'Оператор може активувати лише оплачене підключення.',
- req5:'Прийняті переходи та події зберігаються атомарно.',
- req6:'Збій сервісу підпису фіксує provider_unavailable і завершує заявку.',
- req7:'Скидання вимагає підтвердження та створює нову подію.',
- scope:'Поточний обсяг дослідження',scopeText:'Еталон є відтворюваним об’єктом експериментів із документацією. Аналіз впливу, порівняння версій і автоматичне пояснення збоїв заплановано.',
- awaiting_signature:'Очікує підпису',awaiting_payment:'Очікує оплати',ready_to_activate:'Готова до активації',
- activeState:'Активна',signature_refused:'Підпис відхилено',payment_declined:'Оплату відхилено',
- confirmed:'Підтверджено',subscriber_refused:'Абонент відмовився',bank_declined:'Банк відмовив',provider_unavailable:'Сервіс недоступний',
- subscriber_request:'Запит абонента',researcher_reset:'Скидання дослідником',application_created:'Заявку створено',resetAction:'Дані скинуто',
- }
-};
-const t = key => copy[lang][key] || key;
-function node(tag,text='',className='') {
- const element=document.createElement(tag);
- element.textContent=text;
- element.className=className;
+let formErrors = {};
+let archiveSource = null;
+const filters = {search:'', state:'', owner:'', due:''};
+const simulation = stored('lineaSimulation', {
+ network:'gigabit', ipv4:'available', visit:true, estimateDays:3,
+ signature:'confirmed', payment:'confirmed', activation:'confirmed'
+});
+const legacyIds = stored('scopusApplications', []);
+const draft = {name:'', phone:'', email:'', city:'', street:'', building:'', apartment:'',
+ offeringId:'', ipv4:false, desiredDate:''};
+let productCatalog=null;
+const pendingKeys = new Map();
+const revisions = new Map();
+const t = key => dictionary[language][key] || key;
+const money = value => new Intl.NumberFormat(language === 'uk' ? 'uk-UA' : 'en-GB', {
+ style:'currency', currency:'UAH', maximumFractionDigits:0
+}).format(value / 100);
+const datetime = value => value ? new Intl.DateTimeFormat(language === 'uk' ? 'uk-UA' : 'en-GB', {
+ dateStyle:'medium', timeStyle:'short', timeZone:'Europe/Kyiv'
+}).format(new Date(value)) : t('unknown');
+const address = value => typeof value === 'string' ? value : [value.city,value.street,value.building,value.apartment].filter(Boolean).join(', ');
+const terminal = snapshot => ['cancelled','unavailable'].includes(snapshot.application.state) ||
+ ['cancelled','completed'].includes(snapshot.order?.state);
+const effectiveState = snapshot => snapshot.order?.state || snapshot.application.state;
+const offerName = offer => offer ? t(offer.speed === 1000 ? 'internet1000' : 'internet100') + (offer.ipv4 ? ' + IPv4' : '') : '—';
+
+function node(tag, text='', className='') {
+ const element = document.createElement(tag);
+ element.textContent = text;
+ element.className = className;
  return element;
 }
-async function request(path,data) {
- const response=await fetch('/api'+path,data===undefined?{}:{
-  method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)
+function badge(value) { return node('span', t(value), 'status ' + value); }
+function section(title, description) {
+ const box = node('section');
+ if(title) box.append(node('h2', title));
+ if(description) box.append(node('p', description, 'muted'));
+ return box;
+}
+function pair(label, value) {
+ const row = node('div', '', 'pair');
+ row.append(node('span', label, 'muted'), node('strong', value ?? '—'));
+ return row;
+}
+function button(text, action, className='') {
+ const element = node('button', text, className);
+ element.type = 'button';
+ element.onclick = () => run(action);
+ return element;
+}
+function field(key, label, type='text', value='', options={}) {
+ const wrapper = node('label', label, 'field');
+ const input = node('input');
+ input.type = type;
+ input.name = key;
+ input.value = value;
+ if(options.required) input.required = true;
+ if(options.maxLength) input.maxLength = options.maxLength;
+ if(options.autocomplete) input.autocomplete = options.autocomplete;
+ input.setAttribute('aria-label', label);
+ if(formErrors[key]) {
+  input.setAttribute('aria-invalid', 'true');
+  const error = node('small', t(formErrors[key] === 'required' ? 'fieldRequired' : 'invalidField'), 'field-error');
+  error.id = 'error-' + key;
+  input.setAttribute('aria-describedby', error.id);
+  wrapper.append(input, error);
+ } else wrapper.append(input);
+ return {wrapper,input};
+}
+function select(label, options, value, change) {
+ const wrapper = node('label',label,'field');
+ const input = node('select');
+ input.setAttribute('aria-label',label);
+ options.forEach(([key,text]) => { const option=node('option',text);option.value=key;input.append(option); });
+ input.value = value;
+ input.onchange = () => change(input.value);
+ wrapper.append(input);
+ return wrapper;
+}
+async function request(path, data) {
+ const method = data === undefined ? 'GET' : 'POST';
+ const entityPath = path.split('/').slice(0,3).join('/');
+ if(data !== undefined && revisions.has(entityPath)) data={...data,expectedRevision:revisions.get(entityPath)};
+ const fingerprint = path + JSON.stringify(data);
+ if(method === 'POST' && !pendingKeys.has(fingerprint)) pendingKeys.set(fingerprint, crypto.randomUUID());
+ const response = await fetch('/api/v0' + path, {
+  method, headers:{'Content-Type':'application/json', 'X-Demo-Role':role,
+   'X-Demo-Actor':role === 'operator' ? operator : 'demo-subscriber',
+   'X-Client-Source':'UI', 'X-Legacy-Ids':legacyIds.join(','),
+   ...(method === 'POST' ? {'Idempotency-Key':pendingKeys.get(fingerprint)} : {})
+  }, ...(method === 'POST' ? {body:JSON.stringify(data)} : {})
  });
- const result=await response.json();
- if(!response.ok) throw Error(result.error);
+ const result = await response.json();
+ if(!response.ok) {
+  if(result.fields) formErrors = result.fields;
+  const error = new Error(language === 'uk' ? (dictionary.uk[result.code] || t('operationFailed')) : result.error);
+  error.fields = result.fields;
+  if(response.status < 500) pendingKeys.delete(fingerprint);
+  throw error;
+ }
+ pendingKeys.delete(fingerprint);
  return result;
 }
 async function run(action) {
  if(busy) return;
- busy=true;
- document.querySelector('main').inert=true;
- document.querySelector('#language').disabled=true;
- document.querySelector('#message').textContent='';
- document.querySelector('main').setAttribute('aria-busy','true');
- try { await action(); await render(); }
- catch(error) { document.querySelector('#message').textContent=error.message; }
- finally { document.querySelector('main').inert=false; document.querySelector('#language').disabled=false; busy=false; document.querySelector('main').removeAttribute('aria-busy'); }
-}
-function button(label,action,className='') {
- const element=node('button',label,className);
- element.type='button';
- element.onclick=()=>run(action);
- return element;
-}
-function section(title,description) {
- const element=node('section');
- element.append(node('h2',title));
- if(description) element.append(node('p',description,'muted'));
- return element;
-}
-function badge(status) {
- return node('span',t(status==='active'?'activeState':status),'status '+status);
-}
-function process(record) {
- const flow=node('ol','','process');
- const positions={awaiting_signature:1,awaiting_payment:2,ready_to_activate:3,active:4,signature_refused:1,payment_declined:2};
- ['application','signatureStep','paymentStep','activation'].forEach((step,index)=>{
-  const item=node('li',t(step));
-  if(record && index<positions[record.status]) item.className='complete';
-  flow.append(item);
- });
- return flow;
-}
-async function operate(record,action,decision='approve') {
- let reason=decision==='reject'?'subscriber_refused':'confirmed';
- if(decision==='approve' && action!=='activate') reason=settings[action];
- if(reason!=='confirmed') decision='reject';
- await request('/applications/'+record.id+'/'+action,{decision,reason});
-}
-function detail(record,isOperator=false) {
- const box=section(t('details'));
- if(!record) { box.append(node('p',t('select'),'muted'));return box; }
- box.append(badge(record.status),node('h3',record.name),node('p',record.address),node('small',t('order')+' #'+record.id.slice(0,8)),process(record));
- const docs=node('div','','document-grid');
- const agreement=node('div','','document');
- agreement.append(node('strong',t('agreement')),node('small','#'+record.contract.id.slice(0,8)),node('p',t(record.contract.status)));
- const invoice=node('div','','document');
- invoice.append(node('strong',t('invoice')),node('p',record.payment?'UAH '+record.payment.amount_minor/100:'—'),node('small',t(record.payment?.status||'pending')));
- docs.append(agreement,invoice);box.append(docs);
- const actions=node('div','','actions');
- if(!isOperator && record.status==='awaiting_signature') {
-  actions.append(button(t('sign'),()=>operate(record,'signature')),button(t('refuse'),()=>operate(record,'signature','reject'),'secondary'));
+ busy = true;
+ document.querySelector('main').inert = true;
+ document.querySelectorAll('header button, header select').forEach(element => {element.disabled=true;});
+ document.querySelector('#message').textContent = '';
+ try {
+  await action();
+  await render();
+ } catch(error) {
+  if(error.fields) await render();
+  document.querySelector('#message').textContent = dictionary[language][error.message] || error.message || t('operationFailed');
+ } finally {
+  busy=false;
+  document.querySelector('main').inert=false;
+  document.querySelectorAll('header button, header select').forEach(element => {element.disabled=false;});
  }
- if(!isOperator && record.status==='awaiting_payment') actions.append(button(t('pay'),()=>operate(record,'payment')));
- if(isOperator && record.status==='ready_to_activate') actions.append(button(t('activate'),()=>operate(record,'activate')));
- box.append(actions);
- if(record.status==='active') box.append(node('p',t('done'),'notice'));
- else if(['signature_refused','payment_declined'].includes(record.status)) box.append(node('p',t('stopped'),'notice warning'));
- else if(!actions.childElementCount) box.append(node('p',t('waiting'),'muted'));
+}
+function submitForm(form, label, action) {
+ const submit = node('button',label);
+ submit.type = 'submit';
+ form.append(submit);
+ form.onsubmit = event => { event.preventDefault(); run(() => action(Object.fromEntries(new FormData(form)))); };
+}
+function progress(snapshot) {
+ const order = snapshot.order;
+ const current = order ? (order.state === 'completed' ? 4 : snapshot.invoice?.state === 'paid' ? 3 : 2) :
+ ['awaiting_acceptance','awaiting_clarification','in_review','unavailable'].includes(snapshot.application.state) ? 1 : 0;
+ const list = node('ol','','process');
+ ['stageApplication','stageCheck','stageAgreement','stageConnection'].forEach((key,index) => {
+  const item = node('li','','step ' + (index < current ? 'complete' : index === current ? 'current' : ''));
+  item.append(node('span',String(index+1),'step-number'), node('strong',t(key)));
+  const time = index === 0 ? snapshot.application.createdAt : index === 1 ? snapshot.qualification?.checkedAt :
+   index === 2 ? snapshot.agreement?.signedAt : snapshot.inventory?.internet?.activatedAt;
+  if(time) item.append(node('small',datetime(time)));
+  list.append(item);
+ });
+ return list;
+}
+function download(value, name) {
+ const url = URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));
+ const link = document.createElement('a');link.href=url;link.download=name+'.json';link.click();
+ setTimeout(() => URL.revokeObjectURL(url),1000);
+}
+function buildHeader() {
+ const tabs = document.querySelector('#tabs');
+ tabs.replaceChildren();
+ for(const key of ['subscriber','operator']) {
+  const tab = button(t(key), async () => { role=key;page='workspace';selected=null;archiveSelection=null; });
+  tab.setAttribute('aria-current', role === key && page === 'workspace' ? 'page' : 'false');
+  tabs.append(tab);
+ }
+ const identity = document.querySelector('#identity');
+ identity.replaceChildren();
+ if(role === 'operator') {
+  identity.append(select(t('identity'),[['operator-1',t('operator1')],['operator-2',t('operator2')]],operator,value => run(async()=>{operator=value;})));
+ } else identity.append(node('span',t('subscriberIdentity'),'identity-label'));
+ const auxiliary = document.querySelector('#auxiliary');
+ auxiliary.replaceChildren(button(t('docs'),async()=>{page=page==='docs'?'workspace':'docs';},'text-button'));
+ document.querySelector('#language').value=language;
+ document.documentElement.lang=language;
+}
+function newApplication(content) {
+ const hero=node('div','','hero');
+ hero.append(node('div','ЛІНІЯ · '+t('newRequest'),'eyebrow'),node('h1',t('heading')),node('p',t('intro')));
+ content.append(hero);
+ const form=node('form','','application-form');
+ form.noValidate=true;
+ const columns=node('div','','application-layout');
+ const fields=node('div','','form-sections');
+ const addressBox=section(t('address'));
+ addressBox.append(select(t('sample'),[['',t('custom')],['gigabit',t('gigabit')],['hundred',t('hundred')],['none',t('noCoverage')]],'',value => {
+  if(!value)return;
+  Object.assign(draft,{city:'Kyiv',street:value==='gigabit'?'Svitla':value==='hundred'?'Sadova':'Lisova',building:'12',apartment:''});
+  simulation.network=value;saveSimulation();run(async()=>{});
+ }));
+ const addressGrid=node('div','','fields-grid');
+ for(const key of ['city','street','building','apartment']) {
+  const {wrapper,input}=field('address.'+key,t(key),'text',draft[key],{required:key!=='apartment',maxLength:200});
+  input.oninput=()=>{draft[key]=input.value;};
+  addressGrid.append(wrapper);
+ }
+ addressBox.append(addressGrid);fields.append(addressBox);
+ const tariffs=section(t('tariff'));
+ const tariffGrid=node('div','','tariff-grid');
+ for(const offering of productCatalog.base) {
+  const speed=offering.speed;
+  const choice=node('label','','tariff '+(draft.offeringId==='internet-'+speed?'chosen':''));
+  const radio=node('input');radio.type='radio';radio.name='offeringId';radio.value='internet-'+speed;radio.checked=draft.offeringId===radio.value;
+  radio.onchange=()=>{draft.offeringId=radio.value;run(async()=>{});};
+  choice.append(radio,node('strong',t('internet'+speed)),node('p',t('upTo')+' '+speed+' '+t('mbps')),node('b',money(offering.monthlyMinor)+' '+t('month')));
+  tariffGrid.append(choice);
+ }
+ tariffs.append(tariffGrid);
+ if(formErrors.offeringId)tariffs.append(node('small',t('choosePlan'),'field-error'));
+ tariffs.append(node('h3',t('extras')));
+ const option=node('label','','option-row');
+ const checkbox=node('input');checkbox.type='checkbox';checkbox.name='ipv4';checkbox.checked=draft.ipv4;
+ checkbox.onchange=()=>{draft.ipv4=checkbox.checked;run(async()=>{});};
+ const info=node('span');info.append(node('strong',t('ipv4')),node('small',t('ipv4Description')));
+ option.append(checkbox,info,node('b','+'+money(productCatalog.options[0].monthlyMinor)+' '+t('month')));tariffs.append(option);fields.append(tariffs);
+ const contactBox=section(t('contacts'));
+ const grid=node('div','','fields-grid');
+ for(const [key,type] of [['name','text'],['phone','tel'],['email','email']]) {
+  const {wrapper,input}=field(key,t(key),type,draft[key],{required:key!=='email',maxLength:200,autocomplete:key});
+  input.oninput=()=>{draft[key]=input.value;};grid.append(wrapper);
+ }
+ contactBox.append(grid);
+ const dateField=field('desiredDate',t('desiredDate'),'date',draft.desiredDate);
+ dateField.input.oninput=()=>{draft.desiredDate=dateField.input.value;};
+ contactBox.append(dateField.wrapper,node('small',t('dateHint')));fields.append(contactBox);
+ const summary=section(t('summary'));summary.classList.add('summary');
+ const total=draft.offeringId ? productCatalog.base.find(offering=>offering.id===draft.offeringId).monthlyMinor+(draft.ipv4?productCatalog.options[0].monthlyMinor:0) : null;
+ summary.append(pair(t('plan'),draft.offeringId?t(draft.offeringId==='internet-100'?'internet100':'internet1000'):'—'),
+ pair(t('ipv4'),draft.ipv4?'+'+money(productCatalog.options[0].monthlyMinor):t('notRequested')),pair(t('connection'),t('free')));
+ const totalRow=pair(t('monthly'),total===null?'—':money(total));totalRow.classList.add('total');summary.append(totalRow,node('p',t('firstMonth'),'muted'));
+ if(archiveSource)summary.append(node('small',t('source')+' #'+archiveSource.slice(0,8)));
+ submitForm(form,t('submit'),async()=>{
+  formErrors={};
+  for(const key of ['name','phone','city','street','building']) {
+   if(!draft[key].trim())formErrors[['city','street','building'].includes(key)?'address.'+key:key]='required';
+  }
+  if(!draft.offeringId)formErrors.offeringId='required';
+  if(Object.keys(formErrors).length) {
+   const error=new Error(t('validation'));error.fields=formErrors;throw error;
+  }
+  const created=await request('/applications',{
+   name:draft.name,phone:draft.phone,email:draft.email,desiredDate:draft.desiredDate,
+   address:Object.fromEntries(['city','street','building','apartment'].map(key=>[key,draft[key]])),
+   offeringId:draft.offeringId,ipv4:draft.ipv4,sourceLegacyId:archiveSource
+  });
+  selected=created.id;archiveMode=false;archiveSource=null;
+ });
+ const submit=form.lastElementChild;summary.append(submit);
+ columns.append(fields,summary);form.append(columns);content.append(form);
+}
+function tabsForArchive(content) {
+ const bar=node('div','','section-heading');
+ bar.append(button(t('current'),async()=>{archiveMode=false;selected=null;},archiveMode?'secondary':''),
+  button(t('archive'),async()=>{archiveMode=true;selected=null;},archiveMode?'':'secondary'),
+  button(t('refresh'),async()=>{},'secondary'));
+ content.append(bar);
+}
+function notesAndHistory(snapshot,box) {
+ const history=section(t('publicHistory'));
+ if(!snapshot.events.length)history.append(node('p',t('noEvents'),'muted'));
+ const labels={submitted:'submitted_event',ready:'ready_event',activate:'activate_event',cancel:'cancel_event',clarification:'clarification_event','clarification-response':'clarification_response','accept-terms':'accept_terms'};
+ for(const event of snapshot.events) {
+  const row=node('div','','event');
+  row.append(node('strong',t(labels[event.action]||event.action)),node('small',datetime(event.createdAt)+' · '+event.actorId),
+   node('p',t(event.reason)));
+  if(event.simulation)row.append(node('small',t('network')+' · '+t(event.simulation.network)+' · IPv4 '+t(event.simulation.ipv4)));
+  history.append(row);
+ }
+ box.append(history);
+ if(role==='operator') {
+  const notes=section(t('internalNotes'));
+  for(const note of snapshot.notes||[])notes.append(node('p',note.text),node('small',datetime(note.createdAt)+' · '+note.actorId));
+  if(!snapshot.notes?.length)notes.append(node('p',t('noNotes'),'muted'));
+  const form=node('form');
+  const {wrapper,input}=field('text',t('note'),'text','',{required:true,maxLength:2000});
+  notes.append(form);form.append(wrapper);
+  submitForm(form,t('addNote'),data=>request('/applications/'+snapshot.application.id+'/notes',data));
+  box.append(notes);
+ }
+}
+function timing(snapshot) {
+ const box=section(t('schedule'));
+ box.append(pair(t('desired'),snapshot.application.desiredDate || '—'),
+  pair(t('estimate'),snapshot.qualification?.technical.estimatedDate || '—'),
+  pair(t('agreed'),snapshot.appointment?datetime(snapshot.appointment.start)+' – '+datetime(snapshot.appointment.end):t('notAgreed')));
+ if(snapshot.appointment?.overdue)box.append(node('p',t('overdue'),'warning-text'));
+ for(const previous of snapshot.appointment?.history||[])box.append(node('small',datetime(previous.start)+' → '+datetime(previous.end)+' · '+previous.reason));
+ if(role==='operator' && snapshot.order && !terminal(snapshot)) {
+  box.append(node('small',t('scheduleHint')));
+  const form=node('form','','fields-grid');
+  for(const [key,label] of [['start','start'],['end','end']])form.append(field(key,t(label),'datetime-local','',{required:true}).wrapper);
+  form.append(field('reason',t('changeReason'),'text','',{required:true,maxLength:1000}).wrapper);
+  submitForm(form,t('saveSchedule'),data=>request('/orders/'+snapshot.order.id+'/appointment',{
+   ...data,start:kyivISO(data.start),end:kyivISO(data.end)
+  }));
+  box.append(form);
+ }
  return box;
 }
+function paperwork(snapshot) {
+ const box=section(t('paperwork'));
+ const grid=node('div','','document-grid');
+ const agreement=section(t('agreement'));
+ agreement.append(badge(snapshot.agreement?.state||'pending'));
+ if(snapshot.agreement)agreement.append(node('small','#'+snapshot.agreement.id.slice(0,8)));
+ const invoice=section(t('invoice'));
+ invoice.append(badge(snapshot.invoice?.state||'pending'),node('p',snapshot.invoice?money(snapshot.invoice.amountMinor):'—','price'));
+ if(snapshot.invoice)invoice.append(node('small','#'+snapshot.invoice.id.slice(0,8)));
+ if(role==='subscriber' && !terminal(snapshot)) {
+  if(snapshot.agreement?.state==='pending') {
+   agreement.append(node('small',t('demo'),'demo-label'),button(t('sign'),()=>request('/agreements/'+snapshot.agreement.id+'/signature',{outcome:simulation.signature})),
+    button(t('refuse'),()=>request('/agreements/'+snapshot.agreement.id+'/signature',{outcome:'refused'}),'secondary'));
+  }
+  if(snapshot.invoice?.state==='unpaid') {
+   invoice.append(node('small',t('demo'),'demo-label'),button(t('pay'),()=>request('/invoices/'+snapshot.invoice.id+'/payment-attempts',{outcome:simulation.payment})),
+    button(t('declinePayment'),()=>request('/invoices/'+snapshot.invoice.id+'/payment-attempts',{outcome:'bank_declined'}),'secondary'));
+  }
+ }
+ grid.append(agreement,invoice);box.append(grid);
+ const lastPayment=snapshot.attempts.find(attempt=>attempt.kind==='paymentAttempt');
+ const lastSignature=snapshot.attempts.find(attempt=>attempt.kind==='signingAttempt');
+ if(lastPayment && lastPayment.state!=='succeeded')box.append(node('p',t('paymentFailed'),'notice warning'));
+ if(lastSignature?.state==='failed')box.append(node('p',t('signatureFailed'),'notice warning'));
+ for(const attempt of snapshot.attempts)box.append(node('small',datetime(attempt.createdAt)+' · '+t(attempt.kind==='paymentAttempt'?'payment':'signature')+' · '+t(attempt.state)+' · '+t(attempt.reason)));
+ return box;
+}
+function execution(snapshot) {
+ const box=section(t('work'));
+ const order=snapshot.order;
+ box.append(pair(t('readiness'),t(order.workReady?'ready':'planned')));
+ if(snapshot.inventory) {
+  box.append(pair(t('activationResult'),t(snapshot.inventory.state)),
+   pair(t('technical'),t(snapshot.inventory.internet?.state||'pending')),
+   pair(t('actualDate'),datetime(snapshot.inventory.internet?.activatedAt)));
+  if(order.ipv4)box.append(pair(t('ipv4'),t(snapshot.inventory.ipv4?.state||'pending')),
+   pair(t('allocated'),snapshot.inventory.ipv4?.address||t('notAllocated')));
+  if(snapshot.inventory.state!=='active')box.append(node('p',t(snapshot.inventory.reason),'notice warning'));
+ }
+ if(role==='operator' && !terminal(snapshot)) {
+  const actions=node('div','','actions');
+  if(!order.workReady && snapshot.appointment)actions.append(button(t('markReady'),()=>request('/orders/'+order.id+'/ready',{})));
+  if(order.workReady && snapshot.agreement?.state==='signed' && snapshot.invoice?.state==='paid')actions.append(button(t('activate'),()=>request('/orders/'+order.id+'/activate',{outcome:simulation.activation})));
+  box.append(actions);
+ }
+ return box;
+}
+function applicationDetail(snapshot) {
+ const app=snapshot.application;
+ const wrapper=node('div','','detail-stack');
+ if(role==='operator')wrapper.append(button('← '+t('back'),async()=>{selected=null;},'text-button mobile-back'));
+ const heading=section();
+ const header=node('div','','section-heading');
+ header.append(node('h2',app.number),badge(effectiveState(snapshot)));
+ heading.append(header,node('h3',app.name),node('p',address(app.address)),node('small',app.phone+(app.email?' · '+app.email:'')));
+ if(role==='operator')heading.append(pair(t('assigned'),app.assignedTo?t(app.assignedTo==='operator-1'?'operator1':'operator2'):t('unassigned')));
+ heading.append(progress(snapshot));
+ const actions=node('div','','actions');
+ if(role==='operator' && !snapshot.order && !terminal(snapshot)) {
+  actions.append(button(t('take'),()=>request('/applications/'+app.id+'/claim',{}),'secondary'));
+  if(['in_review','awaiting_acceptance'].includes(app.state)) {
+   actions.append(button(t('check'),()=>request('/applications/'+app.id+'/qualifications',{simulation:{
+    network:simulation.network,ipv4:simulation.ipv4,visit:simulation.visit,estimateDays:Number(simulation.estimateDays)
+   }})));
+   actions.append(button(t('requestClarification'),async()=>{
+    const message=prompt(t('message'));if(message?.trim())await request('/applications/'+app.id+'/clarification',{message});
+   },'secondary'));
+  }
+ }
+ if(!terminal(snapshot) && (!snapshot.order || snapshot.invoice?.state!=='paid'))actions.append(button(t('cancel'),async()=>{
+  const reason=prompt(t('cancelReason'));if(reason?.trim())await request(snapshot.order?'/orders/'+snapshot.order.id+'/cancel':'/applications/'+app.id+'/cancel',{reason});
+ },'text-button danger'));
+ heading.append(actions);wrapper.append(heading);
+ if(app.state==='submitted'||app.state==='in_review')wrapper.append(section(t('next'),t('waitingOperator')));
+ if(app.state==='awaiting_clarification') {
+  const clarify=section(t('clarification'),app.clarification);
+  if(role==='subscriber') {
+   const form=node('form');
+   form.append(field('message',t('response'),'text','',{required:true}).wrapper);
+   for(const key of ['city','street','building','apartment'])form.append(field(key,t(key),'text',app.address[key]||'',{required:key!=='apartment',maxLength:200}).wrapper);
+   submitForm(form,t('clarify'),data=>request('/applications/'+app.id+'/clarification-response',{
+    message:data.message,address:Object.fromEntries(['city','street','building','apartment'].map(key=>[key,data[key]]))
+   }));
+   clarify.append(form);
+  }
+  wrapper.append(clarify);
+ }
+ if(snapshot.qualification) {
+  const q=snapshot.qualification;
+  const box=section(t('qualification'));
+  box.append(badge(q.state),pair(t('commercial'),t(q.commercial.state)),
+   pair(t('address'),t(q.technical.address==='found'?'addressFound':'needs_clarification')),
+   pair(t('technical'),q.technical.maxSpeed?q.technical.maxSpeed+' '+t('mbps'):'—'),
+   pair(t('pool'),t(q.technical.ipv4)),pair(t('visit'),t(q.technical.visitRequired?'yes':'no')),
+   pair(t('requested'),offerName(app.requested)));
+  if(q.proposal)box.append(pair(t('proposed'),offerName(q.proposal)+' · '+money(q.proposal.monthlyMinor)+t('month')));
+  if(['unqualified','error'].includes(q.state))box.append(node('p',t(q.reason),'notice warning'));
+  if(app.state==='awaiting_acceptance' && role==='subscriber')box.append(node('p',t('reviewTerms')),
+   button(t('confirmTerms'),()=>request('/applications/'+app.id+'/accept-terms',{offerRevision:app.offerRevision})));
+  wrapper.append(box);
+ }
+ wrapper.append(timing(snapshot));
+ if(snapshot.order)wrapper.append(paperwork(snapshot),execution(snapshot));
+ notesAndHistory(snapshot,wrapper);
+ return wrapper;
+}
 function subscriber(records,content) {
- const hero=node('div','','hero');
- hero.append(node('div','SCOPUS · HOME INTERNET','eyebrow'),node('h1',t('title')),node('p',t('subtitle')));
- content.append(hero);
- const formBox=section(t('plan'),t('speed')+' · '+t('fee'));
- const form=node('form');
- ['name','address'].forEach(key=>{
-  const label=node('label',t(key));
-  const input=node('input');input.name=key;input.required=true;input.maxLength=200;
-  input.autocomplete=key==='name'?'name':'street-address';
-  label.append(input);form.append(label);
- });
- const submit=node('button',t('submit'));submit.type='submit';form.append(submit);
- form.onsubmit=event=>{event.preventDefault();const data=Object.fromEntries(new FormData(form));run(async()=>{
-  const record=await request('/applications',data);own.add(record.id);
-  localStorage.setItem('scopusApplications',JSON.stringify([...own]));
- });};
- formBox.append(form);content.append(formBox);
- const title=node('div','','section-heading');title.append(node('h2',t('orders')),button(t('refresh'),async()=>{},'secondary'));content.append(title);
- const visible=records.filter(record=>own.has(record.id));
- if(!visible.length)content.append(node('p',t('empty'),'empty'));
- visible.forEach(record=>content.append(detail(record)));
+ tabsForArchive(content);
+ if(archiveMode)return;
+ if(!selected)newApplication(content);
+ const title=node('div','','section-heading');title.append(node('h2',t('myRequests')));
+ if(selected)title.append(button(t('newRequest'),async()=>{selected=null;},'secondary'));
+ content.append(title);
+ if(selected) {
+  const snapshot=records.find(record=>record.application.id===selected);
+  if(snapshot)content.append(applicationDetail(snapshot));
+ } else {
+  if(!records.length)content.append(node('p',t('emptyHint'),'empty'));
+  for(const snapshot of records) {
+   const item=section();
+   const head=node('div','','section-heading');
+   head.append(node('h3',snapshot.application.number),badge(effectiveState(snapshot)));
+   item.append(head,node('p',offerName(snapshot.order||snapshot.application.requested)),node('p',address(snapshot.application.address),'muted'),
+    button(t('details'),async()=>{selected=snapshot.application.id;},'secondary'));
+   content.append(item);
+  }
+ }
 }
-function operator(records,content) {
- content.append(node('h1',t('operatorTitle')),node('p',t('operatorIntro'),'muted'));
- const metrics=node('div','','metrics');
- for(const [label,count] of [
-  ['all',records.length],['ready',records.filter(r=>r.status==='ready_to_activate').length],
-  ['active',records.filter(r=>r.status==='active').length],
-  ['attention',records.filter(r=>['signature_refused','payment_declined'].includes(r.status)).length]
- ]) { const metric=node('div','','metric');metric.append(node('strong',String(count)),node('span',t(label)));metrics.append(metric); }
- content.append(metrics);
- const layout=node('div','','workspace');
- const queue=section(t('all'));
- const search=node('input');search.type='search';search.placeholder=t('search');search.value=filter;search.setAttribute('aria-label',t('search'));
- const list=node('div','','order-list');
- const draw=()=>{
+function matches(snapshot) {
+ const app=snapshot.application;
+ const state=effectiveState(snapshot);
+ const haystack=(app.number+' '+app.phone+' '+address(app.address)+' '+app.name).toLowerCase();
+ return haystack.includes(filters.search.toLowerCase()) && (!filters.state||state===filters.state) &&
+ (!filters.owner||(filters.owner==='unassigned'?!app.assignedTo:app.assignedTo===filters.owner)) &&
+ (!filters.due||(filters.due==='overdue'?snapshot.appointment?.overdue:!snapshot.appointment));
+}
+function operatorView(records,content) {
+ content.append(node('h1',t('queueTitle')),node('p',t('queueIntro'),'muted'));
+ tabsForArchive(content);
+ if(archiveMode)return;
+ const layout=node('div','','operator-layout '+(selected?'has-selection':''));
+ const queue=section();
+ const toolbar=node('div','','queue-filters');
+ const search=field('search',t('search'),'search',filters.search);
+ search.input.oninput=()=>{filters.search=search.input.value;drawRows();};
+ toolbar.append(search.wrapper);
+ toolbar.append(select(t('status'),[['',t('allStates')],...['submitted','in_review','awaiting_clarification','awaiting_acceptance','acknowledged','in_progress','partial','blocked','completed','cancelled','unavailable'].map(key=>[key,t(key)])],filters.state,value=>{filters.state=value;drawRows();}),
+ select(t('assigned'),[['',t('allOwners')],['unassigned',t('unassigned')],['operator-1',t('operator1')],['operator-2',t('operator2')]],filters.owner,value=>{filters.owner=value;drawRows();}),
+ select(t('due'),[['',t('allDates')],['overdue',t('overdue')],['unagreed',t('notAgreed')]],filters.due,value=>{filters.due=value;drawRows();}));
+ queue.append(toolbar);
+ const scroll=node('div','','table-scroll');
+ const table=node('table','','queue-table');
+ const thead=node('thead');const head=node('tr');
+ ['orderNumber','customer','services','status','due','assigned'].forEach(key=>head.append(node('th',t(key))));
+ thead.append(head);table.append(thead);
+ const body=node('tbody');table.append(body);scroll.append(table);queue.append(scroll);
+ function drawRows() {
+  body.replaceChildren();
+  for(const snapshot of records.filter(matches)) {
+   const app=snapshot.application;
+   const row=node('tr','','queue-row '+(selected===app.id?'selected':''));
+   const first=node('td');first.append(button(app.number,async()=>{selected=app.id;},'text-button'));
+   const subscriber=node('td');subscriber.append(node('strong',app.name),node('small',address(app.address)),node('small',app.phone));
+   const state=node('td');state.append(badge(effectiveState(snapshot)));
+   const due=node('td',snapshot.appointment?datetime(snapshot.appointment.end):t('notAgreed'));
+   if(snapshot.appointment?.overdue)due.append(node('strong',t('overdue'),'warning-text'));
+   row.append(first,subscriber,node('td',offerName(snapshot.order||app.requested)),state,due,
+    node('td',app.assignedTo?t(app.assignedTo==='operator-1'?'operator1':'operator2'):t('unassigned')));
+   body.append(row);
+  }
+  if(!body.childElementCount) { const row=node('tr');const cell=node('td',t('empty'),'empty');cell.colSpan=6;row.append(cell);body.append(row); }
+ }
+ drawRows();
+ if(selected) {
+  queue.classList.add('compact-queue');
+  const detail=records.find(record=>record.application.id===selected);
+  layout.append(queue,detail?applicationDetail(detail):section(t('selectOrder'),t('selectHint')));
+ } else layout.append(queue);
+ content.append(layout);
+}
+function archiveView(records,content) {
+ const box=section(t('archive'),t('legacyHint'));
+ const search=field('archive-search',t('search'),'search','');
+ const stateFilter=select(t('status'),[['',t('allStates')],...new Set(records.map(record=>record.record.status))].map((item,index)=>index===0?item:[item,t(item)]),'',()=>draw());
+ const list=node('div');
+ let query='';
+ search.input.oninput=()=>{query=search.input.value;draw();};
+ box.append(search.wrapper,stateFilter,list);
+ function draw() {
   list.replaceChildren();
-  const visible=records.filter(r=>(r.name+' '+r.address+' '+r.id).toLowerCase().includes(filter.toLowerCase()));
-  if(!visible.length)list.append(node('p',t('empty'),'empty'));
-  visible.forEach(record=>{
-   const item=button('',async()=>{selected=record.id;},'order-row '+(selected===record.id?'selected':''));
-   item.append(node('strong',record.name),node('span',record.address,'muted'),badge(record.status),node('small','#'+record.id.slice(0,8)));
-   list.append(item);
-  });
- };
- search.oninput=()=>{filter=search.value;draw();};
- draw();queue.append(search,list,button(t('refresh'),async()=>{},'secondary'));
- layout.append(queue,detail(records.find(r=>r.id===selected),true));content.append(layout);
+  const selectedState=stateFilter.querySelector('select').value;
+  for(const item of records.filter(item=>(!selectedState||item.record.status===selectedState) &&
+   (item.record.id+' '+item.record.name+' '+item.record.address).toLowerCase().includes(query.toLowerCase()))) {
+   const record=item.record;
+   const row=node('article','','archive-row');
+   row.append(node('strong','#'+record.id.slice(0,8)+' · '+record.name),node('p',record.address),badge(record.status),
+    node('small',t('legacy')+' · '+item.modelVersion));
+   const actions=node('div','','actions');
+   actions.append(button(t('details'),async()=>{archiveSelection=record.id;},'secondary'),button(t('export'),async()=>download(item,'legacy-'+record.id),'secondary'));
+   if(role==='subscriber')actions.append(button(t('useLegacy'),async()=>{
+    archiveSource=record.id;draft.name=record.name;draft.street=record.address;draft.city='';draft.building='';
+    draft.phone='';draft.email='';draft.offeringId='';draft.ipv4=false;draft.desiredDate='';
+    selected=null;archiveMode=false;formErrors={};
+   }));
+   row.append(actions);list.append(row);
+   if(archiveSelection===record.id) {
+    const details=section(t('details'));
+    details.append(pair(t('agreement'),t(record.contract?.status||'unknown')),
+     pair(t('invoice'),record.payment?money(record.payment.amount_minor)+' · '+t(record.payment.status):'—'),
+     pair(t('phone'),t('unknown')),pair(t('desired'),t('unknown')));
+    for(const event of item.events)details.append(node('p',datetime(event.createdAt)+' · '+t(event.action)+' · '+t(event.reason)));
+    row.append(details);
+   }
+  }
+  if(!list.childElementCount)list.append(node('p',t('empty'),'empty'));
+ }
+ draw();content.append(box);
 }
-function documentation(content) {
- content.append(node('h1',t('docsTitle')),node('p',t('docsIntro'),'muted'));
- const model=section(t('flow'));model.append(process());content.append(model);
- const rules=section(t('rule'));
- const table=node('table');const head=node('tr');
- ['rule','behavior','evidence'].forEach(key=>head.append(node('th',t(key))));table.append(head);
- const links=[
- 'portal/app.py:create · contracts.issue · test_invalid_input_and_list',
- 'portal/app.py:transition · signing.resolve · test_signature_refused',
- 'billing.resolve · test_payment_declined',
- 'portal/app.py:transition · test_activation',
- 'portal/app.py:event · test_external_failure_and_events',
- 'signing.resolve · test_external_failure_and_events',
- 'portal/app.py:route · reset Postman folder'
+function saveSimulation() { localStorage.setItem('lineaSimulation',JSON.stringify(simulation)); }
+function simulationPanel() {
+ const details=node('details','','simulation-panel');
+ details.open=stored('lineaSimulationOpen',false);
+ details.ontoggle=()=>localStorage.setItem('lineaSimulationOpen',JSON.stringify(details.open));
+ details.append(node('summary',t('simulation')+' · '+t('demo')),node('p',t('simulationHint'),'muted'));
+ const grid=node('div','','simulation-grid');
+ const config=[
+ ['network','network',[['gigabit','gigabit'],['hundred','hundred'],['none','noCoverage'],['clarify','clarifyAddress'],['unavailable','providerDown']]],
+ ['ipv4','ipv4Pool',[['available','available'],['exhausted','exhausted']]],
+ ['signature','signingOutcome',[['confirmed','confirmed'],['provider_unavailable','providerDown']]],
+ ['payment','paymentOutcome',[['confirmed','confirmed'],['bank_declined','bank_declined'],['provider_unavailable','providerDown']]],
+ ['activation','activationOutcome',[['confirmed','confirmed'],['network_failed','network_failed'],['ipv4_failed','ipv4_failed'],['pool_exhausted','pool_exhausted']]],
  ];
- links.forEach((link,i)=>{const row=node('tr');row.append(node('td','REQ-00'+(i+1)),node('td',t('req'+(i+1))),node('td',link));table.append(row);});
- const scroll=node('div','','table-scroll');scroll.append(table);rules.append(scroll);content.append(rules);
+ for(const [key,label,options] of config)grid.append(select(t(label),options.map(([value,text])=>[value,t(text)]),simulation[key],value=>{simulation[key]=value;saveSimulation();}));
+ const days=field('estimateDays',t('estimateDays'),'number',simulation.estimateDays);days.input.min='1';days.input.max='60';
+ days.input.onchange=()=>{simulation.estimateDays=Number(days.input.value);saveSimulation();};grid.append(days.wrapper);
+ const visit=node('label','','checkbox-label');const check=node('input');check.type='checkbox';check.checked=simulation.visit;
+ check.onchange=()=>{simulation.visit=check.checked;saveSimulation();};visit.append(check,node('span',t('visitRequired')));grid.append(visit);
+ details.append(grid);
+ if(role==='operator') {
+  const reset=section(t('reset'),t('resetHint'));
+  const archive=node('label','','checkbox-label');const box=node('input');box.type='checkbox';archive.append(box,node('span',t('includeArchive')));
+  reset.append(archive,button(t('reset'),async()=>{
+   if(prompt(t('resetConfirm'))!=='RESET')return;
+   let archiveConfirm;
+   if(box.checked){archiveConfirm=prompt(t('archiveConfirm'));if(archiveConfirm!=='DELETE ARCHIVE')return;}
+   await request('/reset',{scope:box.checked?'all':'v0',confirm:'RESET',archiveConfirm});
+   selected=null;archiveSelection=null;
+  },'danger secondary'));
+  details.append(reset);
+ }
+ return details;
 }
-function simulationSelect(key,options) {
- const label=node('label',t(key));
- const select=node('select');
- select.setAttribute('aria-label',t(key));
- options.forEach(([value,text])=>{const option=node('option',t(text));option.value=value;select.append(option);});
- select.value=settings[key];
- select.onchange=()=>{settings[key]=select.value;localStorage.setItem('scopusSimulation',JSON.stringify(settings));};
- label.append(select);return label;
-}
-async function laboratory(content) {
- content.append(node('h1',t('labTitle')),node('p',t('labIntro'),'muted'));
- const controls=section(t('lab'));const fields=node('div','','document-grid');
- fields.append(simulationSelect('signature',[['confirmed','success'],['provider_unavailable','provider']]),
-  simulationSelect('payment',[['confirmed','success'],['bank_declined','bank']]));
- controls.append(fields,node('p',t('applied'),'notice'));content.append(controls);
- const version=await request('/version');
- const baseline=section(t('version'));baseline.append(node('p',version.baseline),node('h3',t('source')));
- for(const [component,sha] of Object.entries(version.components)) baseline.append(node('p',component+' · '+sha,'commit'));
+async function docs(content) {
+ content.append(node('h1',t('docsTitle')),node('p',t('docsIntro'),'muted'));
+ const rules=section();
+ for(let index=1;index<=8;index++) {
+  const rule=node('article','','rule');
+  rule.append(node('strong','LIN-00'+index),node('p',t('rule'+index)));rules.append(rule);
+ }
+ content.append(rules,section(t('scope'),t('scopeText')));
+ const api=section(t('api'));
+ const link=node('a','OpenAPI JSON');link.href='/api/openapi-v0.json';link.target='_blank';api.append(link);
+ content.append(api);
+ const version=await fetch('/api/version').then(response=>response.json());
+ const baseline=section(t('pinned'));baseline.append(node('p',version.baseline));
+ for(const [component,sha] of Object.entries(version.components))baseline.append(node('p',component+' · '+sha,'commit'));
  content.append(baseline);
- const journal=section(t('events'));journal.append(button(t('refresh'),async()=>{},'secondary'));
- const events=await request('/events');
- const scroll=node('div','','table-scroll');const table=node('table');const head=node('tr');
- ['time','order','action','status','reason'].forEach(key=>head.append(node('th',t(key))));table.append(head);
- events.forEach(event=>{
-  const row=node('tr');
-  const action=event.action==='signature'?'signatureStep':event.action==='payment'?'paymentStep':event.action==='activate'?'activation':event.action==='reset'?'resetAction':event.action;
-  [event.created_at,event.application_id?.slice(0,8)||'—',t(action),t(event.state==='active'?'activeState':event.state),t(event.reason)].forEach(value=>row.append(node('td',value)));
-  table.append(row);
- });
- scroll.append(table);journal.append(events.length?scroll:node('p',t('noEvents')));content.append(journal);
- const scope=section(t('scope'),t('scopeText'));content.append(scope);
- const reset=section(t('reset'),t('resetHint'));
- reset.append(button(t('reset'),async()=>{
-  if(prompt(t('confirm'))!=='RESET')return;
-  await request('/reset',{confirm:'RESET'});own.clear();selected=null;localStorage.removeItem('scopusApplications');
- },'reject'));content.append(reset);
 }
 async function render() {
- document.documentElement.lang=lang;
- document.querySelector('#language').value=lang;
  const content=node('div');
- if(view==='docs') documentation(content);
- else if(view==='lab') await laboratory(content);
+ if(page==='docs')await docs(content);
  else {
+  productCatalog=await request('/catalog');
   const records=await request('/applications');
-  if(view==='subscriber')subscriber(records,content);else operator(records,content);
+  revisions.clear();
+  for(const snapshot of records) {
+   for(const [name, entity] of [['applications',snapshot.application],['orders',snapshot.order],['agreements',snapshot.agreement],['invoices',snapshot.invoice]]) {
+    if(entity)revisions.set('/'+name+'/'+entity.id,entity.revision);
+   }
+  }
+  if(role==='subscriber')subscriber(records,content);else operatorView(records,content);
+  if(archiveMode)archiveView(await request('/archive'),content);
+  content.append(simulationPanel());
  }
- const tabs=document.querySelector('#tabs');tabs.replaceChildren();
- ['subscriber','operator','docs','lab'].forEach(key=>{
-  const tab=button(t(key),async()=>{view=key;});
-  tab.setAttribute('aria-current',view===key?'page':'false');tabs.append(tab);
- });
+ buildHeader();
  document.querySelector('#content').replaceChildren(content);
 }
-document.querySelector('#language').onchange=event=>run(async()=>{
- lang=event.target.value;localStorage.setItem('language',lang);
-});
+document.querySelector('#language').onchange=event=>{
+ const value=event.target.value;
+ run(async()=>{language=value;localStorage.setItem('language',language);});
+};
 run(async()=>{});
