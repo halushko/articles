@@ -24,7 +24,8 @@ import sys
 from pathlib import Path
 components = dict(line.split() for line in Path("components.lock").read_text().splitlines())
 (Path(sys.argv[1]) / "version.json").write_text(json.dumps({
-    "baseline": "Scopus ISP research baseline v3", "components": components
+    "baseline": "Лінія teaching ISP v0", "apiVersion": "0.1.0",
+    "schemaVersion": "1", "catalogVersion": "linea-v0-1", "components": components
 }))
 PYTHON
 if [[ -e .scopus/source ]]; then
