@@ -1,0 +1,17 @@
+{
+  "protocol_version": "claims-v1-cpu-profile",
+  "frozen_at": "2026-11-30T21:27:31.995223+00:00",
+  "original_protocol_commit": "d4fc5a86129d7d1ae724ff0d9c79bea16c3cef39",
+  "policy": "Runtime feasibility fallback. Original instruction/schema unchanged; freeze before any Qwen2.5 inference.",
+  "files": {
+    "protocol/instruction.txt": "d11527cd503f4ff363b99f86fb55d9465c96bf34e5616c70195349ee94af2b4a",
+    "protocol/claims.schema.json": "dd6556f7b520bf1b194c082348950328c4ddc8f717225f114a1b2adaa0b6f4eb",
+    "protocol/cpu-settings.json": "df429bab8518b538b4bf65a1a0126a140a908c2a324310919901acc9df5654e5",
+    "sources/manifest.json": "03ac644dfcd223f66605a1922a8ffd8677a6736b496a27d335bef91e9907e32f",
+    "ollama-cpu.compose.yaml": "6f513a302692dd43f4de7a76338fe4348ef6dec0aa5e7eb22335b24e80c87ebf",
+    "cpu_profile.py": "63f214272026ec68de34e679a5c8c5d56b4d007e447b3823fa02e6c6c72c8f0e",
+    "reader.py": "c94769274229d621b30e32f7a4d2d298f7a0ff4cd30ac9681ac801e81ecbd0f9",
+    "run.py": "c74ed527b7bb032f689759ba74a38786e62f4f50c667090586fcd9138985202b",
+    "review.py": "a26bbeaafea38dd0e5b2363c6a6155d1012c731e4b7f9b34dbe1a1d5b033532a"
+  }
+}
