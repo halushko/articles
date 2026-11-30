@@ -1,0 +1,54 @@
+{
+  "name": "scopus-2026-qwen-reader",
+  "networks": {
+    "default": {
+      "name": "scopus-2026-qwen-reader_default",
+      "ipam": {}
+    }
+  },
+  "services": {
+    "ollama": {
+      "cpus": 8,
+      "command": null,
+      "container_name": "scopus-2026-qwen-reader",
+      "entrypoint": null,
+      "environment": {
+        "OLLAMA_HOST": "0.0.0.0:11434",
+        "OLLAMA_MAX_LOADED_MODELS": "1",
+        "OLLAMA_MODELS": "/model-store/models",
+        "OLLAMA_NOPRUNE": "true",
+        "OLLAMA_NO_CLOUD": "true",
+        "OLLAMA_NUM_PARALLEL": "1"
+      },
+      "image": "ollama/ollama@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec",
+      "mem_limit": "10737418240",
+      "networks": {
+        "default": null
+      },
+      "ports": [
+        {
+          "mode": "ingress",
+          "host_ip": "127.0.0.1",
+          "target": 11434,
+          "published": "11434",
+          "protocol": "tcp"
+        }
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "models",
+          "target": "/model-store",
+          "read_only": true,
+          "volume": {}
+        }
+      ]
+    }
+  },
+  "volumes": {
+    "models": {
+      "name": "articles-llm-process-learning_models",
+      "external": true
+    }
+  }
+}

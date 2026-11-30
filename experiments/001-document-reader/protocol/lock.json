@@ -1,0 +1,18 @@
+{
+  "protocol_version": "claims-v1",
+  "frozen_at": "2026-11-30T21:03:01.022110+00:00",
+  "source_commit": "633b36d879feaae0093a22afbb5b4729fcebd8a6",
+  "files": {
+    "protocol/instruction.txt": "d11527cd503f4ff363b99f86fb55d9465c96bf34e5616c70195349ee94af2b4a",
+    "protocol/claims.schema.json": "dd6556f7b520bf1b194c082348950328c4ddc8f717225f114a1b2adaa0b6f4eb",
+    "protocol/settings.json": "1a38331a87b4e21d04bf4f32bc31cccbbb9a63a21ea679cfb33fc39cb793b3ef",
+    "sources/manifest.json": "03ac644dfcd223f66605a1922a8ffd8677a6736b496a27d335bef91e9907e32f",
+    "ollama.compose.yaml": "fa93477c378520c0e26c7cf3102c5e5da4b13931a08bae1b0e9bbd041563b332",
+    "requirements.txt": "24b4647db6d42c951e570cdabf3ed20adc184ba943de364593ae365b32a9497d",
+    "reader.py": "c94769274229d621b30e32f7a4d2d298f7a0ff4cd30ac9681ac801e81ecbd0f9",
+    "run.py": "c74ed527b7bb032f689759ba74a38786e62f4f50c667090586fcd9138985202b",
+    "review.py": "a26bbeaafea38dd0e5b2363c6a6155d1012c731e4b7f9b34dbe1a1d5b033532a",
+    "verify.py": "8d9594c5947513587ec0ee5688c048c2d1017c0feada31debd7bb9715898fbeb"
+  },
+  "policy": "Frozen before the first model inference. Preserve every run and validation failure."
+}

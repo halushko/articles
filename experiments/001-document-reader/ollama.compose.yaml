@@ -1,0 +1,22 @@
+name: scopus-2026-qwen-reader
+services:
+  ollama:
+    image: ollama/ollama@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec
+    container_name: scopus-2026-qwen-reader
+    cpus: 8
+    mem_limit: 10g
+    ports:
+      - "127.0.0.1:11434:11434"
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+      OLLAMA_MODELS: /model-store/models
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+      OLLAMA_NO_CLOUD: "true"
+      OLLAMA_NOPRUNE: "true"
+    volumes:
+      - models:/model-store:ro
+volumes:
+  models:
+    external: true
+    name: ${OLLAMA_MODEL_VOLUME:-articles-llm-process-learning_models}

@@ -1,0 +1,24 @@
+{
+  "protocol_version": "claims-v1",
+  "endpoint": "/api/chat",
+  "model": "qwen3:4b",
+  "expected_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "expected_ollama_version": "0.40.18",
+  "think": true,
+  "stream": false,
+  "keep_alive": "10m",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 24576,
+    "num_predict": 12288,
+    "num_thread": 8,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "top_k": 1,
+    "top_p": 1,
+    "repeat_penalty": 1.0
+  },
+  "timeout_seconds": 1800,
+  "notes": "The installed model declares thinking.values=[true]; thinking is enabled and the complete envelope is preserved. Each request has only a system message and its own document."
+}

@@ -1,0 +1,29 @@
+{
+  "source_commit": "633b36d879feaae0093a22afbb5b4729fcebd8a6",
+  "documents": [
+    {
+      "path": "corpus/starting-service.md",
+      "source_commit": "633b36d879feaae0093a22afbb5b4729fcebd8a6",
+      "git_blob": "1cc296872cf15f653bb6f371f0de7566ebadb6d5",
+      "sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "byte_length": 2224,
+      "encoding": "utf-8"
+    },
+    {
+      "path": "corpus/network-handover.md",
+      "source_commit": "633b36d879feaae0093a22afbb5b4729fcebd8a6",
+      "git_blob": "f9ec920a90f245999a25e2c1102f34c67f754b96",
+      "sha256": "2d3ccd957cbdda3398b41d6ab9ab63fef25e9f3b991b957742de37eb756d689f",
+      "byte_length": 1829,
+      "encoding": "utf-8"
+    },
+    {
+      "path": "corpus/connection-catch-up.md",
+      "source_commit": "633b36d879feaae0093a22afbb5b4729fcebd8a6",
+      "git_blob": "117c9313b09fc6123b9886a55c1521178a05fc3f",
+      "sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+      "byte_length": 1671,
+      "encoding": "utf-8"
+    }
+  ]
+}

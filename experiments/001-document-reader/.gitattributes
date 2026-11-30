@@ -1,0 +1,6 @@
+sources/corpus/*.md -text
+runs/**/request.body -text
+runs/**/response.body -text
+runs/**/source.md -text
+runs/**/content.txt -text
+protocol/* -text
