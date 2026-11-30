@@ -1,0 +1,44 @@
+:root {
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #172e35;
+  background: #f0f5f3;
+  --accent: #0b5d52;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  background: #16342f;
+  color: white;
+  padding: 1rem max(1rem, calc((100vw - 920px) / 2));
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.25rem;
+  align-items: baseline;
+}
+header strong { font-size: 1.25rem; }
+header span { color: #c8e0d9; }
+main { max-width: 952px; margin: auto; padding: 2rem 1rem 4rem; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+section { background: white; border: 1px solid #d5e3de; border-radius: 1rem; padding: clamp(1rem, 4vw, 2rem); }
+h1, h2, h3 { line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.6rem); }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.1rem; }
+form { display: flex; align-items: end; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+label { display: grid; gap: .35rem; flex: 1 1 12rem; font-weight: 600; }
+input, button { font: inherit; border-radius: .55rem; padding: .6rem .9rem; }
+input { min-width: 0; border: 1px solid #859c94; }
+button { cursor: pointer; border: 1px solid var(--accent); background: var(--accent); color: white; font-weight: 600; }
+button:disabled { opacity: .55; cursor: wait; }
+button.secondary, nav button[aria-pressed="false"] { background: white; color: var(--accent); }
+button.reject { color: #942e35; background: white; border-color: #942e35; }
+:focus-visible { outline: 3px solid #337ac3; outline-offset: 3px; }
+.queue { margin-top: 1rem; }
+.section-heading, .record-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; }
+article { border-top: 1px solid #d5e3de; padding: 1rem 0; overflow-wrap: anywhere; }
+article:last-child { padding-bottom: 0; }
+article p { margin: .45rem 0; }
+.status { color: #164a40; background: #e3f2eb; border-radius: 1rem; padding: .2rem .65rem; font-size: .9rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+#message:empty { display: none; }
+#applications { margin-top: 1rem; }
