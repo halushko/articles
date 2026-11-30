@@ -26,15 +26,15 @@ en: {
  simulation:'Simulation',simulationHint:'Choose a stub response, then perform the corresponding business action. Configuration is captured with the result.',
  network:'Network response',clarifyAddress:'Address needs clarification',providerDown:'Provider unavailable',ipv4Pool:'IPv4 pool response',signingOutcome:'Signature outcome',paymentOutcome:'Payment outcome',activationOutcome:'Activation outcome',confirmed:'Success',bank_declined:'Bank decline',provider_unavailable:'Provider unavailable',network_failed:'Network activation failure',ipv4_failed:'IPv4 activation failure',pool_exhausted:'IPv4 pool exhausted during execution',estimateDays:'Estimated lead time (days)',visitRequired:'Site visit required',
  reset:'Reset test data',resetHint:'Reset v0 applications, orders and events. The archive is preserved unless explicitly selected.',includeArchive:'Also delete the archive',resetConfirm:'Type RESET to reset v0 data',archiveConfirm:'Type DELETE ARCHIVE to also delete historical data',export:'Export JSON',useLegacy:'Start a new application from this',legacy:'Previous model',legacyHint:'Historical record. Missing contacts and dates were not recorded in the previous model.',source:'Source application',unknown:'Not recorded',details:'Application details',
- docsTitle:'Лінія · Product rules v0',docsIntro:'Teaching baseline · 30 November 2026 · English / Українська',rule1:'One base plan, with an optional static IPv4. Monthly price is calculated from the catalog. Connection is free.',
- rule2:'Qualification checks the address, commercial eligibility, network speed and IPv4 availability. It does not allocate resources.',
- rule3:'The subscriber explicitly accepts available terms, including a lower speed or a connection without IPv4. This creates the product order.',
- rule4:'Activation requires accepted terms, a signed agreement, first-month prepayment, an agreed interval and ready work.',
- rule5:'Payment decline and a signing-provider error allow another attempt. A confirmed payment is credited once.',
- rule6:'A partial connection keeps the order open. Active internet and pending IPv4 are shown separately. Cancellation after payment awaits a refund process.',
- rule7:'Preferred date, estimate and agreed interval are independent. Rescheduling requires a reason. Overdue work stays open.',
- rule8:'Events record time and actor. Internal notes are visible only in the operator workspace. Demo roles do not provide production authentication.',
- pinned:'Pinned component versions',api:'REST contract',scope:'TM Forum adaptation',scopeText:'Local API and status codes adapt TM Forum responsibilities. Versions and implemented boundaries are recorded in the API register.',
+ docsTitle:'Лінія · Working documents',
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ pinned:'Pinned component versions',api:'REST contract',
  submitted_event:'Application submitted',claim:'Assigned to operator',qualifications:'Availability checked',accept_terms:'Terms accepted',signature:'Signature attempt',payment:'Payment attempt',appointment:'Interval agreed',ready_event:'Work marked ready',activate_event:'Activation attempt',clarification_response:'Clarification provided',clarification_event:'Clarification requested',cancel_event:'Cancelled',terms_accepted:'Terms accepted',subscriber_request:'Subscriber request',signature_refused:'Signature refused',network_activation_failed:'Network activation failed',ipv4_activation_failed:'IPv4 activation failed',ipv4_pool_exhausted:'IPv4 pool exhausted',no_coverage:'No coverage',address_clarification:'Address needs clarification',qualification_provider_unavailable:'Qualification provider unavailable',
  invalid_local_time:'This Kyiv time does not exist. Choose another time.',stale_revision:'This record has changed. Refresh and try again.',invalid_request:'Check the supplied values.',operationFailed:'The operation could not be completed.',invalid_transition:'This action is not available in the current state.',activation_prerequisites:'Signature, payment, interval and work readiness are required.',refund_required:'Cancellation after payment requires a refund process.',stale_offer:'The offer has changed. Review the latest terms.',validation:'Check the highlighted fields.',role_required:'This action requires another role.',idempotency_conflict:'This request key was already used with other data.',
 },
@@ -65,16 +65,17 @@ uk: {
  simulation:'Симуляція',simulationHint:'Оберіть відповідь стаба та виконайте бізнес-дію. Конфігурація зберігається з результатом.',
  network:'Відповідь мережі',clarifyAddress:'Потрібне уточнення адреси',providerDown:'Сервіс недоступний',ipv4Pool:'Відповідь пулу IPv4',signingOutcome:'Результат підписання',paymentOutcome:'Результат оплати',activationOutcome:'Результат активації',confirmed:'Успіх',bank_declined:'Відмова банку',provider_unavailable:'Сервіс недоступний',network_failed:'Помилка активації мережі',ipv4_failed:'Помилка активації IPv4',pool_exhausted:'Пул IPv4 вичерпано під час виконання',estimateDays:'Попередній термін (дні)',visitRequired:'Потрібен візит',
  reset:'Скинути тестові дані',resetHint:'Видаляє заявки, замовлення й події v0. Архів зберігається, якщо не обрати його окремо.',includeArchive:'Також видалити архів',resetConfirm:'Введіть RESET для скидання v0',archiveConfirm:'Введіть DELETE ARCHIVE для видалення історичних даних',export:'Експорт JSON',useLegacy:'Створити нову заявку на основі цієї',legacy:'Попередня модель',legacyHint:'Історичний запис. Відсутні контакти та дати не зберігалися в попередній моделі.',source:'Початкова заявка',unknown:'Не записано',details:'Деталі заявки',
- docsTitle:'Лінія · Правила продукту v0',docsIntro:'Навчальний еталон · 30 листопада 2026 · English / Українська',rule1:'Один базовий тариф та необов’язковий статичний IPv4. Сума визначається каталогом. Підключення безкоштовне.',
- rule2:'Перевірка визначає адресу, комерційну допустимість, швидкість мережі й доступність IPv4. Ресурси не виділяються.',
- rule3:'Абонент явно приймає доступні умови, включно з меншою швидкістю або відсутністю IPv4. Це створює замовлення.',
- rule4:'Для активації потрібні прийняті умови, підписаний договір, передоплата, погоджений інтервал і готовність робіт.',
- rule5:'Відмова банку та технічний збій підпису дозволяють повторити спробу. Успішна оплата зараховується один раз.',
- rule6:'Часткове підключення залишає замовлення відкритим. Інтернет та IPv4 показано окремо. Скасування після оплати очікує процесу повернення.',
- rule7:'Бажана дата, оцінка й погоджений інтервал зберігаються окремо. Перенесення потребує причини. Прострочення не завершує замовлення.',
- rule8:'Події містять час та автора. Внутрішні нотатки доступні лише оператору. Демо-ролі не забезпечують продуктивну автентифікацію.',
- pinned:'Зафіксовані версії компонентів',api:'REST-контракт',scope:'Адаптація TM Forum',scopeText:'Локальні API та коди станів адаптують відповідальності TM Forum. Версії та реалізований обсяг записано в реєстрі API.',
+ docsTitle:'Лінія · Робочі документи',
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ pinned:'Зафіксовані версії компонентів',api:'REST-контракт',
  submitted_event:'Заявку подано',claim:'Призначено оператора',qualifications:'Доступність перевірено',accept_terms:'Умови прийнято',signature:'Спроба підписання',payment:'Спроба оплати',appointment:'Інтервал погоджено',ready_event:'Готовність робіт підтверджено',activate_event:'Спроба активації',clarification_response:'Уточнення надано',clarification_event:'Уточнення запитано',cancel_event:'Скасовано',terms_accepted:'Умови прийнято',subscriber_request:'Запит абонента',signature_refused:'Відмова від підпису',network_activation_failed:'Помилка активації мережі',ipv4_activation_failed:'Помилка активації IPv4',ipv4_pool_exhausted:'Пул IPv4 вичерпано',no_coverage:'Немає покриття',address_clarification:'Потрібне уточнення адреси',qualification_provider_unavailable:'Сервіс перевірки недоступний',
  invalid_local_time:'Такого часу в Києві не існує. Оберіть інший час.',stale_revision:'Запис змінився. Оновіть дані та спробуйте знову.',invalid_request:'Перевірте введені значення.',operationFailed:'Не вдалося виконати операцію.',invalid_transition:'Дія недоступна в поточному стані.',activation_prerequisites:'Потрібні підпис, оплата, інтервал і готовність робіт.',refund_required:'Скасування після оплати потребує процесу повернення.',stale_offer:'Пропозиція змінилася. Перегляньте нові умови.',validation:'Перевірте виділені поля.',role_required:'Для цієї дії потрібна інша роль.',idempotency_conflict:'Ключ запиту вже використано з іншими даними.',
 }
 };
+

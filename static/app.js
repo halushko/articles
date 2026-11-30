@@ -553,14 +553,41 @@ function simulationPanel() {
  }
  return details;
 }
-async function docs(content) {
- content.append(node('h1',t('docsTitle')),node('p',t('docsIntro'),'muted'));
- const rules=section();
- for(let index=1;index<=8;index++) {
-  const rule=node('article','','rule');
-  rule.append(node('strong','LIN-00'+index),node('p',t('rule'+index)));rules.append(rule);
+function documentBody(source) {
+ const body=node('article','','working-document');
+ for(const block of source.trim().split(/\n\s*\n/)) {
+  if(block.startsWith('# ')) continue;
+  if(/^#{2,3} /.test(block)) {
+   body.append(node('h3',block.replace(/^#+ /,'')));
+  } else if(block.startsWith('|')) {
+   const table=node('table');
+   const rows=block.split('\n').filter(line=>!/^\|[\s:|\-]+\|$/.test(line));
+   rows.forEach((line,index)=>{
+    const row=node('tr');
+    line.split('|').slice(1,-1).forEach(cell=>row.append(node(index===0?'th':'td',cell.trim())));
+    table.append(row);
+   });
+   body.append(table);
+  } else {
+   body.append(node('p',block.split('\n').join(' ')));
+  }
  }
- content.append(rules,section(t('scope'),t('scopeText')));
+ return body;
+}
+async function docs(content) {
+ content.append(node('h1',t('docsTitle')));
+ const response=await fetch('/api/documentation');
+ if(!response.ok) throw new Error(t('operationFailed'));
+ const workingSet=await response.json();
+ content.append(node('p',language==='uk'
+  ? 'Матеріали продажів, операторів і технічної команди. Документи зберігають мову та статус джерела.'
+  : 'Materials shared by sales, operations and network. Documents retain their source language and status.','muted'));
+ workingSet.documents.forEach((document,index)=>{
+  const entry=node('details','','source-document');
+  entry.open=index===0;
+  entry.append(node('summary',document.title),node('small',document.kind+' · '+document.path,'muted'),documentBody(document.content));
+  content.append(entry);
+ });
  const api=section(t('api'));
  const link=node('a','OpenAPI JSON');link.href='/api/openapi-v0.json';link.target='_blank';api.append(link);
  content.append(api);
@@ -593,3 +620,4 @@ document.querySelector('#language').onchange=event=>{
  run(async()=>{language=value;localStorage.setItem('language',language);});
 };
 run(async()=>{});
+

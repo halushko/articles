@@ -112,6 +112,16 @@ class Handler(BaseHTTPRequestHandler):
         return data
 
     def route(self, db, path):
+        if path == "/api/documentation" and self.command == "GET":
+            root = Path(os.environ.get("DOCUMENTATION_DIR", str(Path(__file__).parent / "documentation")))
+            index = json.loads((root / "documentation.json").read_text(encoding="utf-8"))
+            documents = []
+            for entry in index["documents"]:
+                source = (root / entry["path"]).resolve()
+                if not source.is_relative_to((root / "corpus").resolve()):
+                    raise APIError(500, "Invalid documentation source.")
+                documents.append({**entry, "content": source.read_text(encoding="utf-8")})
+            return 200, {"title": index["title"], "documents": documents}
         if path == "/api/openapi-v0.json" and self.command == "GET":
             return 200, json.loads(Path(os.environ.get("OPENAPI_FILE", str(Path(__file__).parent / "openapi-v0.json"))).read_text())
         if path in ("/api/version", "/api/v0/version") and self.command == "GET":
@@ -178,3 +188,4 @@ if __name__ == "__main__":
         db.execute("CREATE TABLE IF NOT EXISTS applications (id TEXT NOT NULL UNIQUE, data TEXT NOT NULL)")
         db.execute("CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY, created_at TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')), application_id TEXT, action TEXT, state TEXT, reason TEXT)")
     ThreadingHTTPServer((os.environ.get("HOST", "127.0.0.1"), int(os.environ.get("PORT", "8080"))), Handler).serve_forever()
+

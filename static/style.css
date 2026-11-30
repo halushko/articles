@@ -118,3 +118,11 @@ pre,.commit { font:12px/1.6 ui-monospace,monospace; overflow-wrap:anywhere; whit
 
 .section-heading:has(>button) { justify-content:flex-start; }
 .section-heading:has(>button)>button:last-child { margin-left:auto; }
+.source-document { background:var(--surface,#fff); border:1px solid var(--line); border-radius:12px; padding:20px 24px; margin:16px 0; }
+.source-document>summary { cursor:pointer; font-weight:600; font-size:18px; overflow-wrap:anywhere; }
+.source-document>small { display:block; margin:12px 0; overflow-wrap:anywhere; }
+.working-document { max-width:850px; line-height:1.7; overflow-wrap:anywhere; }
+.working-document p { margin:16px 0; }
+.working-document table { width:100%; border-collapse:collapse; margin:16px 0; }
+.working-document th,.working-document td { text-align:left; border-bottom:1px solid var(--line); padding:8px; }
+
