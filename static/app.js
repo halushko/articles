@@ -222,6 +222,7 @@ function documentation(content) {
 function simulationSelect(key,options) {
  const label=node('label',t(key));
  const select=node('select');
+ select.setAttribute('aria-label',t(key));
  options.forEach(([value,text])=>{const option=node('option',t(text));option.value=value;select.append(option);});
  select.value=settings[key];
  select.onchange=()=>{settings[key]=select.value;localStorage.setItem('scopusSimulation',JSON.stringify(settings));};
