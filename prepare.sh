@@ -18,6 +18,15 @@ while read -r component revision; do
     mkdir -- "$stage/$component"
     git archive "$revision" | tar -x -C "$stage/$component"
 done < components.lock
+python3 - "$stage" <<'PYTHON'
+import json
+import sys
+from pathlib import Path
+components = dict(line.split() for line in Path("components.lock").read_text().splitlines())
+(Path(sys.argv[1]) / "version.json").write_text(json.dumps({
+    "baseline": "Scopus ISP research baseline v3", "components": components
+}))
+PYTHON
 if [[ -e .scopus/source ]]; then
     mv -- .scopus/source "$stage.previous"
 fi
