@@ -107,6 +107,8 @@ class Handler(BaseHTTPRequestHandler):
         return data
 
     def route(self, db, path):
+        if path == "/api/version" and self.command == "GET":
+            return 200, json.loads((Path(__file__).parent / "version.json").read_text())
         if path == "/api/health" and self.command == "GET":
             db.execute("SELECT 1 FROM applications LIMIT 1").fetchone()
             return 200, {"status": "ok"}
