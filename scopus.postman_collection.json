@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "Scopus 2026 · Подключение интернета",
+    "name": "Scopus ISP baseline v2",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -11,10 +11,10 @@
   ],
   "item": [
     {
-      "name": "Успешное подключение",
+      "name": "Successful activation",
       "item": [
         {
-          "name": "Создать заявку",
+          "name": "POST {{baseUrl}}/api/applications",
           "request": {
             "method": "POST",
             "url": {
@@ -35,7 +35,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\"name\": \"Тест Postman\", \"address\": \"ул. Тестовая, 2\"}"
+              "raw": "{\"name\": \"Postman Subscriber\", \"address\": \"2 Research Street\"}"
             }
           },
           "event": [
@@ -54,7 +54,7 @@
           ]
         },
         {
-          "name": "Решение по договору",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/signature",
           "request": {
             "method": "POST",
             "url": {
@@ -96,7 +96,7 @@
           ]
         },
         {
-          "name": "Решение по оплате",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/payment",
           "request": {
             "method": "POST",
             "url": {
@@ -137,7 +137,7 @@
           ]
         },
         {
-          "name": "Активировать услугу",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/activate",
           "request": {
             "method": "POST",
             "url": {
@@ -177,7 +177,7 @@
           ]
         },
         {
-          "name": "Проверить итоговый статус",
+          "name": "GET {{baseUrl}}/api/applications/{{applicationId}}",
           "request": {
             "method": "GET",
             "url": {
@@ -209,10 +209,10 @@
       ]
     },
     {
-      "name": "Отказ от подписания",
+      "name": "Signature refusal",
       "item": [
         {
-          "name": "Создать заявку",
+          "name": "POST {{baseUrl}}/api/applications",
           "request": {
             "method": "POST",
             "url": {
@@ -233,7 +233,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\"name\": \"Тест Postman\", \"address\": \"ул. Тестовая, 2\"}"
+              "raw": "{\"name\": \"Postman Subscriber\", \"address\": \"2 Research Street\"}"
             }
           },
           "event": [
@@ -252,7 +252,7 @@
           ]
         },
         {
-          "name": "Решение по договору",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/signature",
           "request": {
             "method": "POST",
             "url": {
@@ -294,7 +294,7 @@
           ]
         },
         {
-          "name": "Проверить запрет оплаты",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/payment",
           "request": {
             "method": "POST",
             "url": {
@@ -333,7 +333,7 @@
           ]
         },
         {
-          "name": "Проверить запрет активации",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/activate",
           "request": {
             "method": "POST",
             "url": {
@@ -372,7 +372,7 @@
           ]
         },
         {
-          "name": "Проверить итоговый статус",
+          "name": "GET {{baseUrl}}/api/applications/{{applicationId}}",
           "request": {
             "method": "GET",
             "url": {
@@ -404,10 +404,10 @@
       ]
     },
     {
-      "name": "Отклонение оплаты",
+      "name": "Bank decline",
       "item": [
         {
-          "name": "Создать заявку",
+          "name": "POST {{baseUrl}}/api/applications",
           "request": {
             "method": "POST",
             "url": {
@@ -428,7 +428,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\"name\": \"Тест Postman\", \"address\": \"ул. Тестовая, 2\"}"
+              "raw": "{\"name\": \"Postman Subscriber\", \"address\": \"2 Research Street\"}"
             }
           },
           "event": [
@@ -447,7 +447,7 @@
           ]
         },
         {
-          "name": "Решение по договору",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/signature",
           "request": {
             "method": "POST",
             "url": {
@@ -489,7 +489,7 @@
           ]
         },
         {
-          "name": "Решение по оплате",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/payment",
           "request": {
             "method": "POST",
             "url": {
@@ -530,7 +530,7 @@
           ]
         },
         {
-          "name": "Проверить запрет активации",
+          "name": "POST {{baseUrl}}/api/applications/{{applicationId}}/activate",
           "request": {
             "method": "POST",
             "url": {
@@ -569,7 +569,7 @@
           ]
         },
         {
-          "name": "Проверить итоговый статус",
+          "name": "GET {{baseUrl}}/api/applications/{{applicationId}}",
           "request": {
             "method": "GET",
             "url": {

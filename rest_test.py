@@ -22,7 +22,7 @@ class ConnectionTest(unittest.TestCase):
             return json.load(response)
 
     def create(self):
-        result = self.call("/applications", 201, {"name": "Тест REST", "address": "ул. Тестовая, 1"})
+        result = self.call("/applications", 201, {"name": "REST Subscriber", "address": "1 Research Street"})
         self.assertEqual(result["status"], "awaiting_signature")
         self.assertEqual(result["contract"]["status"], "pending")
         return "/applications/" + result["id"]
@@ -60,6 +60,15 @@ class ConnectionTest(unittest.TestCase):
         self.assertEqual(record["payment"]["status"], "declined")
         self.call(path + "/activate", 409, {})
         self.assertEqual(self.call(path)["status"], "payment_declined")
+
+    def test_external_failure_and_events(self):
+        path = self.create()
+        result = self.call(path + "/signature", 200, {"decision": "reject", "reason": "provider_unavailable"})
+        self.assertEqual(result["reason"], "provider_unavailable")
+        events = self.call("/events")
+        self.assertTrue(any(e["application_id"] == result["id"] and e["reason"] == "provider_unavailable" for e in events))
+        self.call("/reset", 400, {"confirm": "wrong"})
+        self.assertEqual(self.call(path)["status"], "signature_refused")
 
     def test_invalid_input_and_list(self):
         self.call("/applications", 400, {"name": " ", "address": "4"})
