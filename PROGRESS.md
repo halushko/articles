@@ -91,3 +91,7 @@ Final documentation-only repinning retains the verified runtime/test component S
 
 Transition error payloads omit the initially proposed allowedActions list.
 They include currentState/action and an explanation. State guards are enforced.
+
+The final presentation refinement explicitly shows the accepted plan, monthly
+amount and IPv4 state in the execution/active-service card. The complete browser
+workflow was repeated successfully after that refinement.
