@@ -92,11 +92,13 @@ async function request(path,data) {
 async function run(action) {
  if(busy) return;
  busy=true;
+ document.querySelector('main').inert=true;
+ document.querySelector('#language').disabled=true;
  document.querySelector('#message').textContent='';
  document.querySelector('main').setAttribute('aria-busy','true');
  try { await action(); await render(); }
  catch(error) { document.querySelector('#message').textContent=error.message; }
- finally { busy=false; document.querySelector('main').removeAttribute('aria-busy'); }
+ finally { document.querySelector('main').inert=false; document.querySelector('#language').disabled=false; busy=false; document.querySelector('main').removeAttribute('aria-busy'); }
 }
 function button(label,action,className='') {
  const element=node('button',label,className);
