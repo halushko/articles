@@ -1,109 +1,54 @@
-# Лінія — teaching ISP v0
+# Лінія — working documents
 
-English by default, Ukrainian selectable. Two workspaces provide subscriber and
-operator roles. A collapsible Simulation panel controls external outcomes.
-The baseline is intended for manual and REST experiments on a reproducible
-business process. Documentation-impact research is deferred.
+The current product documents are listed in documentation.json and stored in corpus/.
+They include customer copy, service terms, desk notes, internal correspondence and
+work still being discussed. Each source keeps its own wording and status. Dates
+in the documents belong to the scenario, rather than their Git upload time.
 
-## Start and stop
+This is a synthetic working corpus for a fictional provider. People, conversations
+and observations are simulated. It has not been collected from a real operator.
+It deliberately includes incomplete descriptions, older instructions, differing
+terminology and unresolved positions. A discussion entry is not evidence that a
+change has been approved or implemented.
 
-From the repository root on scopus-2026 run the following.
+## Reading the documents
 
-```bash
-bash prepare.sh
-docker compose up -d --build --wait
-docker compose ps
-```
+- Customer service page — corpus/internet-at-home.md
+- Connection terms — corpus/starting-service.md
+- Operator's desk sheet — corpus/front-desk.md
+- Network handover — corpus/network-handover.md
+- Finance note — corpus/first-invoice.md
+- Connection catch-up notes — corpus/connection-catch-up.md
+- Proposed automation story — corpus/close-on-connection.md
+- QA notebook — corpus/checking-the-first-connections.md
+- Shift message — corpus/evening-shift.md
 
-Open http://localhost:8080. Stop with docker compose down. State stays in the
-existing applications volume, including the legacy archive.
-SCOPUS_PORT can select another localhost port.
+The application Documentation page reads this same working set. The text retains
+unresolved points for readers to identify and clarify. Implemented behavior can
+be inspected in the product code and verified by execution.
 
-prepare.sh exports the exact component SHAs in components.lock. Local uncommitted
-component edits are excluded. The build manifest is available at /api/version
-and the Documentation link. Source schema, local API and catalog versions are
-included. The local OpenAPI JSON is served at /api/openapi-v0.json.
+## Keeping the working set
 
-## Manual workflow
+When a proposal is decided, record the decision and its source. Preserve the
+earlier note or discussion as history. A cleaner wording alone does not resolve
+a conflict about price, delivery, payment or completion of an order.
 
-1. Choose a prepared address or enter one. Select Internet 100 or Internet 1000,
-   optionally static IPv4. Enter contacts and submit the application.
-2. Switch to Operator portal, find the application and open it. Take ownership.
-   Choose any Simulation outcomes, then Check availability.
-3. Switch to Subscriber account, open Application details, review the available
-   offer and confirm terms. Alternatives explicitly change the accepted price.
-4. Sign the agreement. Confirm or decline payment using the Demo actions.
-   Bank decline and provider failure allow another attempt. Switch the simulation
-   to Success before retrying if a persistent failure outcome was selected.
-5. The operator records the interval agreed with the subscriber, marks work ready
-   and activates services. A partial IPv4 result leaves active internet visible
-   and the order open for another activation attempt.
+The preceding consolidated specification and implementation records are retained
+on the separate archive/scopus-2026-primary-docs branch at commit
+1446390caf804b7b5e9d9aa13b80caf17797f616. They are excluded from the current
+document index. That archive records the original baseline and is not an input
+to work with this corpus.
 
-The prepared-address selector sets the browser's network stub response as well
-as populating the address. The Simulation panel can override it independently.
-IPv4 availability at qualification and pool loss at execution are separate controls.
-Simulation choices persist in the browser until changed.
+runtime/openapi-v0.json is a machine contract used by the running application.
+It is outside the product-document index. This relocation preserves the existing
+API artifact while the Docker build reads it from its new location.
 
-Operator identity can switch between Olena and Andrii. Events retain the acting
-identity. Internal notes are excluded from subscriber API projections.
-Roles are simulated using headers. This is a localhost teaching application.
+## Running the product
 
-## Historical data
+Use the scopus-2026 branch for Compose and the pinned component revisions.
 
-Archive provides search, state filter, readable details and JSON export.
-Subscriber history uses original IDs retained in the same browser. The operator
-can inspect all historical entries.
-Starting from an archived record requires filling missing fields and selecting
-a new plan. The original record, payment and signature stay with the old model.
-Normal reset preserves the archive. Archive deletion requires additional consent.
+    bash prepare.sh
+    docker compose up -d --build --wait
 
-## Specification and API
-
-- ISP_v0_Design_Brief.md contains the consolidated agreed brief.
-- API_STATES.md documents independent states, commands and transactional behavior.
-- API_REGISTER.md records selected TM Forum versions and adaptation boundaries.
-- openapi-v0.json defines the local REST contract.
-- plans/2026-11-30-linea-v0.md preserves planning and customer decisions.
-- PROGRESS.md records verification evidence and implementation choices.
-
-## Verification
-
-Use a disposable project to exercise destructive reset and isolate resource pools.
-The available static pool contains 20 teaching IPv4 addresses.
-
-```bash
-SCOPUS_PORT=8082 docker compose -p linea-v0-tests up -d --build --wait
-BASE_URL=http://localhost:8082 ALLOW_RESET=1 python3 .scopus/source/api-tests/v0_test.py
-PYTHONPATH=.scopus/source/portal python3 .scopus/source/api-tests/inventory_test.py
-PYTHONPATH=.scopus/source/portal:.scopus/source/contracts:.scopus/source/signing:.scopus/source/billing python3 .scopus/source/api-tests/read_consistency_test.py
-node .scopus/source/api-tests/time_test.mjs
-npx --yes newman@6.2.3 run .scopus/source/api-tests/linea-v0.postman_collection.json --env-var baseUrl=http://localhost:8082
-```
-
-Import linea-v0.postman_collection.json into Postman and run all folders.
-baseUrl chooses the target. Reset is skipped unless allowReset is explicitly true.
-The default collection creates fixtures and preserves them for inspection.
-
-Browser checks use Playwright 1.65.1 with a compatible Chromium installation.
-
-```bash
-BASE_URL=http://localhost:8082 node .scopus/source/api-tests/v0_ui_test.cjs
-```
-
-The tests also include the previous-model collection and REST suite for legacy
-API behavior. They are separate from v0 acceptance.
-
-For a local browser runner, install the api-tests package dependencies with
-npm install, then npx playwright install --with-deps chromium, and run npm run
-test:ui from that component with BASE_URL set. On WSL the dependency installation
-may request sudo. A compatible Playwright container can provide those libraries
-without installing them on the host.
-
-To verify restart durability on the disposable project, execute the following
-after the acceptance collection. Keep the same BASE_URL for both probe commands.
-
-```bash
-BASE_URL=http://localhost:8082 python3 .scopus/source/api-tests/persistence_probe.py seed
-docker compose -p linea-v0-tests restart
-BASE_URL=http://localhost:8082 python3 .scopus/source/api-tests/persistence_probe.py verify
-```
+Open http://localhost:8080. The product keeps its English/Ukrainian interface;
+documents retain their source language, including a short Ukrainian shift note.
