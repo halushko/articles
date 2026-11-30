@@ -1,0 +1,8 @@
+slot print_timing: id  0 | task 2 | n_gen =   6961, tg =   4.79 t/s, tg_3s =   2.50 t/s
+slot print_timing: id  0 | task 2 | n_gen =   6968, tg =   4.78 t/s, tg_3s =   2.19 t/s
+slot print_timing: id  0 | task 2 | n_gen =   6976, tg =   4.78 t/s, tg_3s =   2.56 t/s
+slot print_timing: id  0 | task 2 | n_gen =   6984, tg =   4.77 t/s, tg_3s =   2.47 t/s
+slot print_timing: id  0 | task 2 | n_gen =   6992, tg =   4.77 t/s, tg_3s =   2.40 t/s
+slot print_timing: id  0 | task 2 | n_gen =   7000, tg =   4.76 t/s, tg_3s =   2.47 t/s
+slot print_timing: id  0 | task 2 | n_gen =   7008, tg =   4.76 t/s, tg_3s =   2.44 t/s
+slot print_timing: id  0 | task 2 | n_gen =   7016, tg =   4.75 t/s, tg_3s =   2.41 t/s
