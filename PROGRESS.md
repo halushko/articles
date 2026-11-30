@@ -68,3 +68,26 @@ Final pinned-build verification results will be recorded before handoff.
   reservation and idempotency response and then completed the pending IPv4.
 - The first browser launch on the WSL host lacked system libraries. Browser
   verification uses the pinned Playwright 1.65.1 container.
+
+## Final pinned-build verification
+
+Build a83401d exported the tracked component commits through prepare.sh.
+A separate Compose project on port 8083 passed the following.
+- V0 REST acceptance, including reset/archive — 10 tests.
+- Resource concurrency and consistent read projection — 2 tests.
+- Previous-model REST compatibility — 6 tests.
+- Node timezone regression — passed.
+- Newman — 144 requests, 249 assertions, no failures; opt-in reset skipped.
+- Pinned browser test — passed, including archive search/detail/export/prefill,
+  both role workspaces, Ukrainian and mobile layouts without page overflow.
+- Container restart probe — passed, with preserved invoice, events,
+  IPv4 reservation, idempotency response and partial completion retry.
+
+Desktop and mobile screenshots were visually inspected outside the repository.
+The primary application was updated while preserving its historical tables.
+Final documentation-only repinning retains the verified runtime/test component SHAs.
+
+## Deferred minor
+
+Transition error payloads omit the initially proposed allowedActions list.
+They include currentState/action and an explanation. State guards are enforced.
