@@ -4,3 +4,5 @@ runs/**/response.body -text
 runs/**/source.md -text
 runs/**/content.txt -text
 protocol/* -text
+
+runs/**/ollama-server.log -text -whitespace

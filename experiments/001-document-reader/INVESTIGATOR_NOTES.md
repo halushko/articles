@@ -160,3 +160,36 @@ The user authorized autonomous actions on branches created by this agent within
 the preceding 24 hours, and prohibited changes to other branches.
 For this card my write/publication scope is the locally created
 scopus-2026-research branch. Other branch contents remain outside that scope.
+
+## 2026-11-30T21:46Z — Completed CPU answer and final stopping decision
+
+The CPU profile completed starting-service.md in 580.974041 seconds.
+It returned 27 claims in schema-valid JSON. Strict source matching found
+10 exact quotations and rejected 17. The model stopped normally rather than
+hitting its generation limit.
+
+I interpreted the user's instruction to stop after another unsuccessful result
+as including failure of the exact-citation criterion. I stopped the second
+container at that point. The next document had already started automatically;
+its later interruption and the third connection refusal are controller effects.
+I did not start another profile or ask the model to repair its answer.
+
+My post-hoc inspection found that 13 rejected quotes differ only in whitespace,
+2 also differ in case, and 2 are not recovered by either normalization. One of
+the last two joins source sentences in a different order; another changes a
+semicolon to a period. These observations explain mechanical failures without
+legitimizing the altered quotation or modifying the original validation.
+
+The first exact-supported claim also assigns a document label as participant
+and speaker and a date as condition. I consider that a probable semantic issue.
+It illustrates why finding the quote is insufficient to validate interpretation.
+
+My conclusion is limited. The harness produced auditable failure evidence and
+one reviewable candidate set. It did not deliver the three complete sets
+originally requested. The run demonstrates that this frozen configuration fails
+its provenance criterion on this sample. It does not settle the scientific
+method's usefulness or isolate the causal effect of model size or thinking.
+
+The model containers were removed after logs were saved, while existing weight
+stores were retained. The final report records the stopping decision and
+reproduction commands. No further live model experiment is planned in this card.

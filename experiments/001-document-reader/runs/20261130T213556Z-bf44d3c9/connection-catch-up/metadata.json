@@ -1,0 +1,38 @@
+{
+  "started_at": "2026-11-30T21:46:53.454Z",
+  "source": {
+    "path": "corpus/connection-catch-up.md",
+    "source_commit": "633b36d879feaae0093a22afbb5b4729fcebd8a6",
+    "git_blob": "117c9313b09fc6123b9886a55c1521178a05fc3f",
+    "sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+    "byte_length": 1671,
+    "encoding": "utf-8"
+  },
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "request_sha256": "13521a5df3d60ba8647b45f33c68b5208dfc3744f5218e9bec8ab61523d05696",
+  "generation_parameters": {
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 6144,
+      "num_thread": 8,
+      "num_batch": 128,
+      "num_gpu": 0,
+      "top_k": 1,
+      "top_p": 1,
+      "repeat_penalty": 1.0
+    },
+    "think": false,
+    "stream": false,
+    "keep_alive": "10m"
+  },
+  "inference_request_count": 1,
+  "ended_at": "2026-11-30T21:46:53.459Z",
+  "wall_seconds": 0.005076,
+  "response_byte_length": 0,
+  "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

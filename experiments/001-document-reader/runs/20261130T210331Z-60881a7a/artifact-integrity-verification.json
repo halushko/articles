@@ -1,0 +1,38 @@
+{
+  "artifact_integrity_errors": [],
+  "results": [
+    {
+      "document": "corpus/starting-service.md",
+      "checks": {
+        "source_sha256": true,
+        "request_sha256": true,
+        "response_sha256": true,
+        "request_matches_frozen_protocol": true,
+        "request_copy": true
+      },
+      "note": "No parsed claims; inspect preserved errors."
+    },
+    {
+      "document": "corpus/network-handover.md",
+      "checks": {
+        "source_sha256": true,
+        "request_sha256": true,
+        "response_sha256": true,
+        "request_matches_frozen_protocol": true,
+        "request_copy": true
+      },
+      "note": "No parsed claims; inspect preserved errors."
+    },
+    {
+      "document": "corpus/connection-catch-up.md",
+      "checks": {
+        "source_sha256": true,
+        "request_sha256": true,
+        "response_sha256": true,
+        "request_matches_frozen_protocol": true,
+        "request_copy": true
+      },
+      "note": "No parsed claims; inspect preserved errors."
+    }
+  ]
+}

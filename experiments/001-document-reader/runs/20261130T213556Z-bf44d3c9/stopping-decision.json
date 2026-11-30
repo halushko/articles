@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-30T21:46:54.162639+00:00",
+  "user_stopping_rule": "After a repeated unsuccessful observation, publish the evidence and stop; do not chase further solutions.",
+  "observed_result": {
+    "claims": 27,
+    "exact_quote_links": 10,
+    "quote_not_found": 17,
+    "schema_errors": 0,
+    "wall_seconds": 580.974041
+  },
+  "decision": "Stop the CPU profile because its first completed document fails the frozen exact-quotation criterion.",
+  "remaining_attempts": "The next request had started automatically. Any ensuing connection failures are consequences of the controller shutdown, not independent extraction evidence.",
+  "no_further_profiles_or_model_requests": true
+}

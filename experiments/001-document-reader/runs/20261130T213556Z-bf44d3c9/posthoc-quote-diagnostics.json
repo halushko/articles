@@ -1,0 +1,95 @@
+{
+  "purpose": "Post-hoc failure diagnosis only. Original quotes, strict validation and source links are unchanged.",
+  "counts": {
+    "case_and_whitespace": 2,
+    "not_found_after_these_normalizations": 2,
+    "whitespace_only": 13
+  },
+  "rows": [
+    {
+      "claim_index": 2,
+      "diagnostic_category": "whitespace_only",
+      "quote": "The application should contain sufficient contact and address information for the company to confirm the service."
+    },
+    {
+      "claim_index": 6,
+      "diagnostic_category": "whitespace_only",
+      "quote": "If a check changes the available speed, the additional services or the price, the customer must confirm the revised offer."
+    },
+    {
+      "claim_index": 7,
+      "diagnostic_category": "case_and_whitespace",
+      "quote": "The customer must confirm the revised offer."
+    },
+    {
+      "claim_index": 8,
+      "diagnostic_category": "whitespace_only",
+      "quote": "The company cannot rely on acceptance of an earlier offer as acceptance of different conditions."
+    },
+    {
+      "claim_index": 10,
+      "diagnostic_category": "whitespace_only",
+      "quote": "The amount is the price of the selected package together with the additional services in the offer."
+    },
+    {
+      "claim_index": 12,
+      "diagnostic_category": "whitespace_only",
+      "quote": "A problem obtaining the signature does not in itself mean that the customer has refused the contract."
+    },
+    {
+      "claim_index": 13,
+      "diagnostic_category": "whitespace_only",
+      "quote": "An explicit refusal ends the order before fulfilment."
+    },
+    {
+      "claim_index": 15,
+      "diagnostic_category": "whitespace_only",
+      "quote": "A date suggested on the application is a preference."
+    },
+    {
+      "claim_index": 16,
+      "diagnostic_category": "whitespace_only",
+      "quote": "The company confirms the actual period after checking what work is required."
+    },
+    {
+      "claim_index": 17,
+      "diagnostic_category": "whitespace_only",
+      "quote": "A change to the agreed period must be explained to the customer and recorded."
+    },
+    {
+      "claim_index": 19,
+      "diagnostic_category": "not_found_after_these_normalizations",
+      "quote": "Where work remains outstanding, the operator must retain a record of the unfinished part and keep the customer informed. The connection order is complete when all services accepted by the customer have been provided."
+    },
+    {
+      "claim_index": 20,
+      "diagnostic_category": "whitespace_only",
+      "quote": "Before payment, an unfulfilled order may be cancelled following the customer's decision."
+    },
+    {
+      "claim_index": 21,
+      "diagnostic_category": "whitespace_only",
+      "quote": "Once money has been received, cancellation requires a separate financial arrangement."
+    },
+    {
+      "claim_index": 22,
+      "diagnostic_category": "not_found_after_these_normalizations",
+      "quote": "Refund handling is still being prepared."
+    },
+    {
+      "claim_index": 23,
+      "diagnostic_category": "case_and_whitespace",
+      "quote": "The ordinary cancellation action is not available for a paid order."
+    },
+    {
+      "claim_index": 25,
+      "diagnostic_category": "whitespace_only",
+      "quote": "The initial check is not a reservation."
+    },
+    {
+      "claim_index": 26,
+      "diagnostic_category": "whitespace_only",
+      "quote": "The agreed composition and amount remain relevant until a different arrangement has been accepted by the customer."
+    }
+  ]
+}

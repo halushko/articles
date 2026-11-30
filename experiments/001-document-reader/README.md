@@ -1,5 +1,15 @@
 # Experiment 001 — independent document reading through local Qwen
 
+**Observation stopped.** The final card report is REPORT.md.
+The initial Qwen3 request timed out. The CPU recovery produced 27 candidate claims,
+with 10 exact quotes and 17 rejected quotes, then was stopped under the user's
+rule. Only one document has a complete extracted set. All unsuccessful attempts
+are preserved. Investigator interpretation is in INVESTIGATOR_NOTES.md.
+
+To explicitly repeat the final CPU profile later, use ollama-cpu.compose.yaml
+and cpu_profile.py. The original configuration below remains available as the
+preregistered initial attempt.
+
 This first extraction experiment uses exactly three synthetic documents from
 commit 633b36d879feaae0093a22afbb5b4729fcebd8a6. Their original bytes, SHA-256
 and Git blob IDs are in sources/. No provider code, runtime results, archived
@@ -107,4 +117,4 @@ controls. These pages informed the harness configuration.
 - [Thinking controls](https://docs.ollama.com/capabilities/thinking)
 - [Qwen3 4B model](https://ollama.com/library/qwen3:4b)
 
-The card report will be written in REPORT.md after the first run.
+The final report and outcome limits are recorded in REPORT.md.
