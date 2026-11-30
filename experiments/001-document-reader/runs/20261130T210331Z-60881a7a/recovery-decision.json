@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-30T21:35:32.667402+00:00",
+  "observation": "The first Qwen3 document request timed out with wall_seconds=1800.120096 and no response body.",
+  "decision": "Stop the original Ollama container and use the separately frozen non-thinking CPU profile.",
+  "consequence": "The already started second request and third HTTP attempt may fail because of this deliberate shutdown. They are not evidence of independent model failures.",
+  "instruction_and_schema": "Unchanged from d4fc5a86129d7d1ae724ff0d9c79bea16c3cef39",
+  "fallback_protocol_commit": "e5fb855"
+}

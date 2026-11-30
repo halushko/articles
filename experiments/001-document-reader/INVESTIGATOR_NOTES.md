@@ -132,3 +132,31 @@ the model's extraction accuracy. No completed claim set has yet been inspected.
   recall, model superiority or the research method's scientific novelty.
 - Subsequent human corrections belong in separate annotations. Raw model answers
   and the frozen extraction protocol remain the original experimental evidence.
+
+## 2026-11-30T21:35Z — Observed timeout and controlled recovery
+
+The first Qwen3 request produced no response body and ended with a timeout.
+Its recorded monotonic wall duration is 1800.120096 seconds. The UTC timestamps
+span about 1882 seconds; the cause of that clock discrepancy is unverified.
+Elapsed-time analysis should use the monotonic measurement and preserve both.
+
+I deliberately stopped the original server after that timeout. The second
+document had already started and failed after about 38.8 seconds during shutdown.
+The third HTTP attempt then failed immediately because the server was stopped.
+These last two transport errors are consequences of my recovery action.
+They do not establish that Qwen3 independently failed to read those documents.
+
+The entire failed run, including empty response bodies, errors, requests,
+checkpoint and source copies, is retained. recovery-decision.json records why
+the controller stopped the server.
+
+At 21:35:56.469Z I started the separately frozen CPU profile with qwen2.5:3b.
+The instruction and schema are unchanged. This is a new run with independent
+requests, without feedback from the aborted generation.
+
+## Authorization note
+
+The user authorized autonomous actions on branches created by this agent within
+the preceding 24 hours, and prohibited changes to other branches.
+For this card my write/publication scope is the locally created
+scopus-2026-research branch. Other branch contents remain outside that scope.

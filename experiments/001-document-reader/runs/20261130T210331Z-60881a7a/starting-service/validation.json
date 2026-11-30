@@ -1,0 +1,13 @@
+{
+  "errors": [
+    {
+      "kind": "transport_or_capture",
+      "message": "TimeoutError('timed out')"
+    }
+  ],
+  "links": [],
+  "claim_count": 0,
+  "quote_supported_count": 0,
+  "semantics_reviewed": false,
+  "passed": false
+}

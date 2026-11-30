@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen document reading · Manual review</title>
+<style>
+:root{font:15px/1.5 system-ui,sans-serif;color:#1d304d;background:#f2f5f9}*{box-sizing:border-box}
+body{margin:0}header{padding:20px 28px;background:#fff;border-bottom:1px solid #dce3ef}
+h1{font-size:24px;margin:0 0 8px}h2{font-size:19px}p{margin:6px 0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}button,select,textarea{font:inherit;border-radius:7px;padding:8px;border:1px solid #bbc9df;background:white;color:inherit}
+button{cursor:pointer}button.active{background:#3157e5;color:white;border-color:#3157e5}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:20px}
+section{min-width:0}article{background:white;padding:16px;border:1px solid #dce3ef;border-radius:10px;margin-bottom:12px}
+article.selected{border:2px solid #3157e5;padding:15px}.tag{font-size:12px;color:#326c52}.bad{color:#af3636}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;font:13px/1.65 ui-monospace,monospace}
+.source{background:white;border:1px solid #dce3ef;border-radius:10px;padding:20px;max-height:78vh;overflow:auto;position:sticky;top:16px}
+mark{background:#fff0a8}dl{display:grid;grid-template-columns:110px 1fr;gap:6px;margin:12px 0;font-size:13px}
+dt{color:#77849b}dd{margin:0;overflow-wrap:anywhere}.quote{border-left:3px solid #bbc9df;padding-left:12px;color:#425877;margin:12px 0;white-space:pre-wrap}
+textarea{width:100%;min-height:58px;margin-top:8px}.warning{color:#8b6224}#errors{padding:12px 28px;color:#af3636}
+@media(max-width:800px){main{grid-template-columns:1fr}.source{position:static;max-height:55vh}main>section:first-child{order:2}}
+</style>
+<header><h1>Document reading · Qwen</h1>
+<p id="run"></p><p class="warning">Quote matching checks provenance. Meaning and completeness require human review.</p>
+<nav id="documents"></nav><button id="export">Export review notes</button></header>
+<div id="errors"></div><main><section id="claims"></section><section><h2 id="source-title">Source</h2><pre class="source" id="source"></pre></section></main>
+<script type="application/json" id="dataset">{"summary": {"run_id": "20261130T210331Z-60881a7a", "started_at": "2026-11-30T21:03:31.774Z", "results": [{"document": "corpus/starting-service.md", "directory": "starting-service", "claim_count": 0, "quote_supported_count": 0, "error_count": 1, "passed": false, "wall_seconds": 1800.120096}, {"document": "corpus/network-handover.md", "directory": "network-handover", "claim_count": 0, "quote_supported_count": 0, "error_count": 1, "passed": false, "wall_seconds": 38.816602}, {"document": "corpus/connection-catch-up.md", "directory": "connection-catch-up", "claim_count": 0, "quote_supported_count": 0, "error_count": 1, "passed": false, "wall_seconds": 0.006225}], "preflight_errors": [], "ended_at": "2026-11-30T21:35:32.949Z", "passed": false}, "documents": [{"path": "corpus/starting-service.md", "source": "# Starting service with Лінія\n\nService conditions, revision 0.2. Agreed for the initial launch, 26 November.\n\nThe connection is for the address agreed with the customer. The application\nshould contain sufficient contact and address information for the company to\nconfirm the service. An incomplete application may be returned for clarification.\nWhere connection is unavailable, the customer is informed of the reason.\n\nThe selected package and additional services form the agreed offer. If a check\nchanges the available speed, the additional services or the price, the customer\nmust confirm the revised offer. The company cannot rely on acceptance of an\nearlier offer as acceptance of different conditions.\n\nThe customer signs the agreement and pays for the first month. The amount is the\nprice of the selected package together with the additional services in the offer.\nAn unsuccessful payment is not payment. A problem obtaining the signature does\nnot in itself mean that the customer has refused the contract. An explicit refusal\nends the order before fulfilment.\n\nWork is arranged for a period agreed with the customer. A date suggested on the\napplication is a preference. The company confirms the actual period after checking\nwhat work is required. A change to the agreed period must be explained to the\ncustomer and recorded. A missed date remains an obligation to be followed up.\n\nThe connection order is complete when all services accepted by the customer have\nbeen provided. Where work remains outstanding, the operator must retain a record\nof the unfinished part and keep the customer informed. The customer account should\nshow what is available, even if the entire order cannot yet be completed.\n\nBefore payment, an unfulfilled order may be cancelled following the customer's\ndecision. Once money has been received, cancellation requires a separate financial\narrangement. Refund handling is still being prepared; the ordinary cancellation\naction is not available for a paid order.\n\nStatic-address availability depends on the available address resource. The initial\ncheck is not a reservation. The agreed composition and amount remain relevant\nuntil a different arrangement has been accepted by the customer.\n", "validation": {"errors": [{"kind": "transport_or_capture", "message": "TimeoutError('timed out')"}], "links": [], "claim_count": 0, "quote_supported_count": 0, "semantics_reviewed": false, "passed": false}, "claims": null, "raw": ""}, {"path": "corpus/network-handover.md", "source": "# Addresses, ports and static addresses\n\nNetwork handover note, 27 November.\n\nThe coverage answer is a feasibility check for the supplied address. It tells the\ndesk what we currently expect to deliver. It does not allocate a port or hold an\naddress for the customer. If an address is corrected, run the check for the actual\nlocation before treating the earlier answer as useful.\n\nFor the first release we sell 100 and 1000. In some building lists these are still\ncalled home and giga. It is the same pair of packages, not another product range.\nThe availability of the faster package must be checked at the building. A green\nbuilding result is not a promise that every requested extra has been assigned.\n\nStatic means one public v4 address. Sales call it fixed IP, and the desk sometimes\ncalls it white IP. We allocate it when the service is executed. There can be a gap\nbetween the sales check and execution. An available answer in the morning does\nnot guarantee the last free address is still there later.\n\nIf broadband succeeds and the v4 part fails, leave the working broadband alone.\nOn the next attempt finish the outstanding address work. Starting the entire\nconnection over creates confusion about the original start time and makes the\ncustomer think there is a second connection charge. There is no connection charge\nin this launch offer.\n\nTell the desk whether we have a network problem or simply no free static address.\n\"Failed\" by itself sends them to the wrong people. Address allocation and an\naddress actually working for the subscriber are separate things, even if both\nusually happen during the same operation.\n\nOne request should cover one location. The question about a customer with both a\nflat and an office is still a later discussion. Do not promise that the first\naccount screen manages both connections.\n", "validation": {"errors": [{"kind": "transport_or_capture", "message": "RemoteDisconnected('Remote end closed connection without response')"}], "links": [], "claim_count": 0, "quote_supported_count": 0, "semantics_reviewed": false, "passed": false}, "claims": null, "raw": ""}, {"path": "corpus/connection-catch-up.md", "source": "# Connection catch-up\n\n29 November, working notes. Captured during the call, not reviewed minutes.\nParticipants are identified by role because the original desk notes used initials.\n\nSales: The form should stay short. We can ask about the entrance later if needed.\nPeople leave when it looks like an engineer's form.\n\nOperations: Fine, but keep the callback information. \"Check address\" sometimes\nmeans no coverage and sometimes means we just don't know the flat. Those need\ndifferent answers to the customer.\n\nNetwork: The address check can say giga is possible and that there is a static\nleft. It's not holding either for this person. We have discussed this already.\n\nSales: Then let's connect the internet if the address runs out. They can start\nusing it while you sort the extra. We shouldn't make the whole thing look stuck.\n\nOperations: The desk already writes connected on the shift list. On the account\nscreen it still looks unfinished. Can those just be closed automatically?\n\nNetwork: Working internet should stay working. I don't want a retry taking it down.\nWhether the whole order is closed is for you to decide.\n\nFinance: Depends what we tell the customer about the paid IP. Need to check the\nwording. Also please don't promise a refund button this week.\n\nOperations: I'll put the automatic close into a card. Date should be the actual\nconnection date, not whenever someone remembered to press the button.\n\nSales: Okay, let's take that forward.\n\nNotes after the call: nobody assigned the IP follow-up owner. Does \"take forward\"\nmean approved for the first release or bring options back? Need an answer before\ngiving the developer the final acceptance text.\n", "validation": {"errors": [{"kind": "transport_or_capture", "message": "ConnectionResetError(104, 'Connection reset by peer')"}], "links": [], "claim_count": 0, "quote_supported_count": 0, "semantics_reviewed": false, "passed": false}, "claims": null, "raw": ""}]}</script>
+<script>
+const data=JSON.parse(document.querySelector('#dataset').textContent);
+let selectedDocument=0;
+let selectedClaim=null;
+const key='qwen-review-'+data.summary.run_id;
+let annotations={};
+try{annotations=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+const make=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text??'';if(cls)e.className=cls;return e};
+function sourceView(sourceDocument,link){
+ const target=document.querySelector('#source');
+ target.replaceChildren();
+ if(!sourceDocument)return;
+ const chars=Array.from(sourceDocument.source);
+ const ranges=(link?.matches||[]).map(match=>[match.start_char,match.end_char]).sort((a,b)=>a[0]-b[0]);
+ let cursor=0;
+ for(const [start,end] of ranges){
+  if(start<cursor)continue;
+  target.append(document.createTextNode(chars.slice(cursor,start).join('')));
+  target.append(make('mark',chars.slice(start,end).join('')));
+  cursor=end;
+ }
+ target.append(document.createTextNode(chars.slice(cursor).join('')));
+ target.querySelector('mark')?.scrollIntoView({block:'nearest'});
+}
+function render(){
+ const documentData=data.documents[selectedDocument];
+ document.querySelector('#run').textContent=data.summary.run_id;
+ const nav=document.querySelector('#documents');nav.replaceChildren();
+ data.documents.forEach((source,index)=>{
+  const button=make('button',source.path,index===selectedDocument?'active':'');
+  button.onclick=()=>{selectedDocument=index;selectedClaim=null;render()};
+  nav.append(button);
+ });
+ const list=document.querySelector('#claims');list.replaceChildren();
+ const errors=document.querySelector('#errors');
+ errors.textContent=(data.summary.preflight_errors||[]).join(' · ');
+ if(!documentData){sourceView(undefined);return}
+ document.querySelector('#source-title').textContent=documentData.path;
+ sourceView(documentData,documentData.validation.links[selectedClaim]);
+ const results=documentData.claims?.claims;
+ const claims=Array.isArray(results)?results:[];
+ const diagnostics=make('article');
+ diagnostics.append(make('strong',claims.length+' claims · '+documentData.validation.quote_supported_count+' exact quote links · '+documentData.validation.errors.length+' validation errors'));
+ if(documentData.validation.errors.length)diagnostics.append(make('pre',JSON.stringify(documentData.validation.errors,null,2),'bad'));
+ list.append(diagnostics);
+ claims.forEach((value,index)=>{
+  const claim=value&&typeof value==='object'?value:{};
+  const link=documentData.validation.links[index];
+  const id=link?.claim_id||documentData.path+'-'+index;
+  const article=make('article','',selectedClaim===index?'selected':'');
+  const select=make('button',id+' · Show quote');select.onclick=()=>{selectedClaim=index;render()};
+  article.append(select,make('p','Quote provenance: '+(link?.match_status||'invalid'),link?.matches.length?'tag':'bad'));
+  const values=make('dl');
+  for(const field of ['participant','speaker','action','object','condition','result','negation','modality','statement_type','decision_status','temporal_scope','scope']){
+   values.append(make('dt',field),make('dd',claim[field]===null?'UNKNOWN':String(claim[field])));
+  }
+  article.append(values,make('div',claim.quote,'quote'));
+  article.append(make('p','Unknowns: '+JSON.stringify(claim.unknowns)),make('p','Ambiguities: '+JSON.stringify(claim.ambiguities)));
+  const review=make('select');
+  review.setAttribute('aria-label','Manual judgement '+id);
+  for(const value of ['unreviewed','accept','revise','reject']){
+   const option=make('option',value);option.value=value;review.append(option);
+  }
+  const note=make('textarea');note.placeholder='Manual review note';note.setAttribute('aria-label','Review note '+id);
+  review.value=annotations[id]?.judgement||'unreviewed';note.value=annotations[id]?.note||'';
+  const save=()=>{annotations[id]={judgement:review.value,note:note.value};localStorage.setItem(key,JSON.stringify(annotations))};
+  review.onchange=save;note.oninput=save;article.append(review,note);list.append(article);
+ });
+ const raw=make('details');raw.append(make('summary','Full model answer and reasoning'),make('pre',documentData.raw));list.append(raw);
+}
+document.querySelector('#export').onclick=()=>{
+ const artifact={run_id:data.summary.run_id,exported_at:new Date().toISOString(),annotations};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(artifact,null,2)],{type:'application/json'}));
+ const anchor=document.createElement('a');anchor.href=url;anchor.download=data.summary.run_id+'-manual-review.json';anchor.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+render();
+</script></html>
