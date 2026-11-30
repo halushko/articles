@@ -1,0 +1,2997 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Лінія teaching ISP API",
+    "version": "0.1.0",
+    "description": "Local TM Forum-inspired adaptation. Business entities and status codes are local. Role headers are a demo boundary, without production authentication. All money is minor UAH. Idempotency replays are persisted across restart. expectedRevision is optional and used by UI to reject stale commands."
+  },
+  "servers": [
+    {
+      "url": "/api/v0"
+    }
+  ],
+  "paths": {
+    "/catalog": {
+      "get": {
+        "summary": "Read catalog",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/version": {
+      "get": {
+        "summary": "Read pinned component versions",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications": {
+      "get": {
+        "summary": "List role-visible application snapshots",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Snapshot"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Submit connection intent",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Application"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApplicationInput"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}": {
+      "get": {
+        "summary": "Read application and linked entities",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}": {
+      "get": {
+        "summary": "Read order and linked entities",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/qualifications/{id}": {
+      "get": {
+        "summary": "Read qualification snapshot",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}/claim": {
+      "post": {
+        "summary": "Take ownership",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Command"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}/clarification": {
+      "post": {
+        "summary": "Request public clarification",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Message"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}/qualifications": {
+      "post": {
+        "summary": "Check commercial and technical feasibility",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QualificationInput"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}/clarification-response": {
+      "post": {
+        "summary": "Respond with clarification",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClarificationResponse"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}/accept-terms": {
+      "post": {
+        "summary": "Accept exact offer revision and create order",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AcceptTerms"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}/cancel": {
+      "post": {
+        "summary": "Cancel intent before acceptance",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cancel"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/appointment": {
+      "post": {
+        "summary": "appointment",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AppointmentInput"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/ready": {
+      "post": {
+        "summary": "ready",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Command"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/activate": {
+      "post": {
+        "summary": "activate",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActivationInput"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/cancel": {
+      "post": {
+        "summary": "cancel",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cancel"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/agreements/{id}/signature": {
+      "post": {
+        "summary": "Attempt signature",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SignatureInput"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/invoices/{id}/payment-attempts": {
+      "post": {
+        "summary": "Attempt first-month payment",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PaymentInput"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/applications/{id}/notes": {
+      "get": {
+        "summary": "Read internal notes",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Add internal note",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NoteInput"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/events": {
+      "get": {
+        "summary": "Read public event evidence",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Event"
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/archive": {
+      "get": {
+        "summary": "Read previous-model applications",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "subscriber",
+                "operator"
+              ],
+              "default": "subscriber"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          },
+          {
+            "name": "X-Legacy-Ids",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Comma-separated legacy IDs belonging to this demo browser. Operator sees all."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/reset": {
+      "post": {
+        "summary": "Explicit scoped test reset",
+        "parameters": [
+          {
+            "name": "X-Demo-Role",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "operator"
+              ],
+              "default": "operator"
+            }
+          },
+          {
+            "name": "X-Demo-Actor",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Teaching role context. Default demo-subscriber or operator-1."
+          },
+          {
+            "name": "X-Client-Source",
+            "in": "header",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Audit source label, UI or REST."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Invalid transition, stale revision or idempotency conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ResetInput"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Address": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "street": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "building": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "apartment": {
+            "type": "string",
+            "maxLength": 200
+          }
+        },
+        "required": [
+          "city",
+          "street",
+          "building"
+        ]
+      },
+      "ApplicationInput": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "phone": {
+            "type": "string",
+            "pattern": "^\\+?[\\d ()-]{7,30}$"
+          },
+          "email": {
+            "type": "string"
+          },
+          "address": {
+            "$ref": "#/components/schemas/Address"
+          },
+          "offeringId": {
+            "type": "string",
+            "enum": [
+              "internet-100",
+              "internet-1000"
+            ]
+          },
+          "ipv4": {
+            "type": "boolean",
+            "default": false
+          },
+          "desiredDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "sourceLegacyId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "phone",
+          "address",
+          "offeringId"
+        ]
+      },
+      "QualificationInput": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "simulation": {
+            "type": "object",
+            "properties": {
+              "network": {
+                "type": "string",
+                "enum": [
+                  "gigabit",
+                  "hundred",
+                  "none",
+                  "clarify",
+                  "unavailable"
+                ],
+                "default": "gigabit"
+              },
+              "ipv4": {
+                "type": "string",
+                "enum": [
+                  "available",
+                  "exhausted"
+                ],
+                "default": "available"
+              },
+              "visit": {
+                "type": "boolean",
+                "default": true
+              },
+              "estimateDays": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 60,
+                "default": 3
+              }
+            },
+            "required": []
+          }
+        },
+        "required": []
+      },
+      "Message": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "message"
+        ]
+      },
+      "ClarificationResponse": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "address": {
+            "$ref": "#/components/schemas/Address"
+          }
+        },
+        "required": [
+          "message"
+        ]
+      },
+      "Cancel": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "reason"
+        ]
+      },
+      "AcceptTerms": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "offerRevision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "offerRevision"
+        ]
+      },
+      "AppointmentInput": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "start": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "end": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "reason"
+        ]
+      },
+      "SignatureInput": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "refused",
+              "provider_unavailable"
+            ]
+          }
+        },
+        "required": [
+          "outcome"
+        ]
+      },
+      "PaymentInput": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "bank_declined",
+              "provider_unavailable"
+            ]
+          }
+        },
+        "required": [
+          "outcome"
+        ]
+      },
+      "ActivationInput": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "network_failed",
+              "ipv4_failed",
+              "pool_exhausted"
+            ],
+            "default": "confirmed"
+          }
+        },
+        "required": []
+      },
+      "NoteInput": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "ResetInput": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "string",
+            "enum": [
+              "v0",
+              "all"
+            ]
+          },
+          "confirm": {
+            "type": "string",
+            "enum": [
+              "RESET"
+            ]
+          },
+          "archiveConfirm": {
+            "type": "string",
+            "enum": [
+              "DELETE ARCHIVE"
+            ]
+          }
+        },
+        "required": [
+          "scope",
+          "confirm"
+        ]
+      },
+      "Command": {
+        "type": "object",
+        "properties": {
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": []
+      },
+      "Offer": {
+        "type": "object",
+        "properties": {
+          "offeringId": {
+            "type": "string"
+          },
+          "speed": {
+            "type": "integer"
+          },
+          "ipv4": {
+            "type": "boolean"
+          },
+          "monthlyMinor": {
+            "type": "integer"
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "UAH"
+            ]
+          },
+          "connectionMinor": {
+            "type": "integer",
+            "enum": [
+              0
+            ]
+          },
+          "catalogVersion": {
+            "type": "string"
+          }
+        },
+        "required": []
+      },
+      "Application": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "number": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "integer"
+          },
+          "subscriberId": {
+            "type": "string"
+          },
+          "requested": {
+            "$ref": "#/components/schemas/Offer"
+          },
+          "proposal": {
+            "$ref": "#/components/schemas/Offer"
+          },
+          "orderId": {
+            "type": "string"
+          },
+          "qualificationId": {
+            "type": "string"
+          },
+          "offerRevision": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "address": {
+            "$ref": "#/components/schemas/Address"
+          },
+          "desiredDate": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "assignedTo": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sourceLegacyId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          }
+        },
+        "required": []
+      },
+      "Snapshot": {
+        "type": "object",
+        "properties": {
+          "application": {
+            "$ref": "#/components/schemas/Application"
+          },
+          "qualification": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "order": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "agreement": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "invoice": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "appointment": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "inventory": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Event"
+            }
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "Operator projection only"
+          }
+        },
+        "required": []
+      },
+      "Event": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "createdAt": {
+            "type": "string"
+          },
+          "applicationId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "action": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "actorId": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "correlationId": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": []
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "fields": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "entity": {
+            "type": "string"
+          },
+          "currentState": {
+            "type": "string"
+          },
+          "currentRevision": {
+            "type": "integer"
+          }
+        },
+        "required": []
+      }
+    }
+  }
+}
