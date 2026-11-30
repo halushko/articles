@@ -61,6 +61,12 @@ class ConnectionTest(unittest.TestCase):
         self.call(path + "/activate", 409, {})
         self.assertEqual(self.call(path)["status"], "payment_declined")
 
+    def test_pinned_version(self):
+        version = self.call("/version")
+        self.assertEqual(len(version["components"]), 6)
+        for sha in version["components"].values():
+            self.assertRegex(sha, r"^[0-9a-f]{40}$")
+
     def test_external_failure_and_events(self):
         path = self.create()
         result = self.call(path + "/signature", 200, {"decision": "reject", "reason": "provider_unavailable"})
