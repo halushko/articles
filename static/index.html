@@ -1,36 +1,3 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Scopus 2026 · Подключение интернета</title>
-  <link rel="stylesheet" href="/style.css">
-  <script defer src="/app.js"></script>
-</head>
-<body>
-  <header><strong>Scopus 2026</strong><span>Домашний интернет</span></header>
-  <main>
-    <nav aria-label="Режим работы">
-      <button type="button" data-view="subscriber" aria-pressed="true">Кабинет абонента</button>
-      <button type="button" data-view="operator" aria-pressed="false">Портал оператора</button>
-    </nav>
-    <section id="subscriber">
-      <h1>Подключить интернет</h1>
-      <p>100 Мбит/с · 300 ₴ за подключение</p>
-      <form id="application">
-        <label>Имя<input name="name" required maxlength="200" autocomplete="name"></label>
-        <label>Адрес подключения<input name="address" required maxlength="200" autocomplete="street-address"></label>
-        <button type="submit">Подать заявку</button>
-      </form>
-    </section>
-    <section class="queue" aria-labelledby="queue-title">
-      <div class="section-heading">
-        <h2 id="queue-title">Мои заявки</h2>
-        <button type="button" class="secondary" id="refresh">Обновить</button>
-      </div>
-      <p id="message" role="status"></p>
-      <div id="applications"></div>
-    </section>
-  </main>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Scopus ISP Research Lab</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><strong>Scopus ISP</strong><span>Research Lab · 2026</span><select id="language" aria-label="Language"><option value="en">English</option><option value="uk">Українська</option></select></header><main><nav id="tabs"></nav><p id="message" role="status"></p><div id="content"></div></main></body></html>

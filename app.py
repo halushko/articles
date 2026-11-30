@@ -34,41 +34,54 @@ class APIError(Exception):
 def lookup(db, identifier):
     row = db.execute("SELECT data FROM applications WHERE id = ?", (identifier,)).fetchone()
     if row is None:
-        raise APIError(404, "Заявка не найдена.")
+        raise APIError(404, "Application not found.")
     return json.loads(row[0])
+
+
+def event(db, identifier, action, state, reason):
+    db.execute("INSERT INTO events(application_id, action, state, reason) VALUES (?, ?, ?, ?)",
+               (identifier, action, state, reason))
 
 
 def create(db, data):
     fields = {key: data.get(key) for key in ("name", "address")}
     for value in fields.values():
         if not isinstance(value, str) or not 1 <= len(value.strip()) <= 200:
-            raise APIError(400, "Укажите имя и адрес длиной от 1 до 200 символов.")
+            raise APIError(400, "Name and address must contain 1–200 characters.")
     name, address = (value.strip() for value in fields.values())
     record = {
         "id": uuid4().hex, "name": name, "address": address,
         "status": "awaiting_signature", "contract": contracts.issue(address), "payment": None,
     }
     db.execute("INSERT INTO applications (id, data) VALUES (?, ?)", (record["id"], json.dumps(record)))
+    event(db, record["id"], "application_created", record["status"], "subscriber_request")
     return record
 
 
 def transition(db, identifier, action, data):
     decision = data.get("decision") if action != "activate" else "approve"
     if decision not in ("approve", "reject"):
-        raise APIError(400, "Допустимые решения — approve и reject.")
+        raise APIError(400, "Decision must be approve or reject.")
+    reason = data.get("reason", "bank_declined" if action == "payment" and decision == "reject" else
+                      "subscriber_refused" if decision == "reject" else "confirmed")
+    allowed = ("bank_declined", "provider_unavailable", "subscriber_refused", "confirmed")
+    if reason not in allowed:
+        raise APIError(400, "Unknown simulation reason.")
     db.execute("BEGIN IMMEDIATE")
     record = lookup(db, identifier)
     current, approved, rejected = TRANSITIONS[action]
     if record["status"] != current:
-        raise APIError(409, "Операция недоступна в текущем статусе заявки.")
+        raise APIError(409, "Operation unavailable in the current state.")
     if action == "signature":
         record["contract"] = signing.resolve(record["contract"], decision)
         if decision == "approve":
             record["payment"] = billing.issue()
     if action == "payment":
         record["payment"] = billing.resolve(record["payment"], decision)
+    record["reason"] = reason
     record["status"] = approved if decision == "approve" else rejected
     db.execute("UPDATE applications SET data = ? WHERE id = ?", (json.dumps(record), identifier))
+    event(db, identifier, action, record["status"], reason)
     return record
 
 
@@ -90,16 +103,27 @@ class Handler(BaseHTTPRequestHandler):
             if not isinstance(data, dict):
                 raise ValueError
         except ValueError:
-            raise APIError(400, "Ожидается объект JSON до 16 КБ.") from None
+            raise APIError(400, "Expected a JSON object up to 16 KB.") from None
         return data
 
     def route(self, db, path):
         if path == "/api/health" and self.command == "GET":
             db.execute("SELECT 1 FROM applications LIMIT 1").fetchone()
             return 200, {"status": "ok"}
+        if path == "/api/events" and self.command == "GET":
+            rows = db.execute("SELECT id, created_at, application_id, action, state, reason FROM events ORDER BY id DESC")
+            return 200, [dict(zip(("id", "created_at", "application_id", "action", "state", "reason"), row)) for row in rows]
+        if path == "/api/reset" and self.command == "POST":
+            if self.read_json().get("confirm") != "RESET":
+                raise APIError(400, "Explicit RESET confirmation required.")
+            db.execute("BEGIN IMMEDIATE")
+            db.execute("DELETE FROM applications")
+            db.execute("DELETE FROM events")
+            event(db, None, "reset", "empty", "researcher_reset")
+            return 200, {"status": "reset"}
         parts = path.split("/")
         if parts[:3] != ["", "api", "applications"]:
-            raise APIError(404, "Маршрут не найден.")
+            raise APIError(404, "Route not found.")
         if len(parts) == 3:
             if self.command == "POST":
                 return 201, create(db, self.read_json())
@@ -109,7 +133,7 @@ class Handler(BaseHTTPRequestHandler):
             return 200, lookup(db, parts[3])
         if len(parts) == 5 and self.command == "POST" and parts[4] in TRANSITIONS:
             return 200, transition(db, parts[3], parts[4], self.read_json())
-        raise APIError(404, "Маршрут не найден.")
+        raise APIError(404, "Route not found.")
 
     def dispatch(self):
         path = urlsplit(self.path).path
@@ -132,4 +156,5 @@ if __name__ == "__main__":
     DATABASE.parent.mkdir(parents=True, exist_ok=True)
     with closing(sqlite3.connect(DATABASE)) as db, db:
         db.execute("CREATE TABLE IF NOT EXISTS applications (id TEXT NOT NULL UNIQUE, data TEXT NOT NULL)")
+        db.execute("CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY, created_at TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')), application_id TEXT, action TEXT, state TEXT, reason TEXT)")
     ThreadingHTTPServer((os.environ.get("HOST", "127.0.0.1"), 8080), Handler).serve_forever()

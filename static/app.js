@@ -1,117 +1,67 @@
-const form = document.querySelector('#application');
-const list = document.querySelector('#applications');
-const message = document.querySelector('#message');
-const tabs = document.querySelectorAll('[data-view]');
-const stored = JSON.parse(localStorage.getItem('scopusApplications') || '[]');
-const own = new Set(stored);
+let lang = localStorage.getItem('language') || 'en';
 let view = 'subscriber';
-let busy = false;
-
-const statuses = {
-  awaiting_signature: 'Ожидает подписания',
-  awaiting_payment: 'Ожидает оплаты',
-  ready_to_activate: 'Готова к активации',
-  active: 'Услуга активна',
-  signature_refused: 'Отказ от подписания',
-  payment_declined: 'Оплата отклонена',
+const own = new Set(JSON.parse(localStorage.getItem('scopusApplications') || '[]'));
+const words = {
+ en: ['Subscriber account','Operator workspace','Documentation','Connect your home','100 Mbps · Connection fee UAH 300','Full name','Service address','Submit application','My applications','Service desk · Connection orders','Refresh','No applications','Confirm signature','Reject signature','Confirm payment','Simulate bank decline','Simulate signing provider failure','Activate service','Event journal','Reset test data','Type RESET to delete all test data','Agreement','Invoice','Application'],
+ uk: ['Кабінет абонента','Робоче місце оператора','Документація','Підключіть домашній інтернет','100 Мбіт/с · Підключення 300 ₴','Повне ім’я','Адреса підключення','Подати заявку','Мої заявки','Служба підтримки · Заявки на підключення','Оновити','Заявок немає','Підтвердити підпис','Відхилити підпис','Підтвердити оплату','Імітувати відмову банку','Імітувати збій сервісу підпису','Активувати послугу','Журнал подій','Скинути тестові дані','Введіть RESET для видалення всіх тестових даних','Договір','Рахунок','Заявка']
 };
-
-function element(tag, text, className) {
-  const node = document.createElement(tag);
-  if (text) node.textContent = text;
-  if (className) node.className = className;
-  return node;
+const states = {
+ en: ['Awaiting signature','Awaiting payment','Ready for activation','Active','Signature refused','Payment declined'],
+ uk: ['Очікує підпису','Очікує оплати','Готова до активації','Активна','Підпис відхилено','Оплату відхилено']
+};
+const keys = ['awaiting_signature','awaiting_payment','ready_to_activate','active','signature_refused','payment_declined'];
+const t = i => words[lang][i];
+function node(tag,text,cls) { const n=document.createElement(tag); n.textContent=text || ''; if(cls)n.className=cls; return n; }
+async function request(path,data) {
+ const r=await fetch('/api'+path,data===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+ const result=await r.json(); if(!r.ok)throw Error(result.error); return result;
 }
-
-async function api(path, data) {
-  const response = await fetch('/api/applications' + path, data === undefined ? {} : {
-    method: 'POST',
-    headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify(data),
-  });
-  const result = await response.json();
-  if (!response.ok) throw new Error(result.error);
-  return result;
+function button(label,action,cls) {
+ const b=node('button',label,cls); b.onclick=async()=>{b.disabled=true;try{await action();await render();}catch(e){document.querySelector('#message').textContent=e.message;}finally{b.disabled=false;}}; return b;
 }
-
-function action(label, record, operation, body, className) {
-  const button = element('button', label, className);
-  button.addEventListener('click', () => run(async () => {
-    await api('/' + record.id + '/' + operation, body);
-    await refresh();
-  }));
-  return button;
+async function render() {
+ document.documentElement.lang=lang;
+ document.querySelector('#language').value=lang;
+ const tabs=document.querySelector('#tabs'); tabs.replaceChildren();
+ ['subscriber','operator','docs'].forEach((v,i)=>{const b=button(t(i),()=>{view=v;});b.setAttribute('aria-pressed',view===v);tabs.append(b);});
+ const content=document.querySelector('#content');content.replaceChildren();
+ if(view==='docs'){
+ const section=node('section');section.append(node('h1',t(2)));
+ const text=lang==='en'
+ ? 'Baseline v2. Submit application → sign agreement → pay invoice → operator activates service. Signature refusal and bank decline are terminal outcomes. Start a new application to retry. Provider failure is recorded as an external signing factor. Every accepted transition is atomic and recorded with a UTC timestamp, application ID and reason. HTTP 409 prevents invalid or duplicate transitions. HTTP 400 indicates invalid input. Historical records created before v2 remain readable. Reset removes applications and events and creates a reset event. Roles are simulated without authentication. UI and Postman use the same REST endpoints.'
+ : 'Еталон v2. Заявка → підписання договору → оплата рахунку → активація оператором. Відмова від підпису та відмова банку завершують заявку. Для повторної спроби створіть нову заявку. Збій сервісу підпису фіксується як зовнішній чинник. Кожний прийнятий перехід атомарно записується з часом UTC, ID заявки та причиною. HTTP 409 забороняє некоректні та повторні переходи. HTTP 400 означає некоректні дані. Попередні записи залишаються доступними. Скидання видаляє заявки й події та створює подію скидання. Ролі імітуються без автентифікації. Інтерфейс і Postman використовують однакові REST API.';
+ section.append(node('p',text),node('pre','POST /api/applications\nGET /api/applications\nPOST /api/applications/{id}/signature\nPOST /api/applications/{id}/payment\nPOST /api/applications/{id}/activate\nGET /api/events\nPOST /api/reset {"confirm":"RESET"}'));content.append(section);return;
+ }
+ if(view==='subscriber'){
+ const section=node('section');section.append(node('h1',t(3)),node('p',t(4)));
+ const form=node('form');
+ ['name','address'].forEach((key,i)=>{const label=node('label',t(5+i));const input=node('input');input.name=key;input.required=true;input.maxLength=200;label.append(input);form.append(label);});
+ const submit=node('button',t(7));form.append(submit);
+ form.onsubmit=async e=>{e.preventDefault();submit.disabled=true;try{const r=await request('/applications',Object.fromEntries(new FormData(form)));own.add(r.id);localStorage.setItem('scopusApplications',JSON.stringify([...own]));await render();}catch(error){document.querySelector('#message').textContent=error.message;}finally{submit.disabled=false;}};
+ section.append(form);content.append(section);
+ }
+ const section=node('section','','queue');section.append(node('h2',t(view==='operator'?9:8)),button(t(10),async()=>{}));
+ const records=await request('/applications');
+ const visible=records.filter(r=>view==='operator'||own.has(r.id));
+ if(!visible.length)section.append(node('p',t(11)));
+ for(const r of visible){
+ const article=node('article');article.append(node('h3',r.name),node('p',r.address),node('span',states[lang][keys.indexOf(r.status)],'status'),node('p',t(23)+' '+r.id),node('p',t(21)+' '+r.contract.id));
+ if(r.payment)article.append(node('p',t(22)+' '+r.payment.id+' · UAH '+r.payment.amount_minor/100));
+ if(r.reason)article.append(node('code',r.reason));
+ const actions=node('div','','actions');
+ const act=(label,operation,decision,reason)=>actions.append(button(label,()=>request('/applications/'+r.id+'/'+operation,{decision,reason})));
+ if(view==='subscriber'&&r.status==='awaiting_signature'){act(t(12),'signature','approve','confirmed');act(t(13),'signature','reject','subscriber_refused');act(t(16),'signature','reject','provider_unavailable');}
+ if(view==='subscriber'&&r.status==='awaiting_payment'){act(t(14),'payment','approve','confirmed');act(t(15),'payment','reject','bank_declined');}
+ if(view==='operator'&&r.status==='ready_to_activate')act(t(17),'activate','approve','confirmed');
+ article.append(actions);section.append(article);
+ }
+ content.append(section);
+ if(view==='operator'){
+ const journal=node('section','','queue');journal.append(node('h2',t(18)));
+ journal.append(button(t(19),async()=>{if(prompt(t(20))==='RESET'){await request('/reset',{confirm:'RESET'});own.clear();localStorage.removeItem('scopusApplications');}},'reject'));
+ for(const e of await request('/events'))journal.append(node('p',e.created_at+' · '+e.action+' · '+(e.application_id||'—')+' · '+e.state+' · '+e.reason));
+ content.append(journal);
+ }
 }
-
-function card(record, currentView) {
-  const row = element('article');
-  const heading = element('div', '', 'record-heading');
-  heading.append(element('h3', record.name), element('span', statuses[record.status], 'status'));
-  row.append(heading, element('p', record.address), element('p', 'Заявка ' + record.id.slice(0, 8)));
-  row.append(element('p', record.contract.title + ' № ' + record.contract.id.slice(0, 8)));
-  if (record.payment) {
-    const total = new Intl.NumberFormat('ru', {style: 'currency', currency: record.payment.currency});
-    row.append(element('p', 'Счёт № ' + record.payment.id.slice(0, 8) + ' · ' + total.format(record.payment.amount_minor / 100)));
-  }
-  const actions = element('div', '', 'actions');
-  if (currentView === 'subscriber' && record.status === 'awaiting_signature') {
-    actions.append(action('Подписать договор', record, 'signature', {decision: 'approve'}),
-      action('Отказаться от подписания', record, 'signature', {decision: 'reject'}, 'reject'));
-  }
-  if (currentView === 'subscriber' && record.status === 'awaiting_payment') {
-    actions.append(action('Подтвердить оплату', record, 'payment', {decision: 'approve'}),
-      action('Отклонить оплату', record, 'payment', {decision: 'reject'}, 'reject'));
-  }
-  if (currentView === 'operator' && record.status === 'ready_to_activate') {
-    actions.append(action('Активировать услугу', record, 'activate', {}));
-  }
-  if (actions.childElementCount) row.append(actions);
-  return row;
-}
-
-async function refresh() {
-  const records = await api('');
-  const currentView = view;
-  const visible = currentView === 'operator' ? records : records.filter(record => own.has(record.id));
-  list.replaceChildren(...(visible.length ? visible.map(record => card(record, currentView)) : [element('p', 'Заявок пока нет.')]));
-}
-
-async function run(operation) {
-  if (busy) return;
-  busy = true;
-  message.textContent = '';
-  document.querySelector('main').setAttribute('aria-busy', 'true');
-  const buttons = document.querySelectorAll('main button');
-  buttons.forEach(button => { button.disabled = true; });
-  try {
-    await operation();
-  } catch (error) {
-    message.textContent = error.message || 'Не удалось выполнить запрос.';
-  } finally {
-    busy = false;
-    buttons.forEach(button => { button.disabled = false; });
-    document.querySelector('main').removeAttribute('aria-busy');
-  }
-}
-
-form.addEventListener('submit', event => {
-  event.preventDefault();
-  run(async () => {
-    const record = await api('', Object.fromEntries(new FormData(form)));
-    own.add(record.id);
-    localStorage.setItem('scopusApplications', JSON.stringify([...own]));
-    form.reset();
-    await refresh();
-  });
-});
-
-tabs.forEach(tab => tab.addEventListener('click', () => run(async () => {
-  view = tab.dataset.view;
-  tabs.forEach(button => button.setAttribute('aria-pressed', String(button === tab)));
-  document.querySelector('#subscriber').hidden = view !== 'subscriber';
-  document.querySelector('#queue-title').textContent = view === 'subscriber' ? 'Мои заявки' : 'Все заявки';
-  list.replaceChildren();
-  await refresh();
-})));
-document.querySelector('#refresh').addEventListener('click', () => run(refresh));
-run(refresh);
+document.querySelector('#language').onchange=async e=>{lang=e.target.value;localStorage.setItem('language',lang);await render();};
+render().catch(e=>{document.querySelector('#message').textContent=e.message;});
