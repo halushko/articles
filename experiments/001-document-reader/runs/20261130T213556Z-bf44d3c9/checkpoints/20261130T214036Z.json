@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-30T21:40:36.963949+00:00",
+  "state": "in_progress",
+  "profile": "claims-v1-cpu-profile",
+  "document": "corpus/starting-service.md",
+  "observation": "At 21:40:08 UTC the engine reported around 1851 generated tokens and 8.8 tokens/s average.",
+  "stopping_rule": "No further model/profile changes. A repeated timeout or unparseable result ends the observation; preserve the outcome.",
+  "user_authorization": "Autonomous observation; publish results and stop if progress becomes futile."
+}
