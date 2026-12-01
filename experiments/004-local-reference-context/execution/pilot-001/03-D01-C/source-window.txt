@@ -1,0 +1,4 @@
+We will not switch your package without asking.
+
+A fixed public IPv4 address costs UAH 80 per month and can be added to either
+package. It is supplied when the internet is connected.

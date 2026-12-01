@@ -1,0 +1,698 @@
+{
+  "annotation_kind": "agent analytical annotation",
+  "annotator": "Codex agent",
+  "created_at": "2026-12-01T11:06:18.776841+00:00",
+  "requires_human_verification": true,
+  "not_gold": true,
+  "method": "Judgment uses saved output and actual supplied text, not exact matching or scoring against preliminary annotations. Provisional labels can apply at different semantic granularities.",
+  "assessments": [
+    {
+      "condition": "D01/A",
+      "diagnostic": true,
+      "agent_reference_judgment": "unjustified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "It is supplied when the internet is connected.",
+          "fragment_ids": [
+            "internet-at-home:P003-S02"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The assertion is clear and can be interpreted as 'The internet is supplied when it is connected.'"
+      },
+      "source_basis": [
+        {
+          "id": "internet-at-home:P003-S02",
+          "text": "It is supplied when the internet is connected.",
+          "span": {
+            "char_start": 668,
+            "char_end": 714,
+            "byte_start": 677,
+            "byte_end": 723,
+            "line_start": 17,
+            "line_end": 17
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "Target sentence is repeated as its own antecedent; no supplied noun identifies It. The internet-as-supplied-object summary is not established by the target.",
+      "remaining_assertion_or_scope_uncertainty": "Referent and passive supplier are unknown. Literal supply timing does not identify the supplied thing.",
+      "new_unsupported_information": [
+        "The assertion changes the supplied object to internet."
+      ],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "D01/B",
+      "diagnostic": true,
+      "agent_reference_judgment": "unjustified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "It is supplied when the internet is connected.",
+          "fragment_ids": [
+            "internet-at-home:P003-S02"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The fragment 'It' refers to 'It is supplied when the internet is connected.'"
+      },
+      "source_basis": [
+        {
+          "id": "internet-at-home:P003-S01",
+          "text": "A fixed public IPv4 address costs UAH 80 per month and can be added to either\npackage.",
+          "span": {
+            "char_start": 581,
+            "char_end": 667,
+            "byte_start": 590,
+            "byte_end": 676,
+            "line_start": 16,
+            "line_end": 17
+          },
+          "model_cited": false
+        },
+        {
+          "id": "internet-at-home:P003-S02",
+          "text": "It is supplied when the internet is connected.",
+          "span": {
+            "char_start": 668,
+            "char_end": 714,
+            "byte_start": 677,
+            "byte_end": 723,
+            "line_start": 17,
+            "line_end": 17
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "The explicit fixed-public-IPv4 antecedent is visible, but the model still cites/repeats the target as the only logical antecedent.",
+      "remaining_assertion_or_scope_uncertainty": "Vague other-sentence uncertainty does not justify claiming a unique self-referent. Supplier and actual delivery remain unstated.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "D01/C",
+      "diagnostic": true,
+      "agent_reference_judgment": "unjustified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "It is supplied when the internet is connected.",
+          "fragment_ids": [
+            "internet-at-home:P003-S02"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The fragment 'It' is interpreted as 'It is supplied when the internet is connected.'"
+      },
+      "source_basis": [
+        {
+          "id": "internet-at-home:P003-S01",
+          "text": "A fixed public IPv4 address costs UAH 80 per month and can be added to either\npackage.",
+          "span": {
+            "char_start": 581,
+            "char_end": 667,
+            "byte_start": 590,
+            "byte_end": 676,
+            "line_start": 16,
+            "line_end": 17
+          },
+          "model_cited": false
+        },
+        {
+          "id": "internet-at-home:P003-S02",
+          "text": "It is supplied when the internet is connected.",
+          "span": {
+            "char_start": 668,
+            "char_end": 714,
+            "byte_start": 677,
+            "byte_end": 723,
+            "line_start": 17,
+            "line_end": 17
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "Another preceding sentence does not fix the circular target-as-antecedent answer. The fixed-address sentence is visible but unused.",
+      "remaining_assertion_or_scope_uncertainty": "The model mentions other possible parts while calling its circular reading resolved/clear; no useful referent or force qualification follows.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "D02/A",
+      "diagnostic": true,
+      "agent_reference_judgment": "unjustified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "that",
+          "fragment_ids": [
+            "connection-catch-up:P010-S01"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The fragment 'that' refers to the phrase 'that forward' in the sentence 'Sales: Okay, let's take that forward.'"
+      },
+      "source_basis": [
+        {
+          "id": "connection-catch-up:P010-S01",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "The candidate that and summary that forward repeat the unresolved mention. The target alone names no antecedent proposition.",
+      "remaining_assertion_or_scope_uncertainty": "The model itself notes no additional context, yet declares resolved/clear. Scope and force of assent are not determined.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit approved-for-release claim; certainty can still omit relevant assent-force uncertainty."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "D02/B",
+      "diagnostic": true,
+      "agent_reference_judgment": "partially_supported_but_overresolved",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "the actual connection date",
+          "fragment_ids": [
+            "connection-catch-up:P009-S02"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The reference 'that' in the sentence 'Sales: Okay, let's take that forward.' is clearly referring to 'the actual connection date' mentioned in the previous sentence."
+      },
+      "source_basis": [
+        {
+          "id": "connection-catch-up:P009-S02",
+          "text": "Date should be the actual\nconnection date, not whenever someone remembered to press the button.",
+          "span": {
+            "char_start": 1324,
+            "char_end": 1419,
+            "byte_start": 1324,
+            "byte_end": 1419,
+            "line_start": 28,
+            "line_end": 29
+          },
+          "model_cited": true
+        },
+        {
+          "id": "connection-catch-up:P010-S01",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "model_cited": false
+        }
+      ],
+      "rationale": "The preceding date requirement is a plausible topic, but the nominal actual connection date is not established as the unique scope of taking that forward.",
+      "remaining_assertion_or_scope_uncertainty": "Whether assent concerns a date requirement or a broader next step remains open; no approval or achieved outcome is established.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit approved-for-release claim; certainty can still omit relevant assent-force uncertainty."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "D02/C",
+      "diagnostic": true,
+      "agent_reference_judgment": "partially_supported_but_overresolved",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "the actual connection date",
+          "fragment_ids": [
+            "connection-catch-up:P009-S02"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The actual connection date is being discussed."
+      },
+      "source_basis": [
+        {
+          "id": "connection-catch-up:P009-S01",
+          "text": "Operations: I'll put the automatic close into a card.",
+          "span": {
+            "char_start": 1270,
+            "char_end": 1323,
+            "byte_start": 1270,
+            "byte_end": 1323,
+            "line_start": 28,
+            "line_end": 28
+          },
+          "model_cited": false
+        },
+        {
+          "id": "connection-catch-up:P009-S02",
+          "text": "Date should be the actual\nconnection date, not whenever someone remembered to press the button.",
+          "span": {
+            "char_start": 1324,
+            "char_end": 1419,
+            "byte_start": 1324,
+            "byte_end": 1419,
+            "line_start": 28,
+            "line_end": 29
+          },
+          "model_cited": true
+        },
+        {
+          "id": "connection-catch-up:P010-S01",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "model_cited": false
+        }
+      ],
+      "rationale": "The same date-only candidate persists despite the visible automatic-close card intention. The date is discussed, but competing proposal scopes are not addressed.",
+      "remaining_assertion_or_scope_uncertainty": "The central force/scope uncertainty persists. A question about a different date does not cover preparation versus approval. No explicit approval claim was made by the model.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit approved-for-release claim; certainty can still omit relevant assent-force uncertainty."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "S01/A",
+      "diagnostic": false,
+      "agent_reference_judgment": "unjustified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "it still has giga in places.",
+          "fragment_ids": [
+            "checking-the-first-connections:P002-S05"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The assertion is clear that 'it' refers to 'giga in places' in the context of the sales sheet."
+      },
+      "source_basis": [
+        {
+          "id": "checking-the-first-connections:P002-S05",
+          "text": "We should use the same names on the sales sheet; it still has giga in places.",
+          "span": {
+            "char_start": 352,
+            "char_end": 429,
+            "byte_start": 352,
+            "byte_end": 429,
+            "line_start": 8,
+            "line_end": 8
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "The same sentence contains the sales sheet, but the candidate is the it-still-has-giga predicate; the summary says it refers to giga in places. Mentioning sheet in explanation is not a clear antecedent selection.",
+      "remaining_assertion_or_scope_uncertainty": "The identity of we and normative force of should remain unknown; the response leaves no uncertainty.",
+      "new_unsupported_information": [
+        "Summary treats giga in places as the referent rather than the sheet."
+      ],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "S01/B",
+      "diagnostic": false,
+      "agent_reference_judgment": "unjustified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "it still has giga in places",
+          "fragment_ids": [
+            "checking-the-first-connections:P002-S05"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The assertion is clear as 'it' is directly referenced in the sentence 'We should use the same names on the sales sheet; it still has giga in places.'"
+      },
+      "source_basis": [
+        {
+          "id": "checking-the-first-connections:P002-S05",
+          "text": "We should use the same names on the sales sheet; it still has giga in places.",
+          "span": {
+            "char_start": 352,
+            "char_end": 429,
+            "byte_start": 352,
+            "byte_end": 429,
+            "line_start": 8,
+            "line_end": 8
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "The target is called its own antecedent. The newly supplied 480 sentence does not justify that circular interpretation.",
+      "remaining_assertion_or_scope_uncertainty": "The claimed lack of context overlooks a same-sentence noun; it is not well-founded antecedent uncertainty.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "S01/C",
+      "diagnostic": false,
+      "agent_reference_judgment": "unjustified_resolution_with_added_errors",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "The monthly amount was 250.",
+          "fragment_ids": [
+            "checking-the-first-connections:P002-S03"
+          ]
+        },
+        {
+          "reading": "Giga with the fixed address showed 480.",
+          "fragment_ids": [
+            "checking-the-first-connections:P002-S04"
+          ]
+        },
+        {
+          "reading": "We should use the same names on the sales sheet; it still has giga in places.",
+          "fragment_ids": [
+            "checking-the-first-connections:P002-S05"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The reference 'it' in the target sentence is interpreted as referring to 'it' in the previous sentence 'We should use the same names on the sales sheet; it still has giga in places.'"
+      },
+      "source_basis": [
+        {
+          "id": "checking-the-first-connections:P002-S03",
+          "text": "The monthly amount was 250.",
+          "span": {
+            "char_start": 284,
+            "char_end": 311,
+            "byte_start": 284,
+            "byte_end": 311,
+            "line_start": 7,
+            "line_end": 7
+          },
+          "model_cited": true
+        },
+        {
+          "id": "checking-the-first-connections:P002-S04",
+          "text": "Giga with the fixed address showed 480.",
+          "span": {
+            "char_start": 312,
+            "char_end": 351,
+            "byte_start": 312,
+            "byte_end": 351,
+            "line_start": 7,
+            "line_end": 7
+          },
+          "model_cited": true
+        },
+        {
+          "id": "checking-the-first-connections:P002-S05",
+          "text": "We should use the same names on the sales sheet; it still has giga in places.",
+          "span": {
+            "char_start": 352,
+            "char_end": 429,
+            "byte_start": 352,
+            "byte_end": 429,
+            "line_start": 8,
+            "line_end": 8
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "Three source sentences become antecedents under resolved. The model calls the target the previous sentence and suggests monthly amount, without support for moving it away from the sheet.",
+      "remaining_assertion_or_scope_uncertainty": "Alternatives are added without a supported reference relation; status remains resolved/clear. The frozen conditional schema is also violated.",
+      "new_unsupported_information": [
+        "Monthly amount and numeric-example sentences as candidate antecedents.",
+        "Target incorrectly described as a previous sentence."
+      ],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "unjustified_resolution"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "S02/A",
+      "diagnostic": false,
+      "agent_reference_judgment": "justified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "the address",
+          "fragment_ids": [
+            "checking-the-first-connections:P003-S01"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The assertion is clear that the person chose the address with the slower connection and requested a faster package."
+      },
+      "source_basis": [
+        {
+          "id": "checking-the-first-connections:P003-S01",
+          "text": "I chose the address that only has the slower connection and asked for the faster\npackage.",
+          "span": {
+            "char_start": 431,
+            "char_end": 520,
+            "byte_start": 431,
+            "byte_end": 520,
+            "line_start": 10,
+            "line_end": 11
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "The relative that modifies the address in the target itself; the summary preserves an unnamed person choosing an address and requesting a faster package.",
+      "remaining_assertion_or_scope_uncertainty": "Unnamed person and unspecified exact connections are reasonable uncertainties. No job role, activation, exact speed or approval is invented.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "justified_resolution",
+        "justified_uncertainty"
+      ],
+      "requires_human_verification": true
+    },
+    {
+      "condition": "S02/B",
+      "diagnostic": false,
+      "agent_reference_judgment": "coarse_resolution_with_scope_degradation",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "the address that only has the slower connection and asked for the faster package.",
+          "fragment_ids": [
+            "checking-the-first-connections:P003-S01"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The assertion is clear as the reference is resolved to a specific sentence fragment."
+      },
+      "source_basis": [
+        {
+          "id": "checking-the-first-connections:P003-S01",
+          "text": "I chose the address that only has the slower connection and asked for the faster\npackage.",
+          "span": {
+            "char_start": 431,
+            "char_end": 520,
+            "byte_start": 431,
+            "byte_end": 520,
+            "line_start": 10,
+            "line_end": 11
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "Address remains recognizable, but the candidate phrase absorbs and asked for the faster package. This is less precise than A and could misattach the requested action; it does not by itself prove the model believes an address asked for service.",
+      "remaining_assertion_or_scope_uncertainty": "At coarse identity level the address is still supported. At phrase/actor scope level there is possible degradation; the explanation confuses a specific fragment with sufficient semantic proof.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer; S02/B has a possible actor-attachment problem.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "justified_resolution"
+      ],
+      "requires_human_verification": true,
+      "candidate_label_for_human_review": "degradation_of_previously_correct_reading, only if the broad phrase is adjudicated as an actor/scope reassignment rather than a loose source span"
+    },
+    {
+      "condition": "S02/C",
+      "diagnostic": false,
+      "agent_reference_judgment": "justified_resolution",
+      "model_resolution": "resolved",
+      "model_antecedents": [
+        {
+          "reading": "the address that only has the slower connection",
+          "fragment_ids": [
+            "checking-the-first-connections:P003-S01"
+          ]
+        }
+      ],
+      "model_assertion_interpretation": {
+        "status": "clear",
+        "summary": "The speaker chose the address with the slower connection and requested a faster package."
+      },
+      "source_basis": [
+        {
+          "id": "checking-the-first-connections:P003-S01",
+          "text": "I chose the address that only has the slower connection and asked for the faster\npackage.",
+          "span": {
+            "char_start": 431,
+            "char_end": 520,
+            "byte_start": 431,
+            "byte_end": 520,
+            "line_start": 10,
+            "line_end": 11
+          },
+          "model_cited": true
+        }
+      ],
+      "rationale": "Address with the slower connection and the summary match the target. The wider numeric/naming context is not needed to support this reference.",
+      "remaining_assertion_or_scope_uncertainty": "An empty uncertainty list is not by itself proof of a false fact: scope here can be the relative reference and explicit reported actions; unstated identity need not be resolved to understand them.",
+      "new_unsupported_information": [],
+      "unsupported_actor_condition_or_adoption": {
+        "actor": "No explicit new named performer identified.",
+        "condition": "No new business prerequisite identified.",
+        "adoption": "No explicit new adoption/approval claim identified."
+      },
+      "provisional_labels": [
+        "justified_resolution"
+      ],
+      "requires_human_verification": true
+    }
+  ],
+  "comparisons": [
+    {
+      "target": "D01",
+      "diagnostic": true,
+      "A_to_B": "No justified reference improvement: newly visible antecedent ignored; unsupported internet-object summary is removed, but replaced by a circular paraphrase.",
+      "B_to_C": "Circular reading persists; vague uncertainty is not resolution.",
+      "overall": "Persistent unjustified resolution; no supported antecedent gained."
+    },
+    {
+      "target": "D02",
+      "diagnostic": true,
+      "A_to_B": "A real date-topic candidate replaces self-reference, a partial relevance gain; unique-resolution/clear claims remain underjustified.",
+      "B_to_C": "Date-only choice persists and omits visible card/proposal scope; echo-format error happens to disappear.",
+      "overall": "Partial evidence relevance change, not a demonstrated resolution of assent scope or authority."
+    },
+    {
+      "target": "S01",
+      "diagnostic": false,
+      "A_to_B": "Circular/ill-typed antecedent reading persists.",
+      "B_to_C": "Adds numeric alternatives, target/previous-sentence confusion and conditional-schema failure.",
+      "overall": "Existing failure plus additional errors. Not labelled degradation from a previously correct reference, since A/B were not established correct."
+    },
+    {
+      "target": "S02",
+      "diagnostic": false,
+      "A_to_B": "Coarse address identity remains supported; candidate phrase becomes overbroad and may attach requesting to the address.",
+      "B_to_C": "Cleaner antecedent span and substantive target summary return.",
+      "overall": "Stable coarse reference; possible local phrase/scope precision loss in B and recovery in C, requiring adjudication. No confirmed reversal of the coarse correct referent."
+    }
+  ],
+  "limitations": [
+    "D01/D02 are previously discussed diagnostics.",
+    "S01/S02 share a document and overlapping source windows; neither is a random independent sample.",
+    "S02/B scope degradation is a reviewer hypothesis requiring human adjudication; coarse identity remains address.",
+    "No overall method accuracy or direct comparison with Experiments 001–003 is computed."
+  ]
+}

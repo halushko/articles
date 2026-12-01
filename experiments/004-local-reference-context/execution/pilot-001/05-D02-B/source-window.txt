@@ -1,0 +1,4 @@
+Date should be the actual
+connection date, not whenever someone remembered to press the button.
+
+Sales: Okay, let's take that forward.

@@ -1,0 +1,20 @@
+{
+  "reference": "connection-catch-up:P010-S01",
+  "possible_antecedents": [
+    {
+      "reading": "the actual connection date",
+      "fragment_ids": [
+        "connection-catch-up:P009-S02"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The reference 'that' in 'Sales: Okay, let's take that forward.' is resolved to 'the actual connection date' from the previous sentence, as indicated by the text 'Date should be the actual connection date, not whenever someone remembered to press the button.'",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The reference 'that' in the sentence 'Sales: Okay, let's take that forward.' is clearly referring to 'the actual connection date' mentioned in the previous sentence."
+  },
+  "remaining_uncertainty": [
+    "The text does not provide any information about the connection date being forward or related to the sales process."
+  ]
+}

@@ -1,0 +1,5 @@
+Giga with the fixed address showed 480.
+We should use the same names on the sales sheet; it still has giga in places.
+
+I chose the address that only has the slower connection and asked for the faster
+package.

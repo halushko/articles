@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T11:02:25.293742197Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"reference\": \"checking-the-first-connections:P002-S05\",\n  \"possible_antecedents\": [\n    {\n      \"reading\": \"it still has giga in places.\",\n      \"fragment_ids\": [\"checking-the-first-connections:P002-S05\"]\n    }\n  ],\n  \"resolution\": \"resolved\",\n  \"explanation\": \"The reference text 'it still has giga in places.' is clearly referring to 'it' in the target fragment, which is used in the context of the sales sheet.\",\n  \"assertion_interpretation\": {\n    \"status\": \"clear\",\n    \"summary\": \"The assertion is clear that 'it' refers to 'giga in places' in the context of the sales sheet.\"\n  },\n  \"remaining_uncertainty\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 16434563594,
+  "load_duration": 2360142,
+  "prompt_eval_count": 879,
+  "prompt_eval_cached_count": 775,
+  "prompt_eval_duration": 2246339000,
+  "eval_count": 169,
+  "eval_duration": 14163769000
+}

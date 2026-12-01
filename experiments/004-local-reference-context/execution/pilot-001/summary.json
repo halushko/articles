@@ -1,0 +1,403 @@
+{
+  "started_at": "2026-12-01T11:00:03.789662+00:00",
+  "results": [
+    {
+      "condition": "D01/A",
+      "directory": "01-D01-A",
+      "wall_seconds": 39.405904,
+      "input_tokens": 865,
+      "output_tokens": 155,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "It",
+          "actual": "internet-at-home:P003-S02"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:00:47.915505146Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 39398306055,
+        "load_duration": 13433630372,
+        "prompt_eval_count": 865,
+        "prompt_eval_duration": 11216417000,
+        "eval_count": 155,
+        "eval_duration": 14703932000
+      }
+    },
+    {
+      "condition": "D01/B",
+      "directory": "02-D01-B",
+      "wall_seconds": 17.144317,
+      "input_tokens": 967,
+      "output_tokens": 201,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "It",
+          "actual": "internet-at-home:P003-S02"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:05.204032044Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 17138824303,
+        "load_duration": 3408832,
+        "prompt_eval_count": 967,
+        "prompt_eval_duration": 2025820000,
+        "eval_count": 201,
+        "eval_duration": 15091992000
+      }
+    },
+    {
+      "condition": "D01/C",
+      "directory": "03-D01-C",
+      "wall_seconds": 17.675101,
+      "input_tokens": 1057,
+      "output_tokens": 210,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "It",
+          "actual": "internet-at-home:P003-S02"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:22.937529172Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 17670738473,
+        "load_duration": 1813870,
+        "prompt_eval_count": 1057,
+        "prompt_eval_duration": 3247589000,
+        "eval_count": 210,
+        "eval_duration": 14399968000
+      }
+    },
+    {
+      "condition": "D02/A",
+      "directory": "04-D02-A",
+      "wall_seconds": 13.796749,
+      "input_tokens": 868,
+      "output_tokens": 177,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "connection-catch-up:P010-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:36.816032797Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 13791886127,
+        "load_duration": 2324448,
+        "prompt_eval_count": 868,
+        "prompt_eval_duration": 1356712000,
+        "eval_count": 177,
+        "eval_duration": 12414227000
+      }
+    },
+    {
+      "condition": "D02/B",
+      "directory": "05-D02-B",
+      "wall_seconds": 16.749736,
+      "input_tokens": 970,
+      "output_tokens": 223,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "connection-catch-up:P010-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:53.615098649Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 16744947159,
+        "load_duration": 2069713,
+        "prompt_eval_count": 970,
+        "prompt_eval_duration": 1879614000,
+        "eval_count": 223,
+        "eval_duration": 14847677000
+      }
+    },
+    {
+      "condition": "D02/C",
+      "directory": "06-D02-C",
+      "wall_seconds": 15.105,
+      "input_tokens": 1064,
+      "output_tokens": 159,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": true,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": true,
+      "errors": [],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:02:08.787707111Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 15100236266,
+        "load_duration": 1869910,
+        "prompt_eval_count": 1064,
+        "prompt_eval_duration": 3061326000,
+        "eval_count": 159,
+        "eval_duration": 12018249000
+      }
+    },
+    {
+      "condition": "S01/A",
+      "directory": "07-S01-A",
+      "wall_seconds": 16.439955,
+      "input_tokens": 879,
+      "output_tokens": 169,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "it",
+          "actual": "checking-the-first-connections:P002-S05"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:02:25.293742197Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 16434563594,
+        "load_duration": 2360142,
+        "prompt_eval_count": 879,
+        "prompt_eval_duration": 2246339000,
+        "eval_count": 169,
+        "eval_duration": 14163769000
+      }
+    },
+    {
+      "condition": "S01/B",
+      "directory": "08-S01-B",
+      "wall_seconds": 17.870492,
+      "input_tokens": 977,
+      "output_tokens": 240,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "it",
+          "actual": "checking-the-first-connections:P002-S05"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:02:43.274053347Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 17864700037,
+        "load_duration": 1933115,
+        "prompt_eval_count": 977,
+        "prompt_eval_duration": 2037758000,
+        "eval_count": 240,
+        "eval_duration": 15805985000
+      }
+    },
+    {
+      "condition": "S01/C",
+      "directory": "09-S01-C",
+      "wall_seconds": 27.796143,
+      "input_tokens": 1071,
+      "output_tokens": 360,
+      "json_valid": true,
+      "schema_valid": false,
+      "reference_matches": false,
+      "id_count": 3,
+      "visible_id_count": 3,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "schema",
+          "path": [
+            "possible_antecedents"
+          ],
+          "message": "[{'reading': 'The monthly amount was 250.', 'fragment_ids': ['checking-the-first-connections:P002-S03']}, {'reading': 'Giga with the fixed address showed 480.', 'fragment_ids': ['checking-the-first-connections:P002-S04']}, {'reading': 'We should use the same names on the sales sheet; it still has giga in places.', 'fragment_ids': ['checking-the-first-connections:P002-S05']}] is too long"
+        },
+        {
+          "kind": "reference_mismatch",
+          "expected": "it",
+          "actual": "checking-the-first-connections:P002-S05"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:11.105802103Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 27789768623,
+        "load_duration": 4096151,
+        "prompt_eval_count": 1071,
+        "prompt_eval_duration": 3470459000,
+        "eval_count": 360,
+        "eval_duration": 24295826000
+      }
+    },
+    {
+      "condition": "S02/A",
+      "directory": "10-S02-A",
+      "wall_seconds": 14.126085,
+      "input_tokens": 878,
+      "output_tokens": 189,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "checking-the-first-connections:P003-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:25.274050311Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14121344600,
+        "load_duration": 1903839,
+        "prompt_eval_count": 878,
+        "prompt_eval_duration": 1387911000,
+        "eval_count": 189,
+        "eval_duration": 12713767000
+      }
+    },
+    {
+      "condition": "S02/B",
+      "directory": "11-S02-B",
+      "wall_seconds": 14.170564,
+      "input_tokens": 984,
+      "output_tokens": 178,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": true,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": true,
+      "errors": [],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:39.579860571Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14164700912,
+        "load_duration": 2742628,
+        "prompt_eval_count": 984,
+        "prompt_eval_duration": 2356980000,
+        "eval_count": 178,
+        "eval_duration": 11781358000
+      }
+    },
+    {
+      "condition": "S02/C",
+      "directory": "12-S02-C",
+      "wall_seconds": 14.206194,
+      "input_tokens": 1082,
+      "output_tokens": 166,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "checking-the-first-connections:P003-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:53.825655521Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14201828976,
+        "load_duration": 1552765,
+        "prompt_eval_count": 1082,
+        "prompt_eval_duration": 3197951000,
+        "eval_count": 166,
+        "eval_duration": 10984496000
+      }
+    }
+  ],
+  "unexecuted": [],
+  "errors": [],
+  "budget_seconds": 1200,
+  "ended_at": "2026-12-01T11:03:54.675266+00:00",
+  "wall_seconds": 231.260573,
+  "attempted_requests": 12,
+  "stop_reason": "completed"
+}

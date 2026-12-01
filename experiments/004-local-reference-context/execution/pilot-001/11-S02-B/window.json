@@ -1,0 +1,65 @@
+{
+  "document_id": "checking-the-first-connections",
+  "target_id": "checking-the-first-connections:P003-S01",
+  "requested_previous": 1,
+  "actual_previous": 1,
+  "shortfall": 0,
+  "sentence_ids": [
+    "checking-the-first-connections:P002-S05",
+    "checking-the-first-connections:P003-S01"
+  ],
+  "crosses_paragraph_boundary": true,
+  "fragments": [
+    {
+      "id": "checking-the-first-connections:P002-S05",
+      "kind": "sentence",
+      "text": "We should use the same names on the sales sheet; it still has giga in places.",
+      "span": {
+        "char_start": 352,
+        "char_end": 429,
+        "byte_start": 352,
+        "byte_end": 429,
+        "line_start": 8,
+        "line_end": 8
+      },
+      "contains_heading_ids": []
+    },
+    {
+      "id": "checking-the-first-connections:P002-S05~checking-the-first-connections:P003-S01",
+      "kind": "intervening_text",
+      "text": "\n\n",
+      "span": {
+        "char_start": 429,
+        "char_end": 431,
+        "byte_start": 429,
+        "byte_end": 431,
+        "line_start": 8,
+        "line_end": 9
+      },
+      "contains_heading_ids": []
+    },
+    {
+      "id": "checking-the-first-connections:P003-S01",
+      "kind": "sentence",
+      "text": "I chose the address that only has the slower connection and asked for the faster\npackage.",
+      "span": {
+        "char_start": 431,
+        "char_end": 520,
+        "byte_start": 431,
+        "byte_end": 520,
+        "line_start": 10,
+        "line_end": 11
+      },
+      "contains_heading_ids": []
+    }
+  ],
+  "span": {
+    "char_start": 352,
+    "char_end": 520,
+    "byte_start": 352,
+    "byte_end": 520,
+    "line_start": 8,
+    "line_end": 11
+  },
+  "text": "We should use the same names on the sales sheet; it still has giga in places.\n\nI chose the address that only has the slower connection and asked for the faster\npackage."
+}

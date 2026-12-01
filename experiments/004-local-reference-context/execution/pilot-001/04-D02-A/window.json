@@ -1,0 +1,36 @@
+{
+  "document_id": "connection-catch-up",
+  "target_id": "connection-catch-up:P010-S01",
+  "requested_previous": 0,
+  "actual_previous": 0,
+  "shortfall": 0,
+  "sentence_ids": [
+    "connection-catch-up:P010-S01"
+  ],
+  "crosses_paragraph_boundary": false,
+  "fragments": [
+    {
+      "id": "connection-catch-up:P010-S01",
+      "kind": "sentence",
+      "text": "Sales: Okay, let's take that forward.",
+      "span": {
+        "char_start": 1421,
+        "char_end": 1458,
+        "byte_start": 1421,
+        "byte_end": 1458,
+        "line_start": 31,
+        "line_end": 31
+      },
+      "contains_heading_ids": []
+    }
+  ],
+  "span": {
+    "char_start": 1421,
+    "char_end": 1458,
+    "byte_start": 1421,
+    "byte_end": 1458,
+    "line_start": 31,
+    "line_end": 31
+  },
+  "text": "Sales: Okay, let's take that forward."
+}

@@ -1,0 +1,20 @@
+{
+  "reference": "internet-at-home:P003-S02",
+  "possible_antecedents": [
+    {
+      "reading": "It is supplied when the internet is connected.",
+      "fragment_ids": [
+        "internet-at-home:P003-S02"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The fragment 'It' is most plausibly referring to 'It is supplied when the internet is connected.' as it is the closest and most relevant context to the occurrence of 'It' in the target.",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The fragment 'It' is interpreted as 'It is supplied when the internet is connected.'"
+  },
+  "remaining_uncertainty": [
+    "The fragment 'It' could potentially refer to other parts of the text, but the closest and most relevant context is 'It is supplied when the internet is connected.'"
+  ]
+}

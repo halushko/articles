@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-12-01T11:00:03.789662+00:00",
+  "results": [],
+  "unexecuted": [],
+  "errors": [],
+  "budget_seconds": 1200,
+  "research_commit": "eef5a07588a88c2f22e053b66b9ed11afa3cfb56",
+  "protocol_commit": "3d6207c61829dd0f1d045a946d5bab865af6b631"
+}

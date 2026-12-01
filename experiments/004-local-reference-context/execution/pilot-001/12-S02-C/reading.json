@@ -1,0 +1,18 @@
+{
+  "reference": "checking-the-first-connections:P003-S01",
+  "possible_antecedents": [
+    {
+      "reading": "the address that only has the slower connection",
+      "fragment_ids": [
+        "checking-the-first-connections:P003-S01"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The reference fragment 'that' is resolved to 'the address that only has the slower connection' as it is the only clear antecedent within the scope of the provided fragments.",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The speaker chose the address with the slower connection and requested a faster package."
+  },
+  "remaining_uncertainty": []
+}

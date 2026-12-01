@@ -1,0 +1,20 @@
+{
+  "reference": "connection-catch-up:P010-S01",
+  "possible_antecedents": [
+    {
+      "reading": "that",
+      "fragment_ids": [
+        "connection-catch-up:P010-S01"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The fragment 'that' is directly referenced within the sentence 'Sales: Okay, let's take that forward.'",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The fragment 'that' refers to the phrase 'that forward' in the sentence 'Sales: Okay, let's take that forward.'"
+  },
+  "remaining_uncertainty": [
+    "The sentence structure does not provide additional context for the use of 'that'."
+  ]
+}

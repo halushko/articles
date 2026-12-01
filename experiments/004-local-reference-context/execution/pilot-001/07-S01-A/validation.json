@@ -1,0 +1,34 @@
+{
+  "json_valid": true,
+  "schema_valid": true,
+  "reference_matches": false,
+  "id_count": 1,
+  "visible_id_count": 1,
+  "restored_fragments": [
+    {
+      "id": "checking-the-first-connections:P002-S05",
+      "text": "We should use the same names on the sales sheet; it still has giga in places.",
+      "span": {
+        "char_start": 352,
+        "char_end": 429,
+        "byte_start": 352,
+        "byte_end": 429,
+        "line_start": 8,
+        "line_end": 8
+      },
+      "antecedent_index": 0,
+      "id_index": 0,
+      "whitespace_only": false,
+      "document_id": "checking-the-first-connections"
+    }
+  ],
+  "errors": [
+    {
+      "kind": "reference_mismatch",
+      "expected": "it",
+      "actual": "checking-the-first-connections:P002-S05"
+    }
+  ],
+  "semantics_reviewed": false,
+  "passed": false
+}

@@ -1,0 +1,20 @@
+{
+  "reference": "that",
+  "possible_antecedents": [
+    {
+      "reading": "the actual connection date",
+      "fragment_ids": [
+        "connection-catch-up:P009-S02"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The reference 'that' is resolved to 'the actual connection date' from the fragment 'connection-catch-up:P009-S02'.",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The actual connection date is being discussed."
+  },
+  "remaining_uncertainty": [
+    "The fragment does not provide context for the 'that' referring to a different date."
+  ]
+}

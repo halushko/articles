@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T11:01:53.615098649Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"reference\": \"connection-catch-up:P010-S01\",\n  \"possible_antecedents\": [\n    {\n      \"reading\": \"the actual connection date\",\n      \"fragment_ids\": [\n        \"connection-catch-up:P009-S02\"\n      ]\n    }\n  ],\n  \"resolution\": \"resolved\",\n  \"explanation\": \"The reference 'that' in 'Sales: Okay, let's take that forward.' is resolved to 'the actual connection date' from the previous sentence, as indicated by the text 'Date should be the actual connection date, not whenever someone remembered to press the button.'\",\n  \"assertion_interpretation\": {\n    \"status\": \"clear\",\n    \"summary\": \"The reference 'that' in the sentence 'Sales: Okay, let's take that forward.' is clearly referring to 'the actual connection date' mentioned in the previous sentence.\"\n  },\n  \"remaining_uncertainty\": [\n    \"The text does not provide any information about the connection date being forward or related to the sales process.\"\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 16744947159,
+  "load_duration": 2069713,
+  "prompt_eval_count": 970,
+  "prompt_eval_cached_count": 830,
+  "prompt_eval_duration": 1879614000,
+  "eval_count": 223,
+  "eval_duration": 14847677000
+}

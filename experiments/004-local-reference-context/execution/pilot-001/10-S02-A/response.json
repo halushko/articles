@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T11:03:25.274050311Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"reference\": \"checking-the-first-connections:P003-S01\",\n  \"possible_antecedents\": [\n    {\n      \"reading\": \"the address\",\n      \"fragment_ids\": [\n        \"checking-the-first-connections:P003-S01\"\n      ]\n    }\n  ],\n  \"resolution\": \"resolved\",\n  \"explanation\": \"The reference text 'that' is resolved to 'the address' as it is the closest and most logical antecedent within the given fragment.\",\n  \"assertion_interpretation\": {\n    \"status\": \"clear\",\n    \"summary\": \"The assertion is clear that the person chose the address with the slower connection and requested a faster package.\"\n  },\n  \"remaining_uncertainty\": [\n    \"The identity of the person making the choice and the exact nature of the connections (e.g., internet, delivery) are not specified.\"\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 14121344600,
+  "load_duration": 1903839,
+  "prompt_eval_count": 878,
+  "prompt_eval_cached_count": 783,
+  "prompt_eval_duration": 1387911000,
+  "eval_count": 189,
+  "eval_duration": 12713767000
+}

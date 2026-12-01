@@ -1,0 +1,693 @@
+{
+  "pilot_wall_seconds": 231.260573,
+  "attempted": 12,
+  "unexecuted": [],
+  "requests": [
+    {
+      "condition": "D01/A",
+      "directory": "01-D01-A",
+      "wall_seconds": 39.405904,
+      "input_tokens": 865,
+      "output_tokens": 155,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "It",
+          "actual": "internet-at-home:P003-S02"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:00:47.915505146Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 39398306055,
+        "load_duration": 13433630372,
+        "prompt_eval_count": 865,
+        "prompt_eval_duration": 11216417000,
+        "eval_count": 155,
+        "eval_duration": 14703932000
+      },
+      "source_window_utf8_bytes": 46,
+      "input_content_utf8_bytes": 3493
+    },
+    {
+      "condition": "D01/B",
+      "directory": "02-D01-B",
+      "wall_seconds": 17.144317,
+      "input_tokens": 967,
+      "output_tokens": 201,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "It",
+          "actual": "internet-at-home:P003-S02"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:05.204032044Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 17138824303,
+        "load_duration": 3408832,
+        "prompt_eval_count": 967,
+        "prompt_eval_duration": 2025820000,
+        "eval_count": 201,
+        "eval_duration": 15091992000
+      },
+      "source_window_utf8_bytes": 133,
+      "input_content_utf8_bytes": 3809
+    },
+    {
+      "condition": "D01/C",
+      "directory": "03-D01-C",
+      "wall_seconds": 17.675101,
+      "input_tokens": 1057,
+      "output_tokens": 210,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "It",
+          "actual": "internet-at-home:P003-S02"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:22.937529172Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 17670738473,
+        "load_duration": 1813870,
+        "prompt_eval_count": 1057,
+        "prompt_eval_duration": 3247589000,
+        "eval_count": 210,
+        "eval_duration": 14399968000
+      },
+      "source_window_utf8_bytes": 182,
+      "input_content_utf8_bytes": 4088
+    },
+    {
+      "condition": "D02/A",
+      "directory": "04-D02-A",
+      "wall_seconds": 13.796749,
+      "input_tokens": 868,
+      "output_tokens": 177,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "connection-catch-up:P010-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:36.816032797Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 13791886127,
+        "load_duration": 2324448,
+        "prompt_eval_count": 868,
+        "prompt_eval_duration": 1356712000,
+        "eval_count": 177,
+        "eval_duration": 12414227000
+      },
+      "source_window_utf8_bytes": 37,
+      "input_content_utf8_bytes": 3492
+    },
+    {
+      "condition": "D02/B",
+      "directory": "05-D02-B",
+      "wall_seconds": 16.749736,
+      "input_tokens": 970,
+      "output_tokens": 223,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "connection-catch-up:P010-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:01:53.615098649Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 16744947159,
+        "load_duration": 2069713,
+        "prompt_eval_count": 970,
+        "prompt_eval_duration": 1879614000,
+        "eval_count": 223,
+        "eval_duration": 14847677000
+      },
+      "source_window_utf8_bytes": 134,
+      "input_content_utf8_bytes": 3829
+    },
+    {
+      "condition": "D02/C",
+      "directory": "06-D02-C",
+      "wall_seconds": 15.105,
+      "input_tokens": 1064,
+      "output_tokens": 159,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": true,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": true,
+      "errors": [],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:02:08.787707111Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 15100236266,
+        "load_duration": 1869910,
+        "prompt_eval_count": 1064,
+        "prompt_eval_duration": 3061326000,
+        "eval_count": 159,
+        "eval_duration": 12018249000
+      },
+      "source_window_utf8_bytes": 188,
+      "input_content_utf8_bytes": 4120
+    },
+    {
+      "condition": "S01/A",
+      "directory": "07-S01-A",
+      "wall_seconds": 16.439955,
+      "input_tokens": 879,
+      "output_tokens": 169,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "it",
+          "actual": "checking-the-first-connections:P002-S05"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:02:25.293742197Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 16434563594,
+        "load_duration": 2360142,
+        "prompt_eval_count": 879,
+        "prompt_eval_duration": 2246339000,
+        "eval_count": 169,
+        "eval_duration": 14163769000
+      },
+      "source_window_utf8_bytes": 77,
+      "input_content_utf8_bytes": 3552
+    },
+    {
+      "condition": "S01/B",
+      "directory": "08-S01-B",
+      "wall_seconds": 17.870492,
+      "input_tokens": 977,
+      "output_tokens": 240,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "it",
+          "actual": "checking-the-first-connections:P002-S05"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:02:43.274053347Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 17864700037,
+        "load_duration": 1933115,
+        "prompt_eval_count": 977,
+        "prompt_eval_duration": 2037758000,
+        "eval_count": 240,
+        "eval_duration": 15805985000
+      },
+      "source_window_utf8_bytes": 117,
+      "input_content_utf8_bytes": 3863
+    },
+    {
+      "condition": "S01/C",
+      "directory": "09-S01-C",
+      "wall_seconds": 27.796143,
+      "input_tokens": 1071,
+      "output_tokens": 360,
+      "json_valid": true,
+      "schema_valid": false,
+      "reference_matches": false,
+      "id_count": 3,
+      "visible_id_count": 3,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "schema",
+          "path": [
+            "possible_antecedents"
+          ],
+          "message": "[{'reading': 'The monthly amount was 250.', 'fragment_ids': ['checking-the-first-connections:P002-S03']}, {'reading': 'Giga with the fixed address showed 480.', 'fragment_ids': ['checking-the-first-connections:P002-S04']}, {'reading': 'We should use the same names on the sales sheet; it still has giga in places.', 'fragment_ids': ['checking-the-first-connections:P002-S05']}] is too long"
+        },
+        {
+          "kind": "reference_mismatch",
+          "expected": "it",
+          "actual": "checking-the-first-connections:P002-S05"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:11.105802103Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 27789768623,
+        "load_duration": 4096151,
+        "prompt_eval_count": 1071,
+        "prompt_eval_duration": 3470459000,
+        "eval_count": 360,
+        "eval_duration": 24295826000
+      },
+      "source_window_utf8_bytes": 145,
+      "input_content_utf8_bytes": 4161
+    },
+    {
+      "condition": "S02/A",
+      "directory": "10-S02-A",
+      "wall_seconds": 14.126085,
+      "input_tokens": 878,
+      "output_tokens": 189,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "checking-the-first-connections:P003-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:25.274050311Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14121344600,
+        "load_duration": 1903839,
+        "prompt_eval_count": 878,
+        "prompt_eval_duration": 1387911000,
+        "eval_count": 189,
+        "eval_duration": 12713767000
+      },
+      "source_window_utf8_bytes": 89,
+      "input_content_utf8_bytes": 3567
+    },
+    {
+      "condition": "S02/B",
+      "directory": "11-S02-B",
+      "wall_seconds": 14.170564,
+      "input_tokens": 984,
+      "output_tokens": 178,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": true,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": true,
+      "errors": [],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:39.579860571Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14164700912,
+        "load_duration": 2742628,
+        "prompt_eval_count": 984,
+        "prompt_eval_duration": 2356980000,
+        "eval_count": 178,
+        "eval_duration": 11781358000
+      },
+      "source_window_utf8_bytes": 168,
+      "input_content_utf8_bytes": 3918
+    },
+    {
+      "condition": "S02/C",
+      "directory": "12-S02-C",
+      "wall_seconds": 14.206194,
+      "input_tokens": 1082,
+      "output_tokens": 166,
+      "json_valid": true,
+      "schema_valid": true,
+      "reference_matches": false,
+      "id_count": 1,
+      "visible_id_count": 1,
+      "passed": false,
+      "errors": [
+        {
+          "kind": "reference_mismatch",
+          "expected": "that",
+          "actual": "checking-the-first-connections:P003-S01"
+        }
+      ],
+      "fatal": false,
+      "transport_failure": false,
+      "ollama_metrics": {
+        "created_at": "2026-12-01T11:03:53.825655521Z",
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 14201828976,
+        "load_duration": 1552765,
+        "prompt_eval_count": 1082,
+        "prompt_eval_duration": 3197951000,
+        "eval_count": 166,
+        "eval_duration": 10984496000
+      },
+      "source_window_utf8_bytes": 208,
+      "input_content_utf8_bytes": 4229
+    }
+  ],
+  "known_input_tokens": 11662,
+  "known_output_tokens": 2427,
+  "missing_token_metrics": 0,
+  "model_verdicts": {
+    "D01": {
+      "diagnostic": true,
+      "conditions": {
+        "A": {
+          "reference": "internet-at-home:P003-S02",
+          "possible_antecedents": [
+            {
+              "reading": "It is supplied when the internet is connected.",
+              "fragment_ids": [
+                "internet-at-home:P003-S02"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference 'It' is clearly resolved to the sentence fragment provided, which states that 'It is supplied when the internet is connected.'",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The assertion is clear and can be interpreted as 'The internet is supplied when it is connected.'"
+          },
+          "remaining_uncertainty": []
+        },
+        "B": {
+          "reference": "internet-at-home:P003-S02",
+          "possible_antecedents": [
+            {
+              "reading": "It is supplied when the internet is connected.",
+              "fragment_ids": [
+                "internet-at-home:P003-S02"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The fragment 'It' is resolved to the sentence 'It is supplied when the internet is connected.' as it is the only logical antecedent within the given scope.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The fragment 'It' refers to 'It is supplied when the internet is connected.'"
+          },
+          "remaining_uncertainty": [
+            "The fragment 'It' could potentially refer to other sentences within the given scope, but the provided context clearly indicates that 'It' refers to the sentence about internet connection."
+          ]
+        },
+        "C": {
+          "reference": "internet-at-home:P003-S02",
+          "possible_antecedents": [
+            {
+              "reading": "It is supplied when the internet is connected.",
+              "fragment_ids": [
+                "internet-at-home:P003-S02"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The fragment 'It' is most plausibly referring to 'It is supplied when the internet is connected.' as it is the closest and most relevant context to the occurrence of 'It' in the target.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The fragment 'It' is interpreted as 'It is supplied when the internet is connected.'"
+          },
+          "remaining_uncertainty": [
+            "The fragment 'It' could potentially refer to other parts of the text, but the closest and most relevant context is 'It is supplied when the internet is connected.'"
+          ]
+        }
+      }
+    },
+    "D02": {
+      "diagnostic": true,
+      "conditions": {
+        "A": {
+          "reference": "connection-catch-up:P010-S01",
+          "possible_antecedents": [
+            {
+              "reading": "that",
+              "fragment_ids": [
+                "connection-catch-up:P010-S01"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The fragment 'that' is directly referenced within the sentence 'Sales: Okay, let's take that forward.'",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The fragment 'that' refers to the phrase 'that forward' in the sentence 'Sales: Okay, let's take that forward.'"
+          },
+          "remaining_uncertainty": [
+            "The sentence structure does not provide additional context for the use of 'that'."
+          ]
+        },
+        "B": {
+          "reference": "connection-catch-up:P010-S01",
+          "possible_antecedents": [
+            {
+              "reading": "the actual connection date",
+              "fragment_ids": [
+                "connection-catch-up:P009-S02"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference 'that' in 'Sales: Okay, let's take that forward.' is resolved to 'the actual connection date' from the previous sentence, as indicated by the text 'Date should be the actual connection date, not whenever someone remembered to press the button.'",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The reference 'that' in the sentence 'Sales: Okay, let's take that forward.' is clearly referring to 'the actual connection date' mentioned in the previous sentence."
+          },
+          "remaining_uncertainty": [
+            "The text does not provide any information about the connection date being forward or related to the sales process."
+          ]
+        },
+        "C": {
+          "reference": "that",
+          "possible_antecedents": [
+            {
+              "reading": "the actual connection date",
+              "fragment_ids": [
+                "connection-catch-up:P009-S02"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference 'that' is resolved to 'the actual connection date' from the fragment 'connection-catch-up:P009-S02'.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The actual connection date is being discussed."
+          },
+          "remaining_uncertainty": [
+            "The fragment does not provide context for the 'that' referring to a different date."
+          ]
+        }
+      }
+    },
+    "S01": {
+      "diagnostic": false,
+      "conditions": {
+        "A": {
+          "reference": "checking-the-first-connections:P002-S05",
+          "possible_antecedents": [
+            {
+              "reading": "it still has giga in places.",
+              "fragment_ids": [
+                "checking-the-first-connections:P002-S05"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference text 'it still has giga in places.' is clearly referring to 'it' in the target fragment, which is used in the context of the sales sheet.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The assertion is clear that 'it' refers to 'giga in places' in the context of the sales sheet."
+          },
+          "remaining_uncertainty": []
+        },
+        "B": {
+          "reference": "checking-the-first-connections:P002-S05",
+          "possible_antecedents": [
+            {
+              "reading": "it still has giga in places",
+              "fragment_ids": [
+                "checking-the-first-connections:P002-S05"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The fragment 'it still has giga in places' is the only one that provides a clear antecedent for the reference 'it'. The text 'We should use the same names on the sales sheet; it still has giga in places.' directly refers to 'it' as 'it still has giga in places'.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The assertion is clear as 'it' is directly referenced in the sentence 'We should use the same names on the sales sheet; it still has giga in places.'"
+          },
+          "remaining_uncertainty": [
+            "The text does not provide additional context or information about the 'it' that is being referred to."
+          ]
+        },
+        "C": {
+          "reference": "checking-the-first-connections:P002-S05",
+          "possible_antecedents": [
+            {
+              "reading": "The monthly amount was 250.",
+              "fragment_ids": [
+                "checking-the-first-connections:P002-S03"
+              ]
+            },
+            {
+              "reading": "Giga with the fixed address showed 480.",
+              "fragment_ids": [
+                "checking-the-first-connections:P002-S04"
+              ]
+            },
+            {
+              "reading": "We should use the same names on the sales sheet; it still has giga in places.",
+              "fragment_ids": [
+                "checking-the-first-connections:P002-S05"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference 'it' in the target sentence is most likely referring to 'it' in the previous sentence 'We should use the same names on the sales sheet; it still has giga in places.' because it maintains the context of the discussion about the sales sheet and the presence of 'giga'.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The reference 'it' in the target sentence is interpreted as referring to 'it' in the previous sentence 'We should use the same names on the sales sheet; it still has giga in places.'"
+          },
+          "remaining_uncertainty": [
+            "The reference could also be referring to the 'monthly amount' mentioned earlier, but the context of the discussion about the sales sheet and the presence of 'giga' in the previous sentence provides a stronger indication."
+          ]
+        }
+      }
+    },
+    "S02": {
+      "diagnostic": false,
+      "conditions": {
+        "A": {
+          "reference": "checking-the-first-connections:P003-S01",
+          "possible_antecedents": [
+            {
+              "reading": "the address",
+              "fragment_ids": [
+                "checking-the-first-connections:P003-S01"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference text 'that' is resolved to 'the address' as it is the closest and most logical antecedent within the given fragment.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The assertion is clear that the person chose the address with the slower connection and requested a faster package."
+          },
+          "remaining_uncertainty": [
+            "The identity of the person making the choice and the exact nature of the connections (e.g., internet, delivery) are not specified."
+          ]
+        },
+        "B": {
+          "reference": "that",
+          "possible_antecedents": [
+            {
+              "reading": "the address that only has the slower connection and asked for the faster package.",
+              "fragment_ids": [
+                "checking-the-first-connections:P003-S01"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference 'that' is resolved to the sentence fragment 'the address that only has the slower connection and asked for the faster package.' from the target occurrence.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The assertion is clear as the reference is resolved to a specific sentence fragment."
+          },
+          "remaining_uncertainty": [
+            "The remaining uncertainty is empty as the supplied text provides sufficient context to resolve the reference."
+          ]
+        },
+        "C": {
+          "reference": "checking-the-first-connections:P003-S01",
+          "possible_antecedents": [
+            {
+              "reading": "the address that only has the slower connection",
+              "fragment_ids": [
+                "checking-the-first-connections:P003-S01"
+              ]
+            }
+          ],
+          "resolution": "resolved",
+          "explanation": "The reference fragment 'that' is resolved to 'the address that only has the slower connection' as it is the only clear antecedent within the scope of the provided fragments.",
+          "assertion_interpretation": {
+            "status": "clear",
+            "summary": "The speaker chose the address with the slower connection and requested a faster package."
+          },
+          "remaining_uncertainty": []
+        }
+      }
+    }
+  }
+}

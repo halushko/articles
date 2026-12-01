@@ -1,0 +1,2 @@
+I chose the address that only has the slower connection and asked for the faster
+package.

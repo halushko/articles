@@ -1,0 +1,29 @@
+{
+  "condition": "S01/B",
+  "ordinal": 8,
+  "started_at": "2026-12-01T11:02:25.406460+00:00",
+  "request_sha256": "0edee6f4100b87db81b58beeeeadf283adc35fda3b197ea961f90e772db7170c",
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "timeout_seconds": 180,
+  "inference_attempts": 1,
+  "generation_parameters": {
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 1536,
+      "num_thread": 8,
+      "num_batch": 128,
+      "num_gpu": 0,
+      "top_k": 1,
+      "top_p": 1,
+      "repeat_penalty": 1.0
+    },
+    "think": false,
+    "stream": false,
+    "keep_alive": "10m"
+  }
+}

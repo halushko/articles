@@ -1,0 +1,32 @@
+{
+  "reference": "checking-the-first-connections:P002-S05",
+  "possible_antecedents": [
+    {
+      "reading": "The monthly amount was 250.",
+      "fragment_ids": [
+        "checking-the-first-connections:P002-S03"
+      ]
+    },
+    {
+      "reading": "Giga with the fixed address showed 480.",
+      "fragment_ids": [
+        "checking-the-first-connections:P002-S04"
+      ]
+    },
+    {
+      "reading": "We should use the same names on the sales sheet; it still has giga in places.",
+      "fragment_ids": [
+        "checking-the-first-connections:P002-S05"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The reference 'it' in the target sentence is most likely referring to 'it' in the previous sentence 'We should use the same names on the sales sheet; it still has giga in places.' because it maintains the context of the discussion about the sales sheet and the presence of 'giga'.",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The reference 'it' in the target sentence is interpreted as referring to 'it' in the previous sentence 'We should use the same names on the sales sheet; it still has giga in places.'"
+  },
+  "remaining_uncertainty": [
+    "The reference could also be referring to the 'monthly amount' mentioned earlier, but the context of the discussion about the sales sheet and the presence of 'giga' in the previous sentence provides a stronger indication."
+  ]
+}

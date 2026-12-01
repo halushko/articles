@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T11:00:47.915505146Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"reference\": \"internet-at-home:P003-S02\",\n  \"possible_antecedents\": [\n    {\n      \"reading\": \"It is supplied when the internet is connected.\",\n      \"fragment_ids\": [\"internet-at-home:P003-S02\"]\n    }\n  ],\n  \"resolution\": \"resolved\",\n  \"explanation\": \"The reference 'It' is clearly resolved to the sentence fragment provided, which states that 'It is supplied when the internet is connected.'\",\n  \"assertion_interpretation\": {\n    \"status\": \"clear\",\n    \"summary\": \"The assertion is clear and can be interpreted as 'The internet is supplied when it is connected.'\"\n  },\n  \"remaining_uncertainty\": []\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 39398306055,
+  "load_duration": 13433630372,
+  "prompt_eval_count": 865,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 11216417000,
+  "eval_count": 155,
+  "eval_duration": 14703932000
+}

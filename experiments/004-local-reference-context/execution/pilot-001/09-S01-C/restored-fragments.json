@@ -1,0 +1,50 @@
+[
+  {
+    "id": "checking-the-first-connections:P002-S03",
+    "text": "The monthly amount was 250.",
+    "span": {
+      "char_start": 284,
+      "char_end": 311,
+      "byte_start": 284,
+      "byte_end": 311,
+      "line_start": 7,
+      "line_end": 7
+    },
+    "antecedent_index": 0,
+    "id_index": 0,
+    "whitespace_only": false,
+    "document_id": "checking-the-first-connections"
+  },
+  {
+    "id": "checking-the-first-connections:P002-S04",
+    "text": "Giga with the fixed address showed 480.",
+    "span": {
+      "char_start": 312,
+      "char_end": 351,
+      "byte_start": 312,
+      "byte_end": 351,
+      "line_start": 7,
+      "line_end": 7
+    },
+    "antecedent_index": 1,
+    "id_index": 0,
+    "whitespace_only": false,
+    "document_id": "checking-the-first-connections"
+  },
+  {
+    "id": "checking-the-first-connections:P002-S05",
+    "text": "We should use the same names on the sales sheet; it still has giga in places.",
+    "span": {
+      "char_start": 352,
+      "char_end": 429,
+      "byte_start": 352,
+      "byte_end": 429,
+      "line_start": 8,
+      "line_end": 8
+    },
+    "antecedent_index": 2,
+    "id_index": 0,
+    "whitespace_only": false,
+    "document_id": "checking-the-first-connections"
+  }
+]

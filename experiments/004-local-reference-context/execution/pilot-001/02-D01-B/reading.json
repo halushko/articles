@@ -1,0 +1,20 @@
+{
+  "reference": "internet-at-home:P003-S02",
+  "possible_antecedents": [
+    {
+      "reading": "It is supplied when the internet is connected.",
+      "fragment_ids": [
+        "internet-at-home:P003-S02"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The fragment 'It' is resolved to the sentence 'It is supplied when the internet is connected.' as it is the only logical antecedent within the given scope.",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The fragment 'It' refers to 'It is supplied when the internet is connected.'"
+  },
+  "remaining_uncertainty": [
+    "The fragment 'It' could potentially refer to other sentences within the given scope, but the provided context clearly indicates that 'It' refers to the sentence about internet connection."
+  ]
+}

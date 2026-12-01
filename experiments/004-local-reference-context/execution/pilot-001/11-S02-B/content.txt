@@ -1,0 +1,20 @@
+{
+  "reference": "that",
+  "possible_antecedents": [
+    {
+      "reading": "the address that only has the slower connection and asked for the faster package.",
+      "fragment_ids": [
+        "checking-the-first-connections:P003-S01"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The reference 'that' is resolved to the sentence fragment 'the address that only has the slower connection and asked for the faster package.' from the target occurrence.",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The assertion is clear as the reference is resolved to a specific sentence fragment."
+  },
+  "remaining_uncertainty": [
+    "The remaining uncertainty is empty as the supplied text provides sufficient context to resolve the reference."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "reference": "checking-the-first-connections:P003-S01",
+  "possible_antecedents": [
+    {
+      "reading": "the address",
+      "fragment_ids": [
+        "checking-the-first-connections:P003-S01"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The reference text 'that' is resolved to 'the address' as it is the closest and most logical antecedent within the given fragment.",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The assertion is clear that the person chose the address with the slower connection and requested a faster package."
+  },
+  "remaining_uncertainty": [
+    "The identity of the person making the choice and the exact nature of the connections (e.g., internet, delivery) are not specified."
+  ]
+}

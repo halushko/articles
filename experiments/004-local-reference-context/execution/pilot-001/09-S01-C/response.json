@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T11:03:11.105802103Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"reference\": \"checking-the-first-connections:P002-S05\",\n  \"possible_antecedents\": [\n    {\n      \"reading\": \"The monthly amount was 250.\",\n      \"fragment_ids\": [\n        \"checking-the-first-connections:P002-S03\"\n      ]\n    },\n    {\n      \"reading\": \"Giga with the fixed address showed 480.\",\n      \"fragment_ids\": [\n        \"checking-the-first-connections:P002-S04\"\n      ]\n    },\n    {\n      \"reading\": \"We should use the same names on the sales sheet; it still has giga in places.\",\n      \"fragment_ids\": [\n        \"checking-the-first-connections:P002-S05\"\n      ]\n    }\n  ],\n  \"resolution\": \"resolved\",\n  \"explanation\": \"The reference 'it' in the target sentence is most likely referring to 'it' in the previous sentence 'We should use the same names on the sales sheet; it still has giga in places.' because it maintains the context of the discussion about the sales sheet and the presence of 'giga'.\",\n  \"assertion_interpretation\": {\n    \"status\": \"clear\",\n    \"summary\": \"The reference 'it' in the target sentence is interpreted as referring to 'it' in the previous sentence 'We should use the same names on the sales sheet; it still has giga in places.'\"\n  },\n  \"remaining_uncertainty\": [\n    \"The reference could also be referring to the 'monthly amount' mentioned earlier, but the context of the discussion about the sales sheet and the presence of 'giga' in the previous sentence provides a stronger indication.\"\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 27789768623,
+  "load_duration": 4096151,
+  "prompt_eval_count": 1071,
+  "prompt_eval_cached_count": 836,
+  "prompt_eval_duration": 3470459000,
+  "eval_count": 360,
+  "eval_duration": 24295826000
+}

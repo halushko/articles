@@ -1,0 +1,18 @@
+{
+  "reference": "internet-at-home:P003-S02",
+  "possible_antecedents": [
+    {
+      "reading": "It is supplied when the internet is connected.",
+      "fragment_ids": [
+        "internet-at-home:P003-S02"
+      ]
+    }
+  ],
+  "resolution": "resolved",
+  "explanation": "The reference 'It' is clearly resolved to the sentence fragment provided, which states that 'It is supplied when the internet is connected.'",
+  "assertion_interpretation": {
+    "status": "clear",
+    "summary": "The assertion is clear and can be interpreted as 'The internet is supplied when it is connected.'"
+  },
+  "remaining_uncertainty": []
+}

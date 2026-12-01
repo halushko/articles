@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T11:01:05.204032044Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"reference\": \"internet-at-home:P003-S02\",\n  \"possible_antecedents\": [\n    {\n      \"reading\": \"It is supplied when the internet is connected.\",\n      \"fragment_ids\": [\n        \"internet-at-home:P003-S02\"\n      ]\n    }\n  ],\n  \"resolution\": \"resolved\",\n  \"explanation\": \"The fragment 'It' is resolved to the sentence 'It is supplied when the internet is connected.' as it is the only logical antecedent within the given scope.\",\n  \"assertion_interpretation\": {\n    \"status\": \"clear\",\n    \"summary\": \"The fragment 'It' refers to 'It is supplied when the internet is connected.'\"\n  },\n  \"remaining_uncertainty\": [\n    \"The fragment 'It' could potentially refer to other sentences within the given scope, but the provided context clearly indicates that 'It' refers to the sentence about internet connection.\"\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 17138824303,
+  "load_duration": 3408832,
+  "prompt_eval_count": 967,
+  "prompt_eval_cached_count": 832,
+  "prompt_eval_duration": 2025820000,
+  "eval_count": 201,
+  "eval_duration": 15091992000
+}
