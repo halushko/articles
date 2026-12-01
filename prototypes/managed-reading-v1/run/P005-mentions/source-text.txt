@@ -1,0 +1,3 @@
+When moving a slot, write the reason for the customer. A note saying "rescheduled"
+does not tell them whether they need to be home tomorrow. Keep the old arrangement
+visible for the next person who opens the request.

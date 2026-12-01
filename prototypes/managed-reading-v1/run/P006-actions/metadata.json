@@ -1,0 +1,44 @@
+{
+  "case": "P006-actions",
+  "started_at": "2026-12-01T12:13:20.818276+00:00",
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "request_sha256": "e6e30feb90c3b4f90eda377d4f3095de636bf9117b538dd79da3b7e9024db9b8",
+  "timeout_seconds": 180,
+  "inference_attempts": 1,
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "num_thread": 8,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "top_k": 1,
+    "top_p": 1,
+    "repeat_penalty": 1.0
+  },
+  "http_status": 200,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 12:13:23 GMT",
+    "Content-Length": "387",
+    "Connection": "close"
+  },
+  "ended_at": "2026-12-01T12:13:23.996446+00:00",
+  "wall_seconds": 3.178219,
+  "response_sha256": "03e50881a90b50b94c37c1d72abb1b66c6bd91f1295ac1137628a358084b7c9f",
+  "metrics": {
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 4360176,
+    "total_duration": 3168137745,
+    "prompt_eval_count": 111,
+    "prompt_eval_duration": 1245082000,
+    "eval_count": 12,
+    "eval_duration": 1907110000
+  },
+  "errors": []
+}

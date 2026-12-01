@@ -1,0 +1,5 @@
+buildings
+white IP
+customer
+gigabit
+internal note

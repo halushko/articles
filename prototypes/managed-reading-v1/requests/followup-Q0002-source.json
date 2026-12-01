@@ -1,0 +1,18 @@
+{
+  "document_id": "close-on-connection",
+  "source_path": "source/corpus/close-on-connection.md",
+  "source_sha256": "a496bf5aad89245824235cd8a36bde1a1bca5146468c36dc30e4a892f1b5175e",
+  "span": {
+    "char_start": 189,
+    "char_end": 478,
+    "byte_start": 191,
+    "byte_end": 480,
+    "line_start": 6,
+    "line_end": 9
+  },
+  "question": "What does this text say about ‘next shift’, if anything?",
+  "kind": "object",
+  "source_block_ids": [
+    "close-on-connection:P002"
+  ]
+}

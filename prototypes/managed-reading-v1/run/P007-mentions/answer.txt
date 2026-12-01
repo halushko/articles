@@ -1,0 +1,3 @@
+Participants: None
+Objects: applications, internet, static address, network, new applications, team
+Labels: all services, end-of-shift list, next shift, sheet

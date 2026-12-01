@@ -1,0 +1,1 @@
+{"model":"qwen2.5:3b","created_at":"2026-12-01T12:13:16.040770947Z","message":{"role":"assistant","content":"reschedule\nkeep old arrangement\nnone"},"done":true,"done_reason":"stop","total_duration":2428400499,"load_duration":3459027,"prompt_eval_count":112,"prompt_eval_cached_count":79,"prompt_eval_duration":1301920000,"eval_count":9,"eval_duration":1110334000}

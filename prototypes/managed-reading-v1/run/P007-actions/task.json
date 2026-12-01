@@ -1,0 +1,19 @@
+{
+  "id": "P007-actions",
+  "kind": "actions",
+  "paragraph_id": "front-desk:P007",
+  "document_id": "front-desk",
+  "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+  "span": {
+    "char_start": 1529,
+    "char_end": 1955,
+    "byte_start": 1531,
+    "byte_end": 1957,
+    "line_start": 29,
+    "line_end": 34
+  },
+  "question": "Which actions are described here, if any? Use short expressions copied from the text, one per line. If none are described, say so.",
+  "source_block_ids": [
+    "front-desk:P007"
+  ]
+}

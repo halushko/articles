@@ -1,0 +1,7 @@
+customer
+flat
+building
+same person
+different entrance
+duplicate
+we

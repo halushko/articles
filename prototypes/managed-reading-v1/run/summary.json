@@ -1,0 +1,228 @@
+{
+  "started_at": "2026-12-01T12:12:21.615160+00:00",
+  "results": [
+    {
+      "case": "P001-mentions",
+      "directory": "P001-mentions",
+      "wall_seconds": 14.929504,
+      "input_tokens": 101,
+      "output_tokens": 11,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P001-actions",
+      "directory": "P001-actions",
+      "wall_seconds": 1.804236,
+      "input_tokens": 97,
+      "output_tokens": 14,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P002-mentions",
+      "directory": "P002-mentions",
+      "wall_seconds": 3.052667,
+      "input_tokens": 133,
+      "output_tokens": 16,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P002-actions",
+      "directory": "P002-actions",
+      "wall_seconds": 2.516931,
+      "input_tokens": 129,
+      "output_tokens": 22,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P003-mentions",
+      "directory": "P003-mentions",
+      "wall_seconds": 4.699867,
+      "input_tokens": 137,
+      "output_tokens": 15,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P003-actions",
+      "directory": "P003-actions",
+      "wall_seconds": 4.090666,
+      "input_tokens": 133,
+      "output_tokens": 16,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P004-mentions",
+      "directory": "P004-mentions",
+      "wall_seconds": 7.175848,
+      "input_tokens": 138,
+      "output_tokens": 14,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P004-actions",
+      "directory": "P004-actions",
+      "wall_seconds": 6.086683,
+      "input_tokens": 134,
+      "output_tokens": 31,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P005-mentions",
+      "directory": "P005-mentions",
+      "wall_seconds": 3.132048,
+      "input_tokens": 116,
+      "output_tokens": 2,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P005-actions",
+      "directory": "P005-actions",
+      "wall_seconds": 2.435845,
+      "input_tokens": 112,
+      "output_tokens": 9,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P006-mentions",
+      "directory": "P006-mentions",
+      "wall_seconds": 4.451521,
+      "input_tokens": 115,
+      "output_tokens": 14,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P006-actions",
+      "directory": "P006-actions",
+      "wall_seconds": 3.178219,
+      "input_tokens": 111,
+      "output_tokens": 12,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P007-mentions",
+      "directory": "P007-mentions",
+      "wall_seconds": 9.928608,
+      "input_tokens": 163,
+      "output_tokens": 35,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P007-actions",
+      "directory": "P007-actions",
+      "wall_seconds": 6.294914,
+      "input_tokens": 159,
+      "output_tokens": 31,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P008-mentions",
+      "directory": "P008-mentions",
+      "wall_seconds": 6.071837,
+      "input_tokens": 113,
+      "output_tokens": 24,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "P008-actions",
+      "directory": "P008-actions",
+      "wall_seconds": 1.733291,
+      "input_tokens": 109,
+      "output_tokens": 7,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "followup-Q0050",
+      "directory": "followup-Q0050",
+      "wall_seconds": 3.206308,
+      "input_tokens": 106,
+      "output_tokens": 9,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "followup-Q0002",
+      "directory": "followup-Q0002",
+      "wall_seconds": 4.602286,
+      "input_tokens": 105,
+      "output_tokens": 12,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "followup-Q0051",
+      "directory": "followup-Q0051",
+      "wall_seconds": 3.634004,
+      "input_tokens": 102,
+      "output_tokens": 8,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    }
+  ],
+  "errors": [],
+  "stop_reason": "completed",
+  "unexecuted": [],
+  "frontier": {
+    "primary_planned": 16,
+    "primary_attempted": 16,
+    "primary_normal_text_responses": 16,
+    "body_paragraphs": 8,
+    "both_tasks_completed_paragraphs": [
+      "front-desk:P001",
+      "front-desk:P002",
+      "front-desk:P003",
+      "front-desk:P004",
+      "front-desk:P005",
+      "front-desk:P006",
+      "front-desk:P007",
+      "front-desk:P008"
+    ],
+    "last_primary_task": "P008-actions",
+    "last_complete_paragraph_span": {
+      "char_start": 1957,
+      "char_end": 2170,
+      "byte_start": 1959,
+      "byte_end": 2172,
+      "line_start": 36,
+      "line_end": 38
+    },
+    "meaning_coverage": "not established by task delivery"
+  },
+  "ended_at": "2026-12-01T12:14:02.237738+00:00",
+  "wall_seconds": 100.766615,
+  "primary_response_records": 16,
+  "followup_response_records": 3
+}

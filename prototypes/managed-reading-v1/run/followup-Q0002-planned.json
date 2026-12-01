@@ -1,0 +1,18 @@
+{
+  "kind": "object",
+  "document_id": "close-on-connection",
+  "text": "The operator currently has to look at a working internet connection while the\nrequest is still open. This makes the queue look like we have missed the connection\nand the next shift calls the subscriber again. We'd like the request to finish\nautomatically when internet activation succeeds.",
+  "span": {
+    "char_start": 189,
+    "char_end": 478,
+    "byte_start": 191,
+    "byte_end": 480,
+    "line_start": 6,
+    "line_end": 9
+  },
+  "question": "What does this text say about ‘next shift’, if anything?",
+  "source_block_ids": [
+    "close-on-connection:P002"
+  ],
+  "id": "followup-Q0002"
+}

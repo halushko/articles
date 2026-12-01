@@ -1,0 +1,19 @@
+{
+  "id": "P002-mentions",
+  "kind": "mentions",
+  "paragraph_id": "front-desk:P002",
+  "document_id": "front-desk",
+  "text": "Take the request when you start dealing with it, otherwise two of us end up\ncalling the same person. Check the flat as well as the building. We have already\nhad an address come back with a different entrance and it looked like a duplicate.\nThe customer can correct the details when we ask a question.",
+  "span": {
+    "char_start": 172,
+    "char_end": 472,
+    "byte_start": 174,
+    "byte_end": 474,
+    "line_start": 6,
+    "line_end": 9
+  },
+  "question": "Which participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so.",
+  "source_block_ids": [
+    "front-desk:P002"
+  ]
+}

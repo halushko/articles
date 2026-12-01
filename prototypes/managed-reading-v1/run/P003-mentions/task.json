@@ -1,0 +1,19 @@
+{
+  "id": "P003-mentions",
+  "kind": "mentions",
+  "paragraph_id": "front-desk:P003",
+  "document_id": "front-desk",
+  "text": "The gigabit selection is a wish until the address has been checked. For buildings\nwhere we only have a hundred, call or send the lower option back. Do the same for\nthe white IP if it is unavailable. The customer needs to see the new monthly\namount. Avoid agreeing a different package only in an internal note.",
+  "span": {
+    "char_start": 474,
+    "char_end": 783,
+    "byte_start": 476,
+    "byte_end": 785,
+    "line_start": 11,
+    "line_end": 14
+  },
+  "question": "Which participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so.",
+  "source_block_ids": [
+    "front-desk:P003"
+  ]
+}

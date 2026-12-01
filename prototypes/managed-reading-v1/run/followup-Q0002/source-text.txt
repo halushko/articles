@@ -1,0 +1,4 @@
+The operator currently has to look at a working internet connection while the
+request is still open. This makes the queue look like we have missed the connection
+and the next shift calls the subscriber again. We'd like the request to finish
+automatically when internet activation succeeds.

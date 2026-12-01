@@ -1,0 +1,36 @@
+[
+  {
+    "issue_id": "Q0050",
+    "answer_task": "followup-Q0050",
+    "source_task": "P001-mentions",
+    "relation_kind": "candidate_resolution",
+    "target_source_ids": [
+      "front-desk:P001-S01",
+      "front-desk:P001-S02",
+      "front-desk:P002-S01"
+    ],
+    "accepted": false
+  },
+  {
+    "issue_id": "Q0002",
+    "answer_task": "followup-Q0002",
+    "source_task": "P001-mentions",
+    "relation_kind": "same_literal_label_candidate_description",
+    "target_source_ids": [
+      "close-on-connection:P002"
+    ],
+    "accepted": false
+  },
+  {
+    "issue_id": "Q0051",
+    "answer_task": "followup-Q0051",
+    "source_task": "P002-mentions",
+    "relation_kind": "candidate_resolution",
+    "target_source_ids": [
+      "front-desk:P001-S02",
+      "front-desk:P002-S01",
+      "front-desk:P002-S02"
+    ],
+    "accepted": false
+  }
+]

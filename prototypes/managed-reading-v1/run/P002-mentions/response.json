@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T12:12:44.781051437Z",
+  "message": {
+    "role": "assistant",
+    "content": "customer\nflat\nbuilding\nsame person\ndifferent entrance\nduplicate\nwe"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3048353926,
+  "load_duration": 2523889,
+  "prompt_eval_count": 133,
+  "prompt_eval_cached_count": 32,
+  "prompt_eval_duration": 1646351000,
+  "eval_count": 16,
+  "eval_duration": 1386425000
+}

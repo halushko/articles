@@ -1,0 +1,19 @@
+{
+  "id": "P008-actions",
+  "kind": "actions",
+  "paragraph_id": "front-desk:P008",
+  "document_id": "front-desk",
+  "text": "Customer-facing notes and our own comments are different fields. Anything about\ncalling back, a delay or a changed date needs to reach the customer. Equipment\ndetails and shift handover can stay in the desk notes.",
+  "span": {
+    "char_start": 1957,
+    "char_end": 2170,
+    "byte_start": 1959,
+    "byte_end": 2172,
+    "line_start": 36,
+    "line_end": 38
+  },
+  "question": "Which actions are described here, if any? Use short expressions copied from the text, one per line. If none are described, say so.",
+  "source_block_ids": [
+    "front-desk:P008"
+  ]
+}

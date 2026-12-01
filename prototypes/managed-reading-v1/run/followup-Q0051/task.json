@@ -1,0 +1,40 @@
+{
+  "kind": "reference",
+  "document_id": "front-desk",
+  "text": "Please add anything the next shift\nneeds rather than leaving it only in a personal chat.\n\nTake the request when you start dealing with it, otherwise two of us end up\ncalling the same person. Check the flat as well as the building.",
+  "span": {
+    "char_start": 82,
+    "char_end": 312,
+    "byte_start": 84,
+    "byte_end": 314,
+    "line_start": 3,
+    "line_end": 7
+  },
+  "question": "What does occurrence 1 of ‘it’ in sentence 2 refer to?",
+  "source_block_ids": [
+    "front-desk:P001-S02",
+    "front-desk:P002-S01",
+    "front-desk:P002-S02"
+  ],
+  "context_policy": {
+    "document_id": "front-desk",
+    "text": "Please add anything the next shift\nneeds rather than leaving it only in a personal chat.\n\nTake the request when you start dealing with it, otherwise two of us end up\ncalling the same person. Check the flat as well as the building.",
+    "span": {
+      "char_start": 82,
+      "char_end": 312,
+      "byte_start": 84,
+      "byte_end": 314,
+      "line_start": 3,
+      "line_end": 7
+    },
+    "sentence_ids": [
+      "front-desk:P001-S02",
+      "front-desk:P002-S01",
+      "front-desk:P002-S02"
+    ],
+    "target_sentence_number": 2,
+    "has_previous": true,
+    "has_next": true
+  },
+  "id": "followup-Q0051"
+}

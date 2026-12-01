@@ -1,0 +1,19 @@
+{
+  "id": "P001-mentions",
+  "kind": "mentions",
+  "paragraph_id": "front-desk:P001",
+  "document_id": "front-desk",
+  "text": "Copied from the pilot desk sheet, 24 November. Please add anything the next shift\nneeds rather than leaving it only in a personal chat.",
+  "span": {
+    "char_start": 35,
+    "char_end": 170,
+    "byte_start": 37,
+    "byte_end": 172,
+    "line_start": 3,
+    "line_end": 4
+  },
+  "question": "Which participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so.",
+  "source_block_ids": [
+    "front-desk:P001"
+  ]
+}

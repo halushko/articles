@@ -1,0 +1,28 @@
+{
+  "model": "qwen2.5:3b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer using only the supplied text. If the text does not determine the answer, say so. Keep the answer brief."
+    },
+    {
+      "role": "user",
+      "content": "The operator currently has to look at a working internet connection while the\nrequest is still open. This makes the queue look like we have missed the connection\nand the next shift calls the subscriber again. We'd like the request to finish\nautomatically when internet activation succeeds.\n\nWhat does this text say about ‘next shift’, if anything?"
+    }
+  ],
+  "stream": false,
+  "think": false,
+  "keep_alive": "10m",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "num_thread": 8,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "top_k": 1,
+    "top_p": 1,
+    "repeat_penalty": 1.0
+  }
+}

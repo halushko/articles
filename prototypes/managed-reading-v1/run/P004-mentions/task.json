@@ -1,0 +1,19 @@
+{
+  "id": "P004-mentions",
+  "kind": "mentions",
+  "paragraph_id": "front-desk:P004",
+  "document_id": "front-desk",
+  "text": "The date on the form is the day the person would like us to come. The date from\nthe technical check is when network think it can be done. Put the agreed window\non the request once the customer has accepted. For remote work there is still a\npromised time, even though nobody needs to wait for an engineer.",
+  "span": {
+    "char_start": 785,
+    "char_end": 1089,
+    "byte_start": 787,
+    "byte_end": 1091,
+    "line_start": 16,
+    "line_end": 19
+  },
+  "question": "Which participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so.",
+  "source_block_ids": [
+    "front-desk:P004"
+  ]
+}

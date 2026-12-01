@@ -1,0 +1,23 @@
+{
+  "case": "P006-actions",
+  "started_at": "2026-12-01T12:13:20.818276+00:00",
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "request_sha256": "e6e30feb90c3b4f90eda377d4f3095de636bf9117b538dd79da3b7e9024db9b8",
+  "timeout_seconds": 180,
+  "inference_attempts": 1,
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "num_thread": 8,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "top_k": 1,
+    "top_p": 1,
+    "repeat_penalty": 1.0
+  }
+}

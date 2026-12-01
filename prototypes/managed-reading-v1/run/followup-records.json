@@ -1,0 +1,29 @@
+[
+  {
+    "task_id": "followup-Q0050",
+    "kind": "reference",
+    "paragraph_id": null,
+    "document_id": "front-desk",
+    "answer": "It refers to dealing with the requests.",
+    "errors": [],
+    "issue_id": "Q0050"
+  },
+  {
+    "task_id": "followup-Q0002",
+    "kind": "object",
+    "paragraph_id": null,
+    "document_id": "close-on-connection",
+    "answer": "It refers to the next shift calling the subscriber again.",
+    "errors": [],
+    "issue_id": "Q0002"
+  },
+  {
+    "task_id": "followup-Q0051",
+    "kind": "reference",
+    "paragraph_id": null,
+    "document_id": "front-desk",
+    "answer": "It refers to taking the request.",
+    "errors": [],
+    "issue_id": "Q0051"
+  }
+]

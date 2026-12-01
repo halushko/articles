@@ -1,0 +1,19 @@
+{
+  "id": "P005-mentions",
+  "kind": "mentions",
+  "paragraph_id": "front-desk:P005",
+  "document_id": "front-desk",
+  "text": "When moving a slot, write the reason for the customer. A note saying \"rescheduled\"\ndoes not tell them whether they need to be home tomorrow. Keep the old arrangement\nvisible for the next person who opens the request.",
+  "span": {
+    "char_start": 1091,
+    "char_end": 1307,
+    "byte_start": 1093,
+    "byte_end": 1309,
+    "line_start": 21,
+    "line_end": 23
+  },
+  "question": "Which participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so.",
+  "source_block_ids": [
+    "front-desk:P005"
+  ]
+}

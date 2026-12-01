@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T12:13:48.660052366Z",
+  "message": {
+    "role": "assistant",
+    "content": "Customer-facing notes\nDesk notes"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1727849865,
+  "load_duration": 2625890,
+  "prompt_eval_count": 109,
+  "prompt_eval_cached_count": 76,
+  "prompt_eval_duration": 911162000,
+  "eval_count": 7,
+  "eval_duration": 805624000
+}

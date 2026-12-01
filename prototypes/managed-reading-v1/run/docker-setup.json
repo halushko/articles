@@ -1,0 +1,13 @@
+{
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "/home/dima/projects/articles-scopus/worktrees/research/experiments/001-document-reader/ollama-cpu.compose.yaml",
+    "up",
+    "-d"
+  ],
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": " Container scopus-2026-qwen25-reader  Created\n Container scopus-2026-qwen25-reader  Starting\n Container scopus-2026-qwen25-reader  Started\n"
+}

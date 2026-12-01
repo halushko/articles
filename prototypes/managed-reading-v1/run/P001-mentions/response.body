@@ -1,0 +1,1 @@
+{"model":"qwen2.5:3b","created_at":"2026-12-01T12:12:39.720577387Z","message":{"role":"assistant","content":"Pilot desk sheet\nnext shift\npersonal chat"},"done":true,"done_reason":"stop","total_duration":14924021032,"load_duration":12191736103,"prompt_eval_count":101,"prompt_eval_cached_count":0,"prompt_eval_duration":1852884000,"eval_count":11,"eval_duration":866229000}

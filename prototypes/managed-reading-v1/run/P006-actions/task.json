@@ -1,0 +1,19 @@
+{
+  "id": "P006-actions",
+  "kind": "actions",
+  "paragraph_id": "front-desk:P006",
+  "document_id": "front-desk",
+  "text": "Once the contract and money are sorted, pass the connection for execution. A red\npayment attempt can mean a bank rejection or a provider problem. If they paid\nalready, check the invoice before asking them to repeat it.",
+  "span": {
+    "char_start": 1309,
+    "char_end": 1527,
+    "byte_start": 1311,
+    "byte_end": 1529,
+    "line_start": 25,
+    "line_end": 27
+  },
+  "question": "Which actions are described here, if any? Use short expressions copied from the text, one per line. If none are described, say so.",
+  "source_block_ids": [
+    "front-desk:P006"
+  ]
+}

@@ -1,0 +1,3810 @@
+{
+  "mentions": [
+    {
+      "id": "M0000",
+      "task_id": "P001-mentions",
+      "paragraph_id": "front-desk:P001",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "next shift",
+      "expression": "next shift",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 106,
+          "char_end": 116,
+          "byte_start": 108,
+          "byte_end": 118,
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0001",
+      "task_id": "P001-mentions",
+      "paragraph_id": "front-desk:P001",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "personal chat",
+      "expression": "personal chat",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 156,
+          "char_end": 169,
+          "byte_start": 158,
+          "byte_end": 171,
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0002",
+      "task_id": "P002-mentions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "customer",
+      "expression": "customer",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 416,
+          "char_end": 424,
+          "byte_start": 418,
+          "byte_end": 426,
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0003",
+      "task_id": "P002-mentions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "flat",
+      "expression": "flat",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 283,
+          "char_end": 287,
+          "byte_start": 285,
+          "byte_end": 289,
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0004",
+      "task_id": "P002-mentions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "building",
+      "expression": "building",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 303,
+          "char_end": 311,
+          "byte_start": 305,
+          "byte_end": 313,
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0005",
+      "task_id": "P002-mentions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "same person",
+      "expression": "same person",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 260,
+          "char_end": 271,
+          "byte_start": 262,
+          "byte_end": 273,
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0006",
+      "task_id": "P002-mentions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "different entrance",
+      "expression": "different entrance",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 361,
+          "char_end": 379,
+          "byte_start": 363,
+          "byte_end": 381,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0007",
+      "task_id": "P002-mentions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "duplicate",
+      "expression": "duplicate",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 401,
+          "char_end": 410,
+          "byte_start": 403,
+          "byte_end": 412,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0008",
+      "task_id": "P002-mentions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "we",
+      "expression": "we",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 454,
+          "char_end": 456,
+          "byte_start": 456,
+          "byte_end": 458,
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0009",
+      "task_id": "P003-mentions",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "buildings",
+      "expression": "buildings",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 546,
+          "char_end": 555,
+          "byte_start": 548,
+          "byte_end": 557,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0010",
+      "task_id": "P003-mentions",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "white IP",
+      "expression": "white IP",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 642,
+          "char_end": 650,
+          "byte_start": 644,
+          "byte_end": 652,
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0011",
+      "task_id": "P003-mentions",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "customer",
+      "expression": "customer",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 677,
+          "char_end": 685,
+          "byte_start": 679,
+          "byte_end": 687,
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0012",
+      "task_id": "P003-mentions",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "gigabit",
+      "expression": "gigabit",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 478,
+          "char_end": 485,
+          "byte_start": 480,
+          "byte_end": 487,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0013",
+      "task_id": "P003-mentions",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "internal note",
+      "expression": "internal note",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 769,
+          "char_end": 782,
+          "byte_start": 771,
+          "byte_end": 784,
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0014",
+      "task_id": "P004-mentions",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "form",
+      "expression": "form",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 801,
+          "char_end": 805,
+          "byte_start": 803,
+          "byte_end": 807,
+          "line_start": 16,
+          "line_end": 16
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0015",
+      "task_id": "P004-mentions",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "customer",
+      "expression": "customer",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 969,
+          "char_end": 977,
+          "byte_start": 971,
+          "byte_end": 979,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0016",
+      "task_id": "P004-mentions",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "request",
+      "expression": "request",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 952,
+          "char_end": 959,
+          "byte_start": 954,
+          "byte_end": 961,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0017",
+      "task_id": "P004-mentions",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "technical check",
+      "expression": "technical check",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 869,
+          "char_end": 884,
+          "byte_start": 871,
+          "byte_end": 886,
+          "line_start": 17,
+          "line_end": 17
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0018",
+      "task_id": "P004-mentions",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "network",
+      "expression": "network",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 893,
+          "char_end": 900,
+          "byte_start": 895,
+          "byte_end": 902,
+          "line_start": 17,
+          "line_end": 17
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0019",
+      "task_id": "P004-mentions",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "engineer",
+      "expression": "engineer",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1080,
+          "char_end": 1088,
+          "byte_start": 1082,
+          "byte_end": 1090,
+          "line_start": 19,
+          "line_end": 19
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0020",
+      "task_id": "P006-mentions",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "contract",
+      "expression": "contract",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1318,
+          "char_end": 1326,
+          "byte_start": 1320,
+          "byte_end": 1328,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0021",
+      "task_id": "P006-mentions",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "money",
+      "expression": "money",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1331,
+          "char_end": 1336,
+          "byte_start": 1333,
+          "byte_end": 1338,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0022",
+      "task_id": "P006-mentions",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "connection",
+      "expression": "connection",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1358,
+          "char_end": 1368,
+          "byte_start": 1360,
+          "byte_end": 1370,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0023",
+      "task_id": "P006-mentions",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "payment",
+      "expression": "payment",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1390,
+          "char_end": 1397,
+          "byte_start": 1392,
+          "byte_end": 1399,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0024",
+      "task_id": "P006-mentions",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "invoice",
+      "expression": "invoice",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1487,
+          "char_end": 1494,
+          "byte_start": 1489,
+          "byte_end": 1496,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0025",
+      "task_id": "P006-mentions",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "bank",
+      "expression": "bank",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1417,
+          "char_end": 1421,
+          "byte_start": 1419,
+          "byte_end": 1423,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0026",
+      "task_id": "P006-mentions",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "provider",
+      "expression": "provider",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1437,
+          "char_end": 1445,
+          "byte_start": 1439,
+          "byte_end": 1447,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0027",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+      "expression": "applications",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1779,
+          "char_end": 1791,
+          "byte_start": 1781,
+          "byte_end": 1793,
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0028",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+      "expression": "internet",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1611,
+          "char_end": 1619,
+          "byte_start": 1613,
+          "byte_end": 1621,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0029",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+      "expression": "static address",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1634,
+          "char_end": 1648,
+          "byte_start": 1636,
+          "byte_end": 1650,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0030",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+      "expression": "network",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1663,
+          "char_end": 1670,
+          "byte_start": 1665,
+          "byte_end": 1672,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0031",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+      "expression": "new applications",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1775,
+          "char_end": 1791,
+          "byte_start": 1777,
+          "byte_end": 1793,
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0032",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+      "expression": "team",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1899,
+          "char_end": 1903,
+          "byte_start": 1901,
+          "byte_end": 1905,
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0033",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+      "expression": "all services",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1812,
+          "char_end": 1824,
+          "byte_start": 1814,
+          "byte_end": 1826,
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0034",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+      "expression": "end-of-shift list",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1537,
+          "char_end": 1554,
+          "byte_start": 1539,
+          "byte_end": 1556,
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0035",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+      "expression": "next shift",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1724,
+          "char_end": 1734,
+          "byte_start": 1726,
+          "byte_end": 1736,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0036",
+      "task_id": "P007-mentions",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+      "expression": "sheet",
+      "presentation_changed": true,
+      "matches": [
+        {
+          "char_start": 1877,
+          "char_end": 1882,
+          "byte_start": 1879,
+          "byte_end": 1884,
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0037",
+      "task_id": "P008-mentions",
+      "paragraph_id": "front-desk:P008",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Customer-facing notes",
+      "expression": "Customer-facing notes",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1957,
+          "char_end": 1978,
+          "byte_start": 1959,
+          "byte_end": 1980,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    },
+    {
+      "id": "M0038",
+      "task_id": "P008-mentions",
+      "paragraph_id": "front-desk:P008",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Customer",
+      "expression": "Customer",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1957,
+          "char_end": 1965,
+          "byte_start": 1959,
+          "byte_end": 1967,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "description_established": false,
+      "candidate_descriptions": []
+    }
+  ],
+  "actions": [
+    {
+      "id": "A0000",
+      "task_id": "P002-actions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Take the request",
+      "expression": "Take the request",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 172,
+          "char_end": 188,
+          "byte_start": 174,
+          "byte_end": 190,
+          "line_start": 6,
+          "line_end": 6
+        }
+      ]
+    },
+    {
+      "id": "A0001",
+      "task_id": "P002-actions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Check the flat",
+      "expression": "Check the flat",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 273,
+          "char_end": 287,
+          "byte_start": 275,
+          "byte_end": 289,
+          "line_start": 7,
+          "line_end": 7
+        }
+      ]
+    },
+    {
+      "id": "A0002",
+      "task_id": "P002-actions",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "The customer can correct",
+      "expression": "The customer can correct",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 412,
+          "char_end": 436,
+          "byte_start": 414,
+          "byte_end": 438,
+          "line_start": 9,
+          "line_end": 9
+        }
+      ]
+    },
+    {
+      "id": "A0003",
+      "task_id": "P004-actions",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "The date on the form",
+      "expression": "The date on the form",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 785,
+          "char_end": 805,
+          "byte_start": 787,
+          "byte_end": 807,
+          "line_start": 16,
+          "line_end": 16
+        }
+      ]
+    },
+    {
+      "id": "A0004",
+      "task_id": "P008-actions",
+      "paragraph_id": "front-desk:P008",
+      "document_id": "front-desk",
+      "verified_semantically": false,
+      "raw_line": "Customer-facing notes",
+      "expression": "Customer-facing notes",
+      "presentation_changed": false,
+      "matches": [
+        {
+          "char_start": 1957,
+          "char_end": 1978,
+          "byte_start": 1959,
+          "byte_end": 1980,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ]
+    }
+  ],
+  "parses": [
+    {
+      "task_id": "P001-mentions",
+      "matched": [
+        {
+          "raw_line": "next shift",
+          "expression": "next shift",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 106,
+              "char_end": 116,
+              "byte_start": 108,
+              "byte_end": 118,
+              "line_start": 3,
+              "line_end": 3
+            }
+          ]
+        },
+        {
+          "raw_line": "personal chat",
+          "expression": "personal chat",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 156,
+              "char_end": 169,
+              "byte_start": 158,
+              "byte_end": 171,
+              "line_start": 4,
+              "line_end": 4
+            }
+          ]
+        }
+      ],
+      "unmatched": [
+        {
+          "raw_line": "Pilot desk sheet",
+          "attempted_expression": "Pilot desk sheet",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P001-actions",
+      "matched": [],
+      "unmatched": [
+        {
+          "raw_line": "Use short expressions copied from the text, one per line.",
+          "attempted_expression": "Use short expressions copied from the text",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Use short expressions copied from the text, one per line.",
+          "attempted_expression": "one per line.",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "None",
+          "attempted_expression": "None",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P002-mentions",
+      "matched": [
+        {
+          "raw_line": "customer",
+          "expression": "customer",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 416,
+              "char_end": 424,
+              "byte_start": 418,
+              "byte_end": 426,
+              "line_start": 9,
+              "line_end": 9
+            }
+          ]
+        },
+        {
+          "raw_line": "flat",
+          "expression": "flat",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 283,
+              "char_end": 287,
+              "byte_start": 285,
+              "byte_end": 289,
+              "line_start": 7,
+              "line_end": 7
+            }
+          ]
+        },
+        {
+          "raw_line": "building",
+          "expression": "building",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 303,
+              "char_end": 311,
+              "byte_start": 305,
+              "byte_end": 313,
+              "line_start": 7,
+              "line_end": 7
+            }
+          ]
+        },
+        {
+          "raw_line": "same person",
+          "expression": "same person",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 260,
+              "char_end": 271,
+              "byte_start": 262,
+              "byte_end": 273,
+              "line_start": 7,
+              "line_end": 7
+            }
+          ]
+        },
+        {
+          "raw_line": "different entrance",
+          "expression": "different entrance",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 361,
+              "char_end": 379,
+              "byte_start": 363,
+              "byte_end": 381,
+              "line_start": 8,
+              "line_end": 8
+            }
+          ]
+        },
+        {
+          "raw_line": "duplicate",
+          "expression": "duplicate",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 401,
+              "char_end": 410,
+              "byte_start": 403,
+              "byte_end": 412,
+              "line_start": 8,
+              "line_end": 8
+            }
+          ]
+        },
+        {
+          "raw_line": "we",
+          "expression": "we",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 454,
+              "char_end": 456,
+              "byte_start": 456,
+              "byte_end": 458,
+              "line_start": 9,
+              "line_end": 9
+            }
+          ]
+        }
+      ],
+      "unmatched": [],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P002-actions",
+      "matched": [
+        {
+          "raw_line": "Take the request",
+          "expression": "Take the request",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 172,
+              "char_end": 188,
+              "byte_start": 174,
+              "byte_end": 190,
+              "line_start": 6,
+              "line_end": 6
+            }
+          ]
+        },
+        {
+          "raw_line": "Check the flat",
+          "expression": "Check the flat",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 273,
+              "char_end": 287,
+              "byte_start": 275,
+              "byte_end": 289,
+              "line_start": 7,
+              "line_end": 7
+            }
+          ]
+        },
+        {
+          "raw_line": "The customer can correct",
+          "expression": "The customer can correct",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 412,
+              "char_end": 436,
+              "byte_start": 414,
+              "byte_end": 438,
+              "line_start": 9,
+              "line_end": 9
+            }
+          ]
+        }
+      ],
+      "unmatched": [
+        {
+          "raw_line": "Check the building",
+          "attempted_expression": "Check the building",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "We have already had",
+          "attempted_expression": "We have already had",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P003-mentions",
+      "matched": [
+        {
+          "raw_line": "buildings",
+          "expression": "buildings",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 546,
+              "char_end": 555,
+              "byte_start": 548,
+              "byte_end": 557,
+              "line_start": 11,
+              "line_end": 11
+            }
+          ]
+        },
+        {
+          "raw_line": "white IP",
+          "expression": "white IP",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 642,
+              "char_end": 650,
+              "byte_start": 644,
+              "byte_end": 652,
+              "line_start": 13,
+              "line_end": 13
+            }
+          ]
+        },
+        {
+          "raw_line": "customer",
+          "expression": "customer",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 677,
+              "char_end": 685,
+              "byte_start": 679,
+              "byte_end": 687,
+              "line_start": 13,
+              "line_end": 13
+            }
+          ]
+        },
+        {
+          "raw_line": "gigabit",
+          "expression": "gigabit",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 478,
+              "char_end": 485,
+              "byte_start": 480,
+              "byte_end": 487,
+              "line_start": 11,
+              "line_end": 11
+            }
+          ]
+        },
+        {
+          "raw_line": "internal note",
+          "expression": "internal note",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 769,
+              "char_end": 782,
+              "byte_start": 771,
+              "byte_end": 784,
+              "line_start": 14,
+              "line_end": 14
+            }
+          ]
+        }
+      ],
+      "unmatched": [],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P003-actions",
+      "matched": [],
+      "unmatched": [
+        {
+          "raw_line": "Check the address",
+          "attempted_expression": "Check the address",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Send the lower option back",
+          "attempted_expression": "Send the lower option back",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Agree a different package",
+          "attempted_expression": "Agree a different package",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P004-mentions",
+      "matched": [
+        {
+          "raw_line": "form",
+          "expression": "form",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 801,
+              "char_end": 805,
+              "byte_start": 803,
+              "byte_end": 807,
+              "line_start": 16,
+              "line_end": 16
+            }
+          ]
+        },
+        {
+          "raw_line": "customer",
+          "expression": "customer",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 969,
+              "char_end": 977,
+              "byte_start": 971,
+              "byte_end": 979,
+              "line_start": 18,
+              "line_end": 18
+            }
+          ]
+        },
+        {
+          "raw_line": "request",
+          "expression": "request",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 952,
+              "char_end": 959,
+              "byte_start": 954,
+              "byte_end": 961,
+              "line_start": 18,
+              "line_end": 18
+            }
+          ]
+        },
+        {
+          "raw_line": "technical check",
+          "expression": "technical check",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 869,
+              "char_end": 884,
+              "byte_start": 871,
+              "byte_end": 886,
+              "line_start": 17,
+              "line_end": 17
+            }
+          ]
+        },
+        {
+          "raw_line": "network",
+          "expression": "network",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 893,
+              "char_end": 900,
+              "byte_start": 895,
+              "byte_end": 902,
+              "line_start": 17,
+              "line_end": 17
+            }
+          ]
+        },
+        {
+          "raw_line": "engineer",
+          "expression": "engineer",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1080,
+              "char_end": 1088,
+              "byte_start": 1082,
+              "byte_end": 1090,
+              "line_start": 19,
+              "line_end": 19
+            }
+          ]
+        }
+      ],
+      "unmatched": [],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P004-actions",
+      "matched": [
+        {
+          "raw_line": "The date on the form",
+          "expression": "The date on the form",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 785,
+              "char_end": 805,
+              "byte_start": 787,
+              "byte_end": 807,
+              "line_start": 16,
+              "line_end": 16
+            }
+          ]
+        }
+      ],
+      "unmatched": [
+        {
+          "raw_line": "The date from the technical check",
+          "attempted_expression": "The date from the technical check",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Put the agreed window on the request",
+          "attempted_expression": "Put the agreed window on the request",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "For remote work there is still a promised time",
+          "attempted_expression": "For remote work there is still a promised time",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P005-mentions",
+      "matched": [],
+      "unmatched": [],
+      "insufficiency": [],
+      "no_items_reported": true
+    },
+    {
+      "task_id": "P005-actions",
+      "matched": [],
+      "unmatched": [
+        {
+          "raw_line": "reschedule",
+          "attempted_expression": "reschedule",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "keep old arrangement",
+          "attempted_expression": "keep old arrangement",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "none",
+          "attempted_expression": "none",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P006-mentions",
+      "matched": [
+        {
+          "raw_line": "contract",
+          "expression": "contract",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1318,
+              "char_end": 1326,
+              "byte_start": 1320,
+              "byte_end": 1328,
+              "line_start": 25,
+              "line_end": 25
+            }
+          ]
+        },
+        {
+          "raw_line": "money",
+          "expression": "money",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1331,
+              "char_end": 1336,
+              "byte_start": 1333,
+              "byte_end": 1338,
+              "line_start": 25,
+              "line_end": 25
+            }
+          ]
+        },
+        {
+          "raw_line": "connection",
+          "expression": "connection",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1358,
+              "char_end": 1368,
+              "byte_start": 1360,
+              "byte_end": 1370,
+              "line_start": 25,
+              "line_end": 25
+            }
+          ]
+        },
+        {
+          "raw_line": "payment",
+          "expression": "payment",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1390,
+              "char_end": 1397,
+              "byte_start": 1392,
+              "byte_end": 1399,
+              "line_start": 26,
+              "line_end": 26
+            }
+          ]
+        },
+        {
+          "raw_line": "invoice",
+          "expression": "invoice",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1487,
+              "char_end": 1494,
+              "byte_start": 1489,
+              "byte_end": 1496,
+              "line_start": 27,
+              "line_end": 27
+            }
+          ]
+        },
+        {
+          "raw_line": "bank",
+          "expression": "bank",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1417,
+              "char_end": 1421,
+              "byte_start": 1419,
+              "byte_end": 1423,
+              "line_start": 26,
+              "line_end": 26
+            }
+          ]
+        },
+        {
+          "raw_line": "provider",
+          "expression": "provider",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1437,
+              "char_end": 1445,
+              "byte_start": 1439,
+              "byte_end": 1447,
+              "line_start": 26,
+              "line_end": 26
+            }
+          ]
+        }
+      ],
+      "unmatched": [],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P006-actions",
+      "matched": [],
+      "unmatched": [
+        {
+          "raw_line": "Check the invoice",
+          "attempted_expression": "Check the invoice",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Pass the connection",
+          "attempted_expression": "Pass the connection",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Red payment attempt",
+          "attempted_expression": "Red payment attempt",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P007-mentions",
+      "matched": [
+        {
+          "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+          "expression": "applications",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1779,
+              "char_end": 1791,
+              "byte_start": 1781,
+              "byte_end": 1793,
+              "line_start": 32,
+              "line_end": 32
+            }
+          ]
+        },
+        {
+          "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+          "expression": "internet",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1611,
+              "char_end": 1619,
+              "byte_start": 1613,
+              "byte_end": 1621,
+              "line_start": 30,
+              "line_end": 30
+            }
+          ]
+        },
+        {
+          "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+          "expression": "static address",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1634,
+              "char_end": 1648,
+              "byte_start": 1636,
+              "byte_end": 1650,
+              "line_start": 30,
+              "line_end": 30
+            }
+          ]
+        },
+        {
+          "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+          "expression": "network",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1663,
+              "char_end": 1670,
+              "byte_start": 1665,
+              "byte_end": 1672,
+              "line_start": 30,
+              "line_end": 30
+            }
+          ]
+        },
+        {
+          "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+          "expression": "new applications",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1775,
+              "char_end": 1791,
+              "byte_start": 1777,
+              "byte_end": 1793,
+              "line_start": 32,
+              "line_end": 32
+            }
+          ]
+        },
+        {
+          "raw_line": "Objects: applications, internet, static address, network, new applications, team",
+          "expression": "team",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1899,
+              "char_end": 1903,
+              "byte_start": 1901,
+              "byte_end": 1905,
+              "line_start": 33,
+              "line_end": 33
+            }
+          ]
+        },
+        {
+          "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+          "expression": "all services",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1812,
+              "char_end": 1824,
+              "byte_start": 1814,
+              "byte_end": 1826,
+              "line_start": 32,
+              "line_end": 32
+            }
+          ]
+        },
+        {
+          "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+          "expression": "end-of-shift list",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1537,
+              "char_end": 1554,
+              "byte_start": 1539,
+              "byte_end": 1556,
+              "line_start": 29,
+              "line_end": 29
+            }
+          ]
+        },
+        {
+          "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+          "expression": "next shift",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1724,
+              "char_end": 1734,
+              "byte_start": 1726,
+              "byte_end": 1736,
+              "line_start": 31,
+              "line_end": 31
+            }
+          ]
+        },
+        {
+          "raw_line": "Labels: all services, end-of-shift list, next shift, sheet",
+          "expression": "sheet",
+          "presentation_changed": true,
+          "matches": [
+            {
+              "char_start": 1877,
+              "char_end": 1882,
+              "byte_start": 1879,
+              "byte_end": 1884,
+              "line_start": 33,
+              "line_end": 33
+            }
+          ]
+        }
+      ],
+      "unmatched": [
+        {
+          "raw_line": "Participants: None",
+          "attempted_expression": "None",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P007-actions",
+      "matched": [],
+      "unmatched": [
+        {
+          "raw_line": "Mark the application connected",
+          "attempted_expression": "Mark the application connected",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Put follow-up in the comment",
+          "attempted_expression": "Put follow-up in the comment",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Pass to next shift",
+          "attempted_expression": "Pass to next shift",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Use \"all services\" for completion",
+          "attempted_expression": "Use \"all services\" for completion",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Not updated the sheet yet",
+          "attempted_expression": "Not updated the sheet yet",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P008-mentions",
+      "matched": [
+        {
+          "raw_line": "Customer-facing notes",
+          "expression": "Customer-facing notes",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1957,
+              "char_end": 1978,
+              "byte_start": 1959,
+              "byte_end": 1980,
+              "line_start": 36,
+              "line_end": 36
+            }
+          ]
+        },
+        {
+          "raw_line": "Customer",
+          "expression": "Customer",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1957,
+              "char_end": 1965,
+              "byte_start": 1959,
+              "byte_end": 1967,
+              "line_start": 36,
+              "line_end": 36
+            }
+          ]
+        }
+      ],
+      "unmatched": [
+        {
+          "raw_line": "Desk notes",
+          "attempted_expression": "Desk notes",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Equipment details",
+          "attempted_expression": "Equipment details",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Shift handover",
+          "attempted_expression": "Shift handover",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Calling back",
+          "attempted_expression": "Calling back",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Delay",
+          "attempted_expression": "Delay",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Changed date",
+          "attempted_expression": "Changed date",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    },
+    {
+      "task_id": "P008-actions",
+      "matched": [
+        {
+          "raw_line": "Customer-facing notes",
+          "expression": "Customer-facing notes",
+          "presentation_changed": false,
+          "matches": [
+            {
+              "char_start": 1957,
+              "char_end": 1978,
+              "byte_start": 1959,
+              "byte_end": 1980,
+              "line_start": 36,
+              "line_end": 36
+            }
+          ]
+        }
+      ],
+      "unmatched": [
+        {
+          "raw_line": "Desk notes",
+          "attempted_expression": "Desk notes",
+          "reason": "no_exact_original_substring"
+        }
+      ],
+      "insufficiency": [],
+      "no_items_reported": false
+    }
+  ],
+  "issues": [
+    {
+      "id": "Q0001",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P001",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 35,
+        "char_end": 170,
+        "byte_start": 37,
+        "byte_end": 172,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "trigger_task": "P001-mentions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 35,
+      "completed_tasks": [
+        "P001-mentions",
+        "P001-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Pilot desk sheet",
+          "attempted_expression": "Pilot desk sheet",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0002",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P001",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 35,
+        "char_end": 170,
+        "byte_start": 37,
+        "byte_end": 172,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "trigger_task": "P001-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 106,
+      "completed_tasks": [
+        "P001-mentions",
+        "P001-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "next shift",
+      "mention_id": "M0000",
+      "description_established": false
+    },
+    {
+      "id": "Q0003",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P001",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 35,
+        "char_end": 170,
+        "byte_start": 37,
+        "byte_end": 172,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "trigger_task": "P001-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 156,
+      "completed_tasks": [
+        "P001-mentions",
+        "P001-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "personal chat",
+      "mention_id": "M0001",
+      "description_established": false
+    },
+    {
+      "id": "Q0004",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P001",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 35,
+        "char_end": 170,
+        "byte_start": 37,
+        "byte_end": 172,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "trigger_task": "P001-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 35,
+      "completed_tasks": [
+        "P001-mentions",
+        "P001-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Use short expressions copied from the text, one per line.",
+          "attempted_expression": "Use short expressions copied from the text",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Use short expressions copied from the text, one per line.",
+          "attempted_expression": "one per line.",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "None",
+          "attempted_expression": "None",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0005",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 416,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "customer",
+      "mention_id": "M0002",
+      "description_established": false
+    },
+    {
+      "id": "Q0006",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 283,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "flat",
+      "mention_id": "M0003",
+      "description_established": false
+    },
+    {
+      "id": "Q0007",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 303,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "building",
+      "mention_id": "M0004",
+      "description_established": false
+    },
+    {
+      "id": "Q0008",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 260,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "same person",
+      "mention_id": "M0005",
+      "description_established": false
+    },
+    {
+      "id": "Q0009",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 361,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "different entrance",
+      "mention_id": "M0006",
+      "description_established": false
+    },
+    {
+      "id": "Q0010",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 401,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "duplicate",
+      "mention_id": "M0007",
+      "description_established": false
+    },
+    {
+      "id": "Q0011",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 172,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Check the building",
+          "attempted_expression": "Check the building",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "We have already had",
+          "attempted_expression": "We have already had",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0012",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 474,
+        "char_end": 783,
+        "byte_start": 476,
+        "byte_end": 785,
+        "line_start": 11,
+        "line_end": 14
+      },
+      "trigger_task": "P003-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 546,
+      "completed_tasks": [
+        "P003-mentions",
+        "P003-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "buildings",
+      "mention_id": "M0009",
+      "description_established": false
+    },
+    {
+      "id": "Q0013",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 474,
+        "char_end": 783,
+        "byte_start": 476,
+        "byte_end": 785,
+        "line_start": 11,
+        "line_end": 14
+      },
+      "trigger_task": "P003-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 642,
+      "completed_tasks": [
+        "P003-mentions",
+        "P003-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "white IP",
+      "mention_id": "M0010",
+      "description_established": false
+    },
+    {
+      "id": "Q0014",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 474,
+        "char_end": 783,
+        "byte_start": 476,
+        "byte_end": 785,
+        "line_start": 11,
+        "line_end": 14
+      },
+      "trigger_task": "P003-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 677,
+      "completed_tasks": [
+        "P003-mentions",
+        "P003-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "customer",
+      "mention_id": "M0011",
+      "description_established": false
+    },
+    {
+      "id": "Q0015",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 474,
+        "char_end": 783,
+        "byte_start": 476,
+        "byte_end": 785,
+        "line_start": 11,
+        "line_end": 14
+      },
+      "trigger_task": "P003-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 478,
+      "completed_tasks": [
+        "P003-mentions",
+        "P003-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "gigabit",
+      "mention_id": "M0012",
+      "description_established": false
+    },
+    {
+      "id": "Q0016",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 474,
+        "char_end": 783,
+        "byte_start": 476,
+        "byte_end": 785,
+        "line_start": 11,
+        "line_end": 14
+      },
+      "trigger_task": "P003-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 769,
+      "completed_tasks": [
+        "P003-mentions",
+        "P003-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "internal note",
+      "mention_id": "M0013",
+      "description_established": false
+    },
+    {
+      "id": "Q0017",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 474,
+        "char_end": 783,
+        "byte_start": 476,
+        "byte_end": 785,
+        "line_start": 11,
+        "line_end": 14
+      },
+      "trigger_task": "P003-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 474,
+      "completed_tasks": [
+        "P003-mentions",
+        "P003-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Check the address",
+          "attempted_expression": "Check the address",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Send the lower option back",
+          "attempted_expression": "Send the lower option back",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Agree a different package",
+          "attempted_expression": "Agree a different package",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0018",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 801,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "form",
+      "mention_id": "M0014",
+      "description_established": false
+    },
+    {
+      "id": "Q0019",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 969,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "customer",
+      "mention_id": "M0015",
+      "description_established": false
+    },
+    {
+      "id": "Q0020",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 952,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "request",
+      "mention_id": "M0016",
+      "description_established": false
+    },
+    {
+      "id": "Q0021",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 869,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "technical check",
+      "mention_id": "M0017",
+      "description_established": false
+    },
+    {
+      "id": "Q0022",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 893,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "network",
+      "mention_id": "M0018",
+      "description_established": false
+    },
+    {
+      "id": "Q0023",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1080,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "engineer",
+      "mention_id": "M0019",
+      "description_established": false
+    },
+    {
+      "id": "Q0024",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 785,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "The date from the technical check",
+          "attempted_expression": "The date from the technical check",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Put the agreed window on the request",
+          "attempted_expression": "Put the agreed window on the request",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "For remote work there is still a promised time",
+          "attempted_expression": "For remote work there is still a promised time",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0025",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P005",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1091,
+        "char_end": 1307,
+        "byte_start": 1093,
+        "byte_end": 1309,
+        "line_start": 21,
+        "line_end": 23
+      },
+      "trigger_task": "P005-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 1091,
+      "completed_tasks": [
+        "P005-mentions",
+        "P005-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "reschedule",
+          "attempted_expression": "reschedule",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "keep old arrangement",
+          "attempted_expression": "keep old arrangement",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "none",
+          "attempted_expression": "none",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0026",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1318,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "contract",
+      "mention_id": "M0020",
+      "description_established": false
+    },
+    {
+      "id": "Q0027",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1331,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "money",
+      "mention_id": "M0021",
+      "description_established": false
+    },
+    {
+      "id": "Q0028",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1358,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "connection",
+      "mention_id": "M0022",
+      "description_established": false
+    },
+    {
+      "id": "Q0029",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1390,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "payment",
+      "mention_id": "M0023",
+      "description_established": false
+    },
+    {
+      "id": "Q0030",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1487,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "invoice",
+      "mention_id": "M0024",
+      "description_established": false
+    },
+    {
+      "id": "Q0031",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1417,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "bank",
+      "mention_id": "M0025",
+      "description_established": false
+    },
+    {
+      "id": "Q0032",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1437,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "provider",
+      "mention_id": "M0026",
+      "description_established": false
+    },
+    {
+      "id": "Q0033",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 1309,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Check the invoice",
+          "attempted_expression": "Check the invoice",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Pass the connection",
+          "attempted_expression": "Pass the connection",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Red payment attempt",
+          "attempted_expression": "Red payment attempt",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0034",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 1529,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Participants: None",
+          "attempted_expression": "None",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0035",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1779,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "applications",
+      "mention_id": "M0027",
+      "description_established": false
+    },
+    {
+      "id": "Q0036",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1611,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "internet",
+      "mention_id": "M0028",
+      "description_established": false
+    },
+    {
+      "id": "Q0037",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1634,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "static address",
+      "mention_id": "M0029",
+      "description_established": false
+    },
+    {
+      "id": "Q0038",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1663,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "network",
+      "mention_id": "M0030",
+      "description_established": false
+    },
+    {
+      "id": "Q0039",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1775,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "new applications",
+      "mention_id": "M0031",
+      "description_established": false
+    },
+    {
+      "id": "Q0040",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1899,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "team",
+      "mention_id": "M0032",
+      "description_established": false
+    },
+    {
+      "id": "Q0041",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1812,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "all services",
+      "mention_id": "M0033",
+      "description_established": false
+    },
+    {
+      "id": "Q0042",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1537,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "end-of-shift list",
+      "mention_id": "M0034",
+      "description_established": false
+    },
+    {
+      "id": "Q0043",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1724,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "next shift",
+      "mention_id": "M0035",
+      "description_established": false
+    },
+    {
+      "id": "Q0044",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1877,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "sheet",
+      "mention_id": "M0036",
+      "description_established": false
+    },
+    {
+      "id": "Q0045",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 1529,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Mark the application connected",
+          "attempted_expression": "Mark the application connected",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Put follow-up in the comment",
+          "attempted_expression": "Put follow-up in the comment",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Pass to next shift",
+          "attempted_expression": "Pass to next shift",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Use \"all services\" for completion",
+          "attempted_expression": "Use \"all services\" for completion",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Not updated the sheet yet",
+          "attempted_expression": "Not updated the sheet yet",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0046",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P008",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1957,
+        "char_end": 2170,
+        "byte_start": 1959,
+        "byte_end": 2172,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "trigger_task": "P008-mentions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 1957,
+      "completed_tasks": [
+        "P008-mentions",
+        "P008-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Desk notes",
+          "attempted_expression": "Desk notes",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Equipment details",
+          "attempted_expression": "Equipment details",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Shift handover",
+          "attempted_expression": "Shift handover",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Calling back",
+          "attempted_expression": "Calling back",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Delay",
+          "attempted_expression": "Delay",
+          "reason": "no_exact_original_substring"
+        },
+        {
+          "raw_line": "Changed date",
+          "attempted_expression": "Changed date",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0047",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P008",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1957,
+        "char_end": 2170,
+        "byte_start": 1959,
+        "byte_end": 2172,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "trigger_task": "P008-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1957,
+      "completed_tasks": [
+        "P008-mentions",
+        "P008-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "Customer-facing notes",
+      "mention_id": "M0037",
+      "description_established": false
+    },
+    {
+      "id": "Q0048",
+      "type": "object_description_unknown",
+      "paragraph_id": "front-desk:P008",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1957,
+        "char_end": 2170,
+        "byte_start": 1959,
+        "byte_end": 2172,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "trigger_task": "P008-mentions",
+      "reason": "literal mention recorded; no accepted description relation, which initial task did not request",
+      "char_start": 1957,
+      "completed_tasks": [
+        "P008-mentions",
+        "P008-actions"
+      ],
+      "status": "open",
+      "route": "object",
+      "expression": "Customer",
+      "mention_id": "M0038",
+      "description_established": false
+    },
+    {
+      "id": "Q0049",
+      "type": "technical_error",
+      "paragraph_id": "front-desk:P008",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1957,
+        "char_end": 2170,
+        "byte_start": 1959,
+        "byte_end": 2172,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "trigger_task": "P008-actions",
+      "reason": "expression_alignment_failure; unaligned text retained, not proven semantic failure",
+      "char_start": 1957,
+      "completed_tasks": [
+        "P008-mentions",
+        "P008-actions"
+      ],
+      "status": "open",
+      "route": null,
+      "details": [
+        {
+          "raw_line": "Desk notes",
+          "attempted_expression": "Desk notes",
+          "reason": "no_exact_original_substring"
+        }
+      ]
+    },
+    {
+      "id": "Q0050",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P001",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 35,
+        "char_end": 170,
+        "byte_start": 37,
+        "byte_end": 172,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "trigger_task": "P001-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 143,
+      "completed_tasks": [
+        "P001-mentions",
+        "P001-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "it",
+      "sentence_id": "front-desk:P001-S02",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 143,
+        "char_end": 145,
+        "byte_start": 145,
+        "byte_end": 147,
+        "line_start": 4,
+        "line_end": 4
+      }
+    },
+    {
+      "id": "Q0051",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 217,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "it",
+      "sentence_id": "front-desk:P002-S01",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 217,
+        "char_end": 219,
+        "byte_start": 219,
+        "byte_end": 221,
+        "line_start": 6,
+        "line_end": 6
+      }
+    },
+    {
+      "id": "Q0052",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P002",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 172,
+        "char_end": 472,
+        "byte_start": 174,
+        "byte_end": 474,
+        "line_start": 6,
+        "line_end": 9
+      },
+      "trigger_task": "P002-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 384,
+      "completed_tasks": [
+        "P002-mentions",
+        "P002-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "it",
+      "sentence_id": "front-desk:P002-S03",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 384,
+        "char_end": 386,
+        "byte_start": 386,
+        "byte_end": 388,
+        "line_start": 8,
+        "line_end": 8
+      }
+    },
+    {
+      "id": "Q0053",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P003",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 474,
+        "char_end": 783,
+        "byte_start": 476,
+        "byte_end": 785,
+        "line_start": 11,
+        "line_end": 14
+      },
+      "trigger_task": "P003-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 654,
+      "completed_tasks": [
+        "P003-mentions",
+        "P003-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "it",
+      "sentence_id": "front-desk:P003-S03",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 654,
+        "char_end": 656,
+        "byte_start": 656,
+        "byte_end": 658,
+        "line_start": 13,
+        "line_end": 13
+      }
+    },
+    {
+      "id": "Q0054",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P004",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 785,
+        "char_end": 1089,
+        "byte_start": 787,
+        "byte_end": 1091,
+        "line_start": 16,
+        "line_end": 19
+      },
+      "trigger_task": "P004-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 907,
+      "completed_tasks": [
+        "P004-mentions",
+        "P004-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "it",
+      "sentence_id": "front-desk:P004-S02",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 907,
+        "char_end": 909,
+        "byte_start": 909,
+        "byte_end": 911,
+        "line_start": 17,
+        "line_end": 17
+      }
+    },
+    {
+      "id": "Q0055",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P005",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1091,
+        "char_end": 1307,
+        "byte_start": 1093,
+        "byte_end": 1309,
+        "line_start": 21,
+        "line_end": 23
+      },
+      "trigger_task": "P005-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1188,
+      "completed_tasks": [
+        "P005-mentions",
+        "P005-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "them",
+      "sentence_id": "front-desk:P005-S02",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1188,
+        "char_end": 1192,
+        "byte_start": 1190,
+        "byte_end": 1194,
+        "line_start": 22,
+        "line_end": 22
+      }
+    },
+    {
+      "id": "Q0056",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P005",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1091,
+        "char_end": 1307,
+        "byte_start": 1093,
+        "byte_end": 1309,
+        "line_start": 21,
+        "line_end": 23
+      },
+      "trigger_task": "P005-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1201,
+      "completed_tasks": [
+        "P005-mentions",
+        "P005-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "they",
+      "sentence_id": "front-desk:P005-S02",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1201,
+        "char_end": 1205,
+        "byte_start": 1203,
+        "byte_end": 1207,
+        "line_start": 22,
+        "line_end": 22
+      }
+    },
+    {
+      "id": "Q0057",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1458,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "they",
+      "sentence_id": "front-desk:P006-S03",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1458,
+        "char_end": 1462,
+        "byte_start": 1460,
+        "byte_end": 1464,
+        "line_start": 26,
+        "line_end": 26
+      }
+    },
+    {
+      "id": "Q0058",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1509,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "them",
+      "sentence_id": "front-desk:P006-S03",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1509,
+        "char_end": 1513,
+        "byte_start": 1511,
+        "byte_end": 1515,
+        "line_start": 27,
+        "line_end": 27
+      }
+    },
+    {
+      "id": "Q0059",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P006",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1309,
+        "char_end": 1527,
+        "byte_start": 1311,
+        "byte_end": 1529,
+        "line_start": 25,
+        "line_end": 27
+      },
+      "trigger_task": "P006-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1524,
+      "completed_tasks": [
+        "P006-mentions",
+        "P006-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "it",
+      "sentence_id": "front-desk:P006-S03",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1524,
+        "char_end": 1526,
+        "byte_start": 1526,
+        "byte_end": 1528,
+        "line_start": 27,
+        "line_end": 27
+      }
+    },
+    {
+      "id": "Q0060",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1714,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "it",
+      "sentence_id": "front-desk:P007-S02",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1714,
+        "char_end": 1716,
+        "byte_start": 1716,
+        "byte_end": 1718,
+        "line_start": 31,
+        "line_end": 31
+      }
+    },
+    {
+      "id": "Q0061",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1754,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "these",
+      "sentence_id": "front-desk:P007-S03",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1754,
+        "char_end": 1759,
+        "byte_start": 1756,
+        "byte_end": 1761,
+        "line_start": 31,
+        "line_end": 31
+      }
+    },
+    {
+      "id": "Q0062",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1861,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "this",
+      "sentence_id": "front-desk:P007-S04",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1861,
+        "char_end": 1865,
+        "byte_start": 1863,
+        "byte_end": 1867,
+        "line_start": 33,
+        "line_end": 33
+      }
+    },
+    {
+      "id": "Q0063",
+      "type": "reference_unbound",
+      "paragraph_id": "front-desk:P007",
+      "document_id": "front-desk",
+      "source_span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "trigger_task": "P007-mentions",
+      "reason": "lexical reference candidate; no referent binding recorded, not proof the reader failed",
+      "char_start": 1928,
+      "completed_tasks": [
+        "P007-mentions",
+        "P007-actions"
+      ],
+      "status": "open",
+      "route": "reference",
+      "word": "they",
+      "sentence_id": "front-desk:P007-S04",
+      "occurrence": 1,
+      "reference_span": {
+        "char_start": 1928,
+        "char_end": 1932,
+        "byte_start": 1930,
+        "byte_end": 1934,
+        "line_start": 33,
+        "line_end": 33
+      }
+    }
+  ]
+}

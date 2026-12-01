@@ -1,0 +1,18 @@
+{
+  "document_id": "front-desk",
+  "source_path": "source/corpus/front-desk.md",
+  "source_sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367",
+  "span": {
+    "char_start": 1957,
+    "char_end": 2170,
+    "byte_start": 1959,
+    "byte_end": 2172,
+    "line_start": 36,
+    "line_end": 38
+  },
+  "question": "Which participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so.",
+  "kind": "mentions",
+  "source_block_ids": [
+    "front-desk:P008"
+  ]
+}

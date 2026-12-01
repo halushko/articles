@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T12:13:56.947526289Z",
+  "message": {
+    "role": "assistant",
+    "content": "It refers to the next shift calling the subscriber again."
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4594770036,
+  "load_duration": 3083722,
+  "prompt_eval_count": 105,
+  "prompt_eval_cached_count": 32,
+  "prompt_eval_duration": 3087482000,
+  "eval_count": 12,
+  "eval_duration": 1490621000
+}
