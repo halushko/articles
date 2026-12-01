@@ -1,0 +1,31 @@
+{
+  "experiment_003_commit": "29bf7b5743d20d450a58798415eee15f10cfec3e",
+  "knowledge_design_commit": "621422f858b0075c72da45f371d14411ae4755a0",
+  "files": [
+    {
+      "path": "experiments/003-accumulated-reading/prepared/memory.json",
+      "commit": "29bf7b5743d20d450a58798415eee15f10cfec3e",
+      "sha256": "7ea9cb891ddd487f218ebbdcde022993ec9c1cf1ca3a06169d174c81b4ae79a6"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/protocol/settings-v1.json",
+      "commit": "29bf7b5743d20d450a58798415eee15f10cfec3e",
+      "sha256": "82f4b26f57a323125ad8ec679f01c29d406b7b4812c57619b12a8b11faa70f8a"
+    },
+    {
+      "path": "experiments/002-segmentation/vendor/manifest.json",
+      "commit": "29bf7b5743d20d450a58798415eee15f10cfec3e",
+      "sha256": "4d4d17335b5516775602259eb1ff7942f72d40044dcebf64a8f7dc71bc884ab1"
+    },
+    {
+      "path": "research/knowledge-representation-v1/DESIGN.md",
+      "commit": "621422f858b0075c72da45f371d14411ae4755a0",
+      "sha256": "50d1bb5d376cbebf55a83295c004ce15c753e8a159a0a63f04b5d6278fce2c78"
+    },
+    {
+      "path": "research/knowledge-representation-v1/schema.json",
+      "commit": "621422f858b0075c72da45f371d14411ae4755a0",
+      "sha256": "a67bc2b0f5ed4e5f27e306d64f4ec3bfd3955ac33da4ec287c6b749e08523196"
+    }
+  ]
+}

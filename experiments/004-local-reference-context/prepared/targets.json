@@ -1,0 +1,42 @@
+[
+  {
+    "id": "D01",
+    "candidate_id": "internet-at-home:P003-S02:R01",
+    "sentence_id": "internet-at-home:P003-S02",
+    "document_id": "internet-at-home",
+    "reference": "It",
+    "occurrence_in_target": 1,
+    "diagnostic": true,
+    "selection_reason": "Previously discussed diagnostic; not an independent test."
+  },
+  {
+    "id": "D02",
+    "candidate_id": "connection-catch-up:P010-S01:R01",
+    "sentence_id": "connection-catch-up:P010-S01",
+    "document_id": "connection-catch-up",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "diagnostic": true,
+    "selection_reason": "Previously discussed diagnostic; not an independent test."
+  },
+  {
+    "id": "S01",
+    "candidate_id": "checking-the-first-connections:P002-S05:R01",
+    "sentence_id": "checking-the-first-connections:P002-S05",
+    "document_id": "checking-the-first-connections",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "diagnostic": false,
+    "selection_reason": "First remaining occurrence in fixed lexical order, distinct sentence; no semantic-success filter."
+  },
+  {
+    "id": "S02",
+    "candidate_id": "checking-the-first-connections:P003-S01:R01",
+    "sentence_id": "checking-the-first-connections:P003-S01",
+    "document_id": "checking-the-first-connections",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "diagnostic": false,
+    "selection_reason": "First remaining occurrence in fixed lexical order, distinct sentence; no semantic-success filter."
+  }
+]

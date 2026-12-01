@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "checking-the-first-connections:P002-S05:R01",
+    "sentence_id": "checking-the-first-connections:P002-S05",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 401,
+      "char_end": 403,
+      "byte_start": 401,
+      "byte_end": 403,
+      "line_start": 8,
+      "line_end": 8
+    },
+    "sentence_text": "We should use the same names on the sales sheet; it still has giga in places.",
+    "selected_target_id": "S01"
+  },
+  {
+    "id": "checking-the-first-connections:P003-S01:R01",
+    "sentence_id": "checking-the-first-connections:P003-S01",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 451,
+      "char_end": 455,
+      "byte_start": 451,
+      "byte_end": 455,
+      "line_start": 10,
+      "line_end": 10
+    },
+    "sentence_text": "I chose the address that only has the slower connection and asked for the faster\npackage.",
+    "selected_target_id": "S02"
+  },
+  {
+    "id": "checking-the-first-connections:P003-S03:R01",
+    "sentence_id": "checking-the-first-connections:P003-S03",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "It",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 563,
+      "char_end": 565,
+      "byte_start": 563,
+      "byte_end": 565,
+      "line_start": 11,
+      "line_end": 11
+    },
+    "sentence_text": "It wanted me to accept it\nbefore I could go on.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P003-S03:R02",
+    "sentence_id": "checking-the-first-connections:P003-S03",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "it",
+    "occurrence_in_target": 2,
+    "reference_span": {
+      "char_start": 586,
+      "char_end": 588,
+      "byte_start": 586,
+      "byte_end": 588,
+      "line_start": 11,
+      "line_end": 11
+    },
+    "sentence_text": "It wanted me to accept it\nbefore I could go on.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P003-S04:R01",
+    "sentence_id": "checking-the-first-connections:P003-S04",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 643,
+      "char_end": 647,
+      "byte_start": 643,
+      "byte_end": 647,
+      "line_start": 12,
+      "line_end": 12
+    },
+    "sentence_text": "Haven't checked someone leaving that screen open while the\noperator changes the answer again.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P004-S04:R01",
+    "sentence_id": "checking-the-first-connections:P004-S04",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "That",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 856,
+      "char_end": 860,
+      "byte_start": 856,
+      "byte_end": 860,
+      "line_start": 16,
+      "line_end": 16
+    },
+    "sentence_text": "That's\ndifferent from choosing the refusal action.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P004-S05:R01",
+    "sentence_id": "checking-the-first-connections:P004-S05",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "these",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 949,
+      "char_end": 954,
+      "byte_start": 949,
+      "byte_end": 954,
+      "line_start": 18,
+      "line_end": 18
+    },
+    "sentence_text": "Mentioning because support called\nboth of these \"customer didn't sign\" in our chat.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P005-S05:R01",
+    "sentence_id": "checking-the-first-connections:P005-S05",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1349,
+      "char_end": 1353,
+      "byte_start": 1349,
+      "byte_end": 1353,
+      "line_start": 24,
+      "line_end": 24
+    },
+    "sentence_text": "I can see why\nthe customer would say connected already, but that wasn't the whole package.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P006-S03:R01",
+    "sentence_id": "checking-the-first-connections:P006-S03",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "That",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1538,
+      "char_end": 1542,
+      "byte_start": 1538,
+      "byte_end": 1542,
+      "line_start": 28,
+      "line_end": 28
+    },
+    "sentence_text": "That is probably right, but the proposed connection day on the form is also\nvisible and it is easy to quote the wrong date when speaking to the customer.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P006-S03:R02",
+    "sentence_id": "checking-the-first-connections:P006-S03",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1626,
+      "char_end": 1628,
+      "byte_start": 1626,
+      "byte_end": 1628,
+      "line_start": 29,
+      "line_end": 29
+    },
+    "sentence_text": "That is probably right, but the proposed connection day on the form is also\nvisible and it is easy to quote the wrong date when speaking to the customer.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P007-S02:R01",
+    "sentence_id": "checking-the-first-connections:P007-S02",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "These",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1831,
+      "char_end": 1836,
+      "byte_start": 1831,
+      "byte_end": 1836,
+      "line_start": 32,
+      "line_end": 32
+    },
+    "sentence_text": "These are unchecked\nitems in this notebook, not a claim that they are broken.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P007-S02:R02",
+    "sentence_id": "checking-the-first-connections:P007-S02",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "this",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1860,
+      "char_end": 1864,
+      "byte_start": 1860,
+      "byte_end": 1864,
+      "line_start": 33,
+      "line_end": 33
+    },
+    "sentence_text": "These are unchecked\nitems in this notebook, not a claim that they are broken.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P007-S02:R03",
+    "sentence_id": "checking-the-first-connections:P007-S02",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1887,
+      "char_end": 1891,
+      "byte_start": 1887,
+      "byte_end": 1891,
+      "line_start": 33,
+      "line_end": 33
+    },
+    "sentence_text": "These are unchecked\nitems in this notebook, not a claim that they are broken.",
+    "selected_target_id": null
+  },
+  {
+    "id": "checking-the-first-connections:P007-S02:R04",
+    "sentence_id": "checking-the-first-connections:P007-S02",
+    "document_id": "checking-the-first-connections",
+    "path": "corpus/checking-the-first-connections.md",
+    "reference": "they",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1892,
+      "char_end": 1896,
+      "byte_start": 1892,
+      "byte_end": 1896,
+      "line_start": 33,
+      "line_end": 33
+    },
+    "sentence_text": "These are unchecked\nitems in this notebook, not a claim that they are broken.",
+    "selected_target_id": null
+  },
+  {
+    "id": "close-on-connection:P002-S02:R01",
+    "sentence_id": "close-on-connection:P002-S02",
+    "document_id": "close-on-connection",
+    "path": "corpus/close-on-connection.md",
+    "reference": "This",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 290,
+      "char_end": 294,
+      "byte_start": 292,
+      "byte_end": 296,
+      "line_start": 7,
+      "line_end": 7
+    },
+    "sentence_text": "This makes the queue look like we have missed the connection\nand the next shift calls the subscriber again.",
+    "selected_target_id": null
+  },
+  {
+    "id": "close-on-connection:P004-S03:R01",
+    "sentence_id": "close-on-connection:P004-S03",
+    "document_id": "close-on-connection",
+    "path": "corpus/close-on-connection.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 842,
+      "char_end": 844,
+      "byte_start": 844,
+      "byte_end": 846,
+      "line_start": 16,
+      "line_end": 16
+    },
+    "sentence_text": "Is the remaining work on the same request or does it go somewhere else?",
+    "selected_target_id": null
+  },
+  {
+    "id": "close-on-connection:P005-S01:R01",
+    "sentence_id": "close-on-connection:P005-S01",
+    "document_id": "close-on-connection",
+    "path": "corpus/close-on-connection.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 975,
+      "char_end": 979,
+      "byte_start": 977,
+      "byte_end": 981,
+      "line_start": 19,
+      "line_end": 19
+    },
+    "sentence_text": "Sales would like the customer to see that they can use the internet.",
+    "selected_target_id": null
+  },
+  {
+    "id": "close-on-connection:P005-S01:R02",
+    "sentence_id": "close-on-connection:P005-S01",
+    "document_id": "close-on-connection",
+    "path": "corpus/close-on-connection.md",
+    "reference": "they",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 980,
+      "char_end": 984,
+      "byte_start": 982,
+      "byte_end": 986,
+      "line_start": 19,
+      "line_end": 19
+    },
+    "sentence_text": "Sales would like the customer to see that they can use the internet.",
+    "selected_target_id": null
+  },
+  {
+    "id": "close-on-connection:P006-S01:R01",
+    "sentence_id": "close-on-connection:P006-S01",
+    "document_id": "close-on-connection",
+    "path": "corpus/close-on-connection.md",
+    "reference": "this",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1233,
+      "char_end": 1237,
+      "byte_start": 1235,
+      "byte_end": 1239,
+      "line_start": 23,
+      "line_end": 23
+    },
+    "sentence_text": "Waiting for the decision on partial connections before this goes to development.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P002-S03:R01",
+    "sentence_id": "connection-catch-up:P002-S03",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 283,
+      "char_end": 285,
+      "byte_start": 283,
+      "byte_end": 285,
+      "line_start": 7,
+      "line_end": 7
+    },
+    "sentence_text": "People leave when it looks like an engineer's form.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P003-S03:R01",
+    "sentence_id": "connection-catch-up:P003-S03",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "Those",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 464,
+      "char_end": 469,
+      "byte_start": 464,
+      "byte_end": 469,
+      "line_start": 10,
+      "line_end": 10
+    },
+    "sentence_text": "Those need\ndifferent answers to the customer.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P004-S01:R01",
+    "sentence_id": "connection-catch-up:P004-S01",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 567,
+      "char_end": 571,
+      "byte_start": 567,
+      "byte_end": 571,
+      "line_start": 13,
+      "line_end": 13
+    },
+    "sentence_text": "Network: The address check can say giga is possible and that there is a static\nleft.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P004-S02:R01",
+    "sentence_id": "connection-catch-up:P004-S02",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "It",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 596,
+      "char_end": 598,
+      "byte_start": 596,
+      "byte_end": 598,
+      "line_start": 14,
+      "line_end": 14
+    },
+    "sentence_text": "It's not holding either for this person.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P004-S02:R02",
+    "sentence_id": "connection-catch-up:P004-S02",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "this",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 624,
+      "char_end": 628,
+      "byte_start": 624,
+      "byte_end": 628,
+      "line_start": 14,
+      "line_end": 14
+    },
+    "sentence_text": "It's not holding either for this person.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P004-S03:R01",
+    "sentence_id": "connection-catch-up:P004-S03",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "this",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 655,
+      "char_end": 659,
+      "byte_start": 655,
+      "byte_end": 659,
+      "line_start": 14,
+      "line_end": 14
+    },
+    "sentence_text": "We have discussed this already.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P005-S02:R01",
+    "sentence_id": "connection-catch-up:P005-S02",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "They",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 734,
+      "char_end": 738,
+      "byte_start": 734,
+      "byte_end": 738,
+      "line_start": 16,
+      "line_end": 16
+    },
+    "sentence_text": "They can start\nusing it while you sort the extra.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P005-S02:R02",
+    "sentence_id": "connection-catch-up:P005-S02",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 755,
+      "char_end": 757,
+      "byte_start": 755,
+      "byte_end": 757,
+      "line_start": 17,
+      "line_end": 17
+    },
+    "sentence_text": "They can start\nusing it while you sort the extra.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P006-S02:R01",
+    "sentence_id": "connection-catch-up:P006-S02",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 918,
+      "char_end": 920,
+      "byte_start": 918,
+      "byte_end": 920,
+      "line_start": 20,
+      "line_end": 20
+    },
+    "sentence_text": "On the account\nscreen it still looks unfinished.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P006-S03:R01",
+    "sentence_id": "connection-catch-up:P006-S03",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "those",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 949,
+      "char_end": 954,
+      "byte_start": 949,
+      "byte_end": 954,
+      "line_start": 20,
+      "line_end": 20
+    },
+    "sentence_text": "Can those just be closed automatically?",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P007-S02:R01",
+    "sentence_id": "connection-catch-up:P007-S02",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1061,
+      "char_end": 1063,
+      "byte_start": 1061,
+      "byte_end": 1063,
+      "line_start": 22,
+      "line_end": 22
+    },
+    "sentence_text": "I don't want a retry taking it down.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P008-S03:R01",
+    "sentence_id": "connection-catch-up:P008-S03",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "this",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1258,
+      "char_end": 1262,
+      "byte_start": 1258,
+      "byte_end": 1262,
+      "line_start": 26,
+      "line_end": 26
+    },
+    "sentence_text": "Also please don't promise a refund button this week.",
+    "selected_target_id": null
+  },
+  {
+    "id": "connection-catch-up:P010-S01:R01",
+    "sentence_id": "connection-catch-up:P010-S01",
+    "document_id": "connection-catch-up",
+    "path": "corpus/connection-catch-up.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1445,
+      "char_end": 1449,
+      "byte_start": 1445,
+      "byte_end": 1449,
+      "line_start": 31,
+      "line_end": 31
+    },
+    "sentence_text": "Sales: Okay, let's take that forward.",
+    "selected_target_id": "D02"
+  },
+  {
+    "id": "evening-shift:P002-S01:R01",
+    "sentence_id": "evening-shift:P002-S01",
+    "document_id": "evening-shift",
+    "path": "corpus/evening-shift.md",
+    "reference": "цей",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 271,
+      "char_end": 274,
+      "byte_start": 485,
+      "byte_end": 491,
+      "line_start": 7,
+      "line_end": 7
+    },
+    "sentence_text": "По клієнтах зі статикою дивіться коментарі, а не тільки «підключено». Якщо інтернет\nвже працює, людина так і каже, що її підключили. У нас при цьому може висіти хвіст\nпо адресі. Вчора цей хвіст передали словом «доробимо», без відповідального.",
+    "selected_target_id": null
+  },
+  {
+    "id": "first-invoice:P002-S03:R01",
+    "sentence_id": "first-invoice:P002-S03",
+    "document_id": "first-invoice",
+    "path": "corpus/first-invoice.md",
+    "reference": "That",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 381,
+      "char_end": 385,
+      "byte_start": 381,
+      "byte_end": 385,
+      "line_start": 8,
+      "line_end": 8
+    },
+    "sentence_text": "That is one month's package and extras.",
+    "selected_target_id": null
+  },
+  {
+    "id": "first-invoice:P004-S04:R01",
+    "sentence_id": "first-invoice:P004-S04",
+    "document_id": "first-invoice",
+    "path": "corpus/first-invoice.md",
+    "reference": "they",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 998,
+      "char_end": 1002,
+      "byte_start": 998,
+      "byte_end": 1002,
+      "line_start": 19,
+      "line_end": 19
+    },
+    "sentence_text": "And if the\ncustomer decides they no longer want the address after paying, how is the 80\nhandled?",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P001-S02:R01",
+    "sentence_id": "front-desk:P001-S02",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 143,
+      "char_end": 145,
+      "byte_start": 145,
+      "byte_end": 147,
+      "line_start": 4,
+      "line_end": 4
+    },
+    "sentence_text": "Please add anything the next shift\nneeds rather than leaving it only in a personal chat.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P002-S01:R01",
+    "sentence_id": "front-desk:P002-S01",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 217,
+      "char_end": 219,
+      "byte_start": 219,
+      "byte_end": 221,
+      "line_start": 6,
+      "line_end": 6
+    },
+    "sentence_text": "Take the request when you start dealing with it, otherwise two of us end up\ncalling the same person.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P002-S03:R01",
+    "sentence_id": "front-desk:P002-S03",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 384,
+      "char_end": 386,
+      "byte_start": 386,
+      "byte_end": 388,
+      "line_start": 8,
+      "line_end": 8
+    },
+    "sentence_text": "We have already\nhad an address come back with a different entrance and it looked like a duplicate.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P003-S03:R01",
+    "sentence_id": "front-desk:P003-S03",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 654,
+      "char_end": 656,
+      "byte_start": 656,
+      "byte_end": 658,
+      "line_start": 13,
+      "line_end": 13
+    },
+    "sentence_text": "Do the same for\nthe white IP if it is unavailable.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P004-S02:R01",
+    "sentence_id": "front-desk:P004-S02",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 907,
+      "char_end": 909,
+      "byte_start": 909,
+      "byte_end": 911,
+      "line_start": 17,
+      "line_end": 17
+    },
+    "sentence_text": "The date from\nthe technical check is when network think it can be done.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P005-S02:R01",
+    "sentence_id": "front-desk:P005-S02",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "them",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1188,
+      "char_end": 1192,
+      "byte_start": 1190,
+      "byte_end": 1194,
+      "line_start": 22,
+      "line_end": 22
+    },
+    "sentence_text": "A note saying \"rescheduled\"\ndoes not tell them whether they need to be home tomorrow.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P005-S02:R02",
+    "sentence_id": "front-desk:P005-S02",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "they",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1201,
+      "char_end": 1205,
+      "byte_start": 1203,
+      "byte_end": 1207,
+      "line_start": 22,
+      "line_end": 22
+    },
+    "sentence_text": "A note saying \"rescheduled\"\ndoes not tell them whether they need to be home tomorrow.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P006-S03:R01",
+    "sentence_id": "front-desk:P006-S03",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "they",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1458,
+      "char_end": 1462,
+      "byte_start": 1460,
+      "byte_end": 1464,
+      "line_start": 26,
+      "line_end": 26
+    },
+    "sentence_text": "If they paid\nalready, check the invoice before asking them to repeat it.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P006-S03:R02",
+    "sentence_id": "front-desk:P006-S03",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "them",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1509,
+      "char_end": 1513,
+      "byte_start": 1511,
+      "byte_end": 1515,
+      "line_start": 27,
+      "line_end": 27
+    },
+    "sentence_text": "If they paid\nalready, check the invoice before asking them to repeat it.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P006-S03:R03",
+    "sentence_id": "front-desk:P006-S03",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1524,
+      "char_end": 1526,
+      "byte_start": 1526,
+      "byte_end": 1528,
+      "line_start": 27,
+      "line_end": 27
+    },
+    "sentence_text": "If they paid\nalready, check the invoice before asking them to repeat it.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P007-S02:R01",
+    "sentence_id": "front-desk:P007-S02",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1714,
+      "char_end": 1716,
+      "byte_start": 1716,
+      "byte_end": 1718,
+      "line_start": 31,
+      "line_end": 31
+    },
+    "sentence_text": "If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P007-S03:R01",
+    "sentence_id": "front-desk:P007-S03",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "these",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1754,
+      "char_end": 1759,
+      "byte_start": 1756,
+      "byte_end": 1761,
+      "line_start": 31,
+      "line_end": 31
+    },
+    "sentence_text": "Please don't lose these in the pile\nof new applications.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P007-S04:R01",
+    "sentence_id": "front-desk:P007-S04",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "this",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1861,
+      "char_end": 1865,
+      "byte_start": 1863,
+      "byte_end": 1867,
+      "line_start": 33,
+      "line_end": 33
+    },
+    "sentence_text": "The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+    "selected_target_id": null
+  },
+  {
+    "id": "front-desk:P007-S04:R02",
+    "sentence_id": "front-desk:P007-S04",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "reference": "they",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1928,
+      "char_end": 1932,
+      "byte_start": 1930,
+      "byte_end": 1934,
+      "line_start": 33,
+      "line_end": 33
+    },
+    "sentence_text": "The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+    "selected_target_id": null
+  },
+  {
+    "id": "internet-at-home:P003-S02:R01",
+    "sentence_id": "internet-at-home:P003-S02",
+    "document_id": "internet-at-home",
+    "path": "corpus/internet-at-home.md",
+    "reference": "It",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 668,
+      "char_end": 670,
+      "byte_start": 677,
+      "byte_end": 679,
+      "line_start": 17,
+      "line_end": 17
+    },
+    "sentence_text": "It is supplied when the internet is connected.",
+    "selected_target_id": "D01"
+  },
+  {
+    "id": "internet-at-home:P003-S03:R01",
+    "sentence_id": "internet-at-home:P003-S03",
+    "document_id": "internet-at-home",
+    "path": "corpus/internet-at-home.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 776,
+      "char_end": 778,
+      "byte_start": 785,
+      "byte_end": 787,
+      "line_start": 18,
+      "line_end": 18
+    },
+    "sentence_text": "A fixed address is useful\nfor remote access; customers using it for cameras or their own equipment should\ntell the operator when applying.",
+    "selected_target_id": null
+  },
+  {
+    "id": "internet-at-home:P003-S03:R02",
+    "sentence_id": "internet-at-home:P003-S03",
+    "document_id": "internet-at-home",
+    "path": "corpus/internet-at-home.md",
+    "reference": "their",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 794,
+      "char_end": 799,
+      "byte_start": 803,
+      "byte_end": 808,
+      "line_start": 18,
+      "line_end": 18
+    },
+    "sentence_text": "A fixed address is useful\nfor remote access; customers using it for cameras or their own equipment should\ntell the operator when applying.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P002-S02:R01",
+    "sentence_id": "network-handover:P002-S02",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "It",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 147,
+      "char_end": 149,
+      "byte_start": 147,
+      "byte_end": 149,
+      "line_start": 5,
+      "line_end": 5
+    },
+    "sentence_text": "It tells the\ndesk what we currently expect to deliver.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P002-S03:R01",
+    "sentence_id": "network-handover:P002-S03",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "It",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 202,
+      "char_end": 204,
+      "byte_start": 202,
+      "byte_end": 204,
+      "line_start": 6,
+      "line_end": 6
+    },
+    "sentence_text": "It does not allocate a port or hold an\naddress for the customer.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P003-S02:R01",
+    "sentence_id": "network-handover:P003-S02",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "these",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 447,
+      "char_end": 452,
+      "byte_start": 447,
+      "byte_end": 452,
+      "line_start": 10,
+      "line_end": 10
+    },
+    "sentence_text": "In some building lists these are still\ncalled home and giga.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P003-S03:R01",
+    "sentence_id": "network-handover:P003-S03",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "It",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 485,
+      "char_end": 487,
+      "byte_start": 485,
+      "byte_end": 487,
+      "line_start": 11,
+      "line_end": 11
+    },
+    "sentence_text": "It is the same pair of packages, not another product range.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P003-S05:R01",
+    "sentence_id": "network-handover:P003-S05",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 658,
+      "char_end": 662,
+      "byte_start": 658,
+      "byte_end": 662,
+      "line_start": 13,
+      "line_end": 13
+    },
+    "sentence_text": "A green\nbuilding result is not a promise that every requested extra has been assigned.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P004-S02:R01",
+    "sentence_id": "network-handover:P004-S02",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 752,
+      "char_end": 754,
+      "byte_start": 752,
+      "byte_end": 754,
+      "line_start": 15,
+      "line_end": 15
+    },
+    "sentence_text": "Sales call it fixed IP, and the desk sometimes\ncalls it white IP.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P004-S02:R02",
+    "sentence_id": "network-handover:P004-S02",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "it",
+    "occurrence_in_target": 2,
+    "reference_span": {
+      "char_start": 794,
+      "char_end": 796,
+      "byte_start": 794,
+      "byte_end": 796,
+      "line_start": 16,
+      "line_end": 16
+    },
+    "sentence_text": "Sales call it fixed IP, and the desk sometimes\ncalls it white IP.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P004-S03:R01",
+    "sentence_id": "network-handover:P004-S03",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "it",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 819,
+      "char_end": 821,
+      "byte_start": 819,
+      "byte_end": 821,
+      "line_start": 16,
+      "line_end": 16
+    },
+    "sentence_text": "We allocate it when the service is executed.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P005-S04:R01",
+    "sentence_id": "network-handover:P005-S04",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "this",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1329,
+      "char_end": 1333,
+      "byte_start": 1329,
+      "byte_end": 1333,
+      "line_start": 24,
+      "line_end": 24
+    },
+    "sentence_text": "There is no connection charge\nin this launch offer.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P006-S02:R01",
+    "sentence_id": "network-handover:P006-S02",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "them",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1456,
+      "char_end": 1460,
+      "byte_start": 1456,
+      "byte_end": 1460,
+      "line_start": 27,
+      "line_end": 27
+    },
+    "sentence_text": "\"Failed\" by itself sends them to the wrong people.",
+    "selected_target_id": null
+  },
+  {
+    "id": "network-handover:P007-S03:R01",
+    "sentence_id": "network-handover:P007-S03",
+    "document_id": "network-handover",
+    "path": "corpus/network-handover.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 1773,
+      "char_end": 1777,
+      "byte_start": 1773,
+      "byte_end": 1777,
+      "line_start": 32,
+      "line_end": 32
+    },
+    "sentence_text": "Do not promise that the first\naccount screen manages both connections.",
+    "selected_target_id": null
+  },
+  {
+    "id": "starting-service:P004-S04:R01",
+    "sentence_id": "starting-service:P004-S04",
+    "document_id": "starting-service",
+    "path": "corpus/starting-service.md",
+    "reference": "that",
+    "occurrence_in_target": 1,
+    "reference_span": {
+      "char_start": 969,
+      "char_end": 973,
+      "byte_start": 974,
+      "byte_end": 978,
+      "line_start": 18,
+      "line_end": 18
+    },
+    "sentence_text": "A problem obtaining the signature does\nnot in itself mean that the customer has refused the contract.",
+    "selected_target_id": null
+  }
+]

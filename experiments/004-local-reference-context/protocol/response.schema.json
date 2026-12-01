@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local reference reading v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "reference": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "possible_antecedents": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "reading": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400
+          },
+          "fragment_ids": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "reading",
+          "fragment_ids"
+        ]
+      }
+    },
+    "resolution": {
+      "enum": [
+        "resolved",
+        "ambiguous",
+        "insufficient_context"
+      ]
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "assertion_interpretation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "clear",
+            "ambiguous",
+            "insufficient_context"
+          ]
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 700
+        }
+      },
+      "required": [
+        "status",
+        "summary"
+      ]
+    },
+    "remaining_uncertainty": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 400
+      }
+    }
+  },
+  "required": [
+    "reference",
+    "possible_antecedents",
+    "resolution",
+    "explanation",
+    "assertion_interpretation",
+    "remaining_uncertainty"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "resolution": {
+            "const": "resolved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "possible_antecedents": {
+            "minItems": 1,
+            "maxItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

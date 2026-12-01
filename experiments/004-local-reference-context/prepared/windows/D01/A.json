@@ -1,0 +1,36 @@
+{
+  "document_id": "internet-at-home",
+  "target_id": "internet-at-home:P003-S02",
+  "requested_previous": 0,
+  "actual_previous": 0,
+  "shortfall": 0,
+  "sentence_ids": [
+    "internet-at-home:P003-S02"
+  ],
+  "crosses_paragraph_boundary": false,
+  "fragments": [
+    {
+      "id": "internet-at-home:P003-S02",
+      "kind": "sentence",
+      "text": "It is supplied when the internet is connected.",
+      "span": {
+        "char_start": 668,
+        "char_end": 714,
+        "byte_start": 677,
+        "byte_end": 723,
+        "line_start": 17,
+        "line_end": 17
+      },
+      "contains_heading_ids": []
+    }
+  ],
+  "span": {
+    "char_start": 668,
+    "char_end": 714,
+    "byte_start": 677,
+    "byte_end": 723,
+    "line_start": 17,
+    "line_end": 17
+  },
+  "text": "It is supplied when the internet is connected."
+}

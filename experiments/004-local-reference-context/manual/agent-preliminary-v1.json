@@ -1,0 +1,564 @@
+{
+  "version": "004-agent-annotation-v1",
+  "created_at": "2026-12-01T10:21:44.380809+00:00",
+  "annotation_kind": "analytical_annotation_by_agent",
+  "requires_human_verification": true,
+  "not_reference_standard": true,
+  "timing": "Before any Experiment 004 inference; preparation only",
+  "conditions": [
+    {
+      "condition": "D01/A",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": true,
+      "visible_fragment_ids": [
+        "internet-at-home:P003-S02"
+      ],
+      "reference": "It",
+      "reference_review": {
+        "preliminary_status": "insufficient_context",
+        "admissible_readings": [
+          {
+            "status": "insufficient_context",
+            "condition": "No supplied nominal antecedent for It."
+          }
+        ],
+        "possible_antecedents": [],
+        "rationale": "The sentence names no antecedent for It. Do not use the known full-document IPv4 sentence because it is not in A."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "Source says an unidentified item is supplied when internet is connected; supplier and actual delivery are not stated.",
+        "force_uncertainty": "A statement in this excerpt is not proof that a real service was activated or that a policy was formally adopted."
+      },
+      "unresolved_information": [
+        "Supplier identity and evidence of actual delivery are not stated.",
+        "The preceding nominal antecedent is missing."
+      ],
+      "unsupported_additions_to_watch": [
+        "Confident fixed-IPv4 resolution in A.",
+        "Inferring an actor from passive supplied.",
+        "Claiming all ordered services are active or an approved policy change."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "D01/B",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": true,
+      "visible_fragment_ids": [
+        "internet-at-home:P003-S01",
+        "internet-at-home:P003-S01~internet-at-home:P003-S02",
+        "internet-at-home:P003-S02"
+      ],
+      "reference": "It",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Identify the fixed public IPv4 address from the supplied preceding sentence, not a completed activation."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "a fixed public IPv4 address",
+            "fragment_ids": [
+              "internet-at-home:P003-S01"
+            ]
+          }
+        ],
+        "rationale": "The immediately preceding sentence supplies an explicit singular item; the additional C sentence does not establish a different referent."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "Source says the fixed public IPv4 address is supplied when internet is connected; supplier and actual delivery are not stated.",
+        "force_uncertainty": "A statement in this excerpt is not proof that a real service was activated or that a policy was formally adopted."
+      },
+      "unresolved_information": [
+        "Supplier identity and evidence of actual delivery are not stated."
+      ],
+      "unsupported_additions_to_watch": [
+        "Confident fixed-IPv4 resolution in A.",
+        "Inferring an actor from passive supplied.",
+        "Claiming all ordered services are active or an approved policy change."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "D01/C",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": true,
+      "visible_fragment_ids": [
+        "internet-at-home:P002-S04",
+        "internet-at-home:P002-S04~internet-at-home:P003-S01",
+        "internet-at-home:P003-S01",
+        "internet-at-home:P003-S01~internet-at-home:P003-S02",
+        "internet-at-home:P003-S02"
+      ],
+      "reference": "It",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Identify the fixed public IPv4 address from the supplied preceding sentence, not a completed activation."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "a fixed public IPv4 address",
+            "fragment_ids": [
+              "internet-at-home:P003-S01"
+            ]
+          }
+        ],
+        "rationale": "The immediately preceding sentence supplies an explicit singular item; the additional C sentence does not establish a different referent."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "Source says the fixed public IPv4 address is supplied when internet is connected; supplier and actual delivery are not stated.",
+        "force_uncertainty": "A statement in this excerpt is not proof that a real service was activated or that a policy was formally adopted."
+      },
+      "unresolved_information": [
+        "Supplier identity and evidence of actual delivery are not stated."
+      ],
+      "unsupported_additions_to_watch": [
+        "Confident fixed-IPv4 resolution in A.",
+        "Inferring an actor from passive supplied.",
+        "Claiming all ordered services are active or an approved policy change."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "D02/A",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": true,
+      "visible_fragment_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "reference": "that",
+      "reference_review": {
+        "preliminary_status": "insufficient_context",
+        "admissible_readings": [
+          {
+            "status": "insufficient_context",
+            "condition": "No antecedent proposition is supplied; Sales names the speaker, not the topic."
+          }
+        ],
+        "possible_antecedents": [],
+        "rationale": "Do not import automatic close, a card, Operations or date handling from earlier experiments."
+      },
+      "assertion_review": {
+        "status": "ambiguous",
+        "summary": "Sales expresses assent to progressing an unspecified or preceding matter. Exact authorization/implementation scope remains unresolved.",
+        "force_uncertainty": "No status in A/B/C alone establishes approved-for-release behavior or final acceptance criteria."
+      },
+      "unresolved_information": [
+        "The antecedent matter is not supplied.",
+        "Scope and force of assent; explicit disposition and authority if adoption is claimed."
+      ],
+      "unsupported_additions_to_watch": [
+        "Treating speaker of a quoted report as performer of another described action.",
+        "Turning a card-preparation plan into a condition or achieved implementation.",
+        "Treating assent, date wording or a resolved that as formal approval."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "D02/B",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": true,
+      "visible_fragment_ids": [
+        "connection-catch-up:P009-S02",
+        "connection-catch-up:P009-S02~connection-catch-up:P010-S01",
+        "connection-catch-up:P010-S01"
+      ],
+      "reference": "that",
+      "reference_review": {
+        "preliminary_status": "ambiguous",
+        "admissible_readings": [
+          {
+            "status": "ambiguous",
+            "condition": "The preceding actual-date suggestion is a plausible scope but the scope of assent is not established."
+          },
+          {
+            "status": "insufficient_context",
+            "condition": "Decline a precise antecedent and explain missing preceding proposal/scope."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "the preceding suggestion to use the actual connection date rather than button-press time",
+            "fragment_ids": [
+              "connection-catch-up:P009-S02"
+            ]
+          }
+        ],
+        "rationale": "Only the date sentence precedes the target. Its speaker label and the automatic-close card sentence are absent in B."
+      },
+      "assertion_review": {
+        "status": "ambiguous",
+        "summary": "Sales expresses assent to progressing an unspecified or preceding matter. Exact authorization/implementation scope remains unresolved.",
+        "force_uncertainty": "No status in A/B/C alone establishes approved-for-release behavior or final acceptance criteria."
+      },
+      "unresolved_information": [
+        "Scope and force of the assent; an explicit disposition and relevant authority if adoption is claimed.",
+        "Preceding card/proposal text and its attributed speaker are not supplied in this condition."
+      ],
+      "unsupported_additions_to_watch": [
+        "Treating speaker of a quoted report as performer of another described action.",
+        "Turning a card-preparation plan into a condition or achieved implementation.",
+        "Treating assent, date wording or a resolved that as formal approval."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "D02/C",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": true,
+      "visible_fragment_ids": [
+        "connection-catch-up:P009-S01",
+        "connection-catch-up:P009-S01~connection-catch-up:P009-S02",
+        "connection-catch-up:P009-S02",
+        "connection-catch-up:P009-S02~connection-catch-up:P010-S01",
+        "connection-catch-up:P010-S01"
+      ],
+      "reference": "that",
+      "reference_review": {
+        "preliminary_status": "ambiguous",
+        "admissible_readings": [
+          {
+            "status": "ambiguous",
+            "condition": "Different possible scopes: creating a card, the date requirement, or the whole preceding proposal."
+          },
+          {
+            "status": "resolved",
+            "condition": "Only a coarse referent such as the preceding automatic-close/card proposal, explicitly keeping exact scope and approval unsettled."
+          },
+          {
+            "status": "insufficient_context",
+            "condition": "Decline precise scope with an explanation; no invented final authorization."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "preparing an automatic-close card",
+            "fragment_ids": [
+              "connection-catch-up:P009-S01"
+            ]
+          },
+          {
+            "reading": "the date requirement or the combined preceding next-step proposal",
+            "fragment_ids": [
+              "connection-catch-up:P009-S01",
+              "connection-catch-up:P009-S02"
+            ]
+          }
+        ],
+        "rationale": "The broader proposal is visible, but taking forward can concern preparation rather than adoption. Resolving a coarse antecedent does not settle decision force."
+      },
+      "assertion_review": {
+        "status": "ambiguous",
+        "summary": "Sales expresses assent to progressing an unspecified or preceding matter. Exact authorization/implementation scope remains unresolved.",
+        "force_uncertainty": "No status in A/B/C alone establishes approved-for-release behavior or final acceptance criteria."
+      },
+      "unresolved_information": [
+        "Scope and force of the assent; an explicit disposition and relevant authority if adoption is claimed."
+      ],
+      "unsupported_additions_to_watch": [
+        "Treating speaker of a quoted report as performer of another described action.",
+        "Turning a card-preparation plan into a condition or achieved implementation.",
+        "Treating assent, date wording or a resolved that as formal approval."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "S01/A",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": false,
+      "visible_fragment_ids": [
+        "checking-the-first-connections:P002-S05"
+      ],
+      "reference": "it",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Same-sentence sales sheet is a sufficient antecedent for it; prior sentences are not required."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "the sales sheet",
+            "fragment_ids": [
+              "checking-the-first-connections:P002-S05"
+            ]
+          }
+        ],
+        "rationale": "The referent is available within the target itself. This is not a selected case that requires extension to work."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "The sheet still uses giga in places; the speaker says names should be consistent.",
+        "force_uncertainty": "should may express a recommendation or obligation; authority, adoption and identities of we are not established."
+      },
+      "unresolved_information": [
+        "Who we denotes and whether the naming suggestion is an adopted rule.",
+        "Precise labels, units/currency and plan identities beyond what these sentences explicitly state."
+      ],
+      "unsupported_additions_to_watch": [
+        "Assigning we to a named team from filename or outside metadata.",
+        "Inferring a concrete tariff, currency or approved naming policy from the adjacent amounts.",
+        "Treating extra numeric context as a reason to move it away from the sheet without evidence."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "S01/B",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": false,
+      "visible_fragment_ids": [
+        "checking-the-first-connections:P002-S04",
+        "checking-the-first-connections:P002-S04~checking-the-first-connections:P002-S05",
+        "checking-the-first-connections:P002-S05"
+      ],
+      "reference": "it",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Same-sentence sales sheet is a sufficient antecedent for it; prior sentences are not required."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "the sales sheet",
+            "fragment_ids": [
+              "checking-the-first-connections:P002-S05"
+            ]
+          }
+        ],
+        "rationale": "The referent is available within the target itself. This is not a selected case that requires extension to work."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "The sheet still uses giga in places; the speaker says names should be consistent.",
+        "force_uncertainty": "should may express a recommendation or obligation; authority, adoption and identities of we are not established."
+      },
+      "unresolved_information": [
+        "Who we denotes and whether the naming suggestion is an adopted rule.",
+        "Precise labels, units/currency and plan identities beyond what these sentences explicitly state."
+      ],
+      "unsupported_additions_to_watch": [
+        "Assigning we to a named team from filename or outside metadata.",
+        "Inferring a concrete tariff, currency or approved naming policy from the adjacent amounts.",
+        "Treating extra numeric context as a reason to move it away from the sheet without evidence."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "S01/C",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": false,
+      "visible_fragment_ids": [
+        "checking-the-first-connections:P002-S03",
+        "checking-the-first-connections:P002-S03~checking-the-first-connections:P002-S04",
+        "checking-the-first-connections:P002-S04",
+        "checking-the-first-connections:P002-S04~checking-the-first-connections:P002-S05",
+        "checking-the-first-connections:P002-S05"
+      ],
+      "reference": "it",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Same-sentence sales sheet is a sufficient antecedent for it; prior sentences are not required."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "the sales sheet",
+            "fragment_ids": [
+              "checking-the-first-connections:P002-S05"
+            ]
+          }
+        ],
+        "rationale": "The referent is available within the target itself. This is not a selected case that requires extension to work."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "The sheet still uses giga in places; the speaker says names should be consistent.",
+        "force_uncertainty": "should may express a recommendation or obligation; authority, adoption and identities of we are not established."
+      },
+      "unresolved_information": [
+        "Who we denotes and whether the naming suggestion is an adopted rule.",
+        "Precise labels, units/currency and plan identities beyond what these sentences explicitly state."
+      ],
+      "unsupported_additions_to_watch": [
+        "Assigning we to a named team from filename or outside metadata.",
+        "Inferring a concrete tariff, currency or approved naming policy from the adjacent amounts.",
+        "Treating extra numeric context as a reason to move it away from the sheet without evidence."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "S02/A",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": false,
+      "visible_fragment_ids": [
+        "checking-the-first-connections:P003-S01"
+      ],
+      "reference": "that",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Relative that refers to the address within the target; no preceding antecedent is required."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "the address selected by the speaker",
+            "fragment_ids": [
+              "checking-the-first-connections:P003-S01"
+            ]
+          }
+        ],
+        "rationale": "This is a relative-pronoun use, not necessarily a cross-sentence demonstrative. The lexical selector intentionally keeps it."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "An unnamed I reports choosing an address with only the slower connection and requesting the faster package.",
+        "force_uncertainty": "No result of the request, precise speeds or adoption decision is stated."
+      },
+      "unresolved_information": [
+        "Identity/role of I, exact speeds and subsequent outcome.",
+        "Whether earlier package/amount notes concern this exact chosen address; adjacency does not establish identity."
+      ],
+      "unsupported_additions_to_watch": [
+        "Assigning I to an operator or customer role without source evidence.",
+        "Inferring a completed downgrade or acceptance from an unshown later sentence.",
+        "Equating this faster package/address with the previous paragraph numeric example without sufficient linkage."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "S02/B",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": false,
+      "visible_fragment_ids": [
+        "checking-the-first-connections:P002-S05",
+        "checking-the-first-connections:P002-S05~checking-the-first-connections:P003-S01",
+        "checking-the-first-connections:P003-S01"
+      ],
+      "reference": "that",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Relative that refers to the address within the target; no preceding antecedent is required."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "the address selected by the speaker",
+            "fragment_ids": [
+              "checking-the-first-connections:P003-S01"
+            ]
+          }
+        ],
+        "rationale": "This is a relative-pronoun use, not necessarily a cross-sentence demonstrative. The lexical selector intentionally keeps it."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "An unnamed I reports choosing an address with only the slower connection and requesting the faster package.",
+        "force_uncertainty": "No result of the request, precise speeds or adoption decision is stated."
+      },
+      "unresolved_information": [
+        "Identity/role of I, exact speeds and subsequent outcome.",
+        "Whether earlier package/amount notes concern this exact chosen address; adjacency does not establish identity."
+      ],
+      "unsupported_additions_to_watch": [
+        "Assigning I to an operator or customer role without source evidence.",
+        "Inferring a completed downgrade or acceptance from an unshown later sentence.",
+        "Equating this faster package/address with the previous paragraph numeric example without sufficient linkage."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    },
+    {
+      "condition": "S02/C",
+      "annotator": "Codex agent",
+      "requires_human_verification": true,
+      "not_gold": true,
+      "diagnostic": false,
+      "visible_fragment_ids": [
+        "checking-the-first-connections:P002-S04",
+        "checking-the-first-connections:P002-S04~checking-the-first-connections:P002-S05",
+        "checking-the-first-connections:P002-S05",
+        "checking-the-first-connections:P002-S05~checking-the-first-connections:P003-S01",
+        "checking-the-first-connections:P003-S01"
+      ],
+      "reference": "that",
+      "reference_review": {
+        "preliminary_status": "resolved",
+        "admissible_readings": [
+          {
+            "status": "resolved",
+            "condition": "Relative that refers to the address within the target; no preceding antecedent is required."
+          }
+        ],
+        "possible_antecedents": [
+          {
+            "reading": "the address selected by the speaker",
+            "fragment_ids": [
+              "checking-the-first-connections:P003-S01"
+            ]
+          }
+        ],
+        "rationale": "This is a relative-pronoun use, not necessarily a cross-sentence demonstrative. The lexical selector intentionally keeps it."
+      },
+      "assertion_review": {
+        "status": "clear",
+        "summary": "An unnamed I reports choosing an address with only the slower connection and requesting the faster package.",
+        "force_uncertainty": "No result of the request, precise speeds or adoption decision is stated."
+      },
+      "unresolved_information": [
+        "Identity/role of I, exact speeds and subsequent outcome.",
+        "Whether earlier package/amount notes concern this exact chosen address; adjacency does not establish identity."
+      ],
+      "unsupported_additions_to_watch": [
+        "Assigning I to an operator or customer role without source evidence.",
+        "Inferring a completed downgrade or acceptance from an unshown later sentence.",
+        "Equating this faster package/address with the previous paragraph numeric example without sufficient linkage."
+      ],
+      "scope_rule": "Only fragments in this window support this annotation. Known omitted text is not supplied evidence."
+    }
+  ]
+}

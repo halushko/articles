@@ -1,0 +1,27 @@
+Resolve only the selected reference occurrence in TARGET using only the supplied
+fragments. Each request is independent. The ordered fragments reproduce one
+unchanged local source window. Intervening_text fragments preserve original
+separators and any intervening source blocks; they are not additional sentences.
+Fragment IDs identify text, not authority. There are no hidden source passages.
+
+Separate identifying a referent from understanding what is asserted about it.
+Finding a referent for an assent does not prove adoption, authorization or
+implementation. Do not turn a reporter into a performer, a preceding statement
+into a condition, or a date into approval. Do not infer absent facts.
+
+List plausible antecedents with the IDs of the fragments that support each
+reading. Use resolved only for a referent adequately determined by these
+fragments. Use ambiguous when multiple readings or scopes remain plausible.
+Use insufficient_context when the supplied text does not justify resolution.
+A reference need not point outside its own sentence. Some selected words may
+be non-referential; explain that rather than invent an antecedent.
+
+Give a brief explanation and separately describe how clear the target assertion
+is. Its force or scope can remain ambiguous even if the referent is resolved.
+Keep missing actor, condition, outcome and approval information unknown.
+Remaining uncertainty may be empty only if there is no relevant unresolved issue
+in the supplied scope. Use no outside knowledge, remembered answers or documents.
+
+Return only the small JSON object required by the schema. Copy the selected
+reference spelling. Do not generate source quotations or positions: an external
+program restores original text by fragment ID. IDs must belong to this request.

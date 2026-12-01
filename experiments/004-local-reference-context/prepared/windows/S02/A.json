@@ -1,0 +1,36 @@
+{
+  "document_id": "checking-the-first-connections",
+  "target_id": "checking-the-first-connections:P003-S01",
+  "requested_previous": 0,
+  "actual_previous": 0,
+  "shortfall": 0,
+  "sentence_ids": [
+    "checking-the-first-connections:P003-S01"
+  ],
+  "crosses_paragraph_boundary": false,
+  "fragments": [
+    {
+      "id": "checking-the-first-connections:P003-S01",
+      "kind": "sentence",
+      "text": "I chose the address that only has the slower connection and asked for the faster\npackage.",
+      "span": {
+        "char_start": 431,
+        "char_end": 520,
+        "byte_start": 431,
+        "byte_end": 520,
+        "line_start": 10,
+        "line_end": 11
+      },
+      "contains_heading_ids": []
+    }
+  ],
+  "span": {
+    "char_start": 431,
+    "char_end": 520,
+    "byte_start": 431,
+    "byte_end": 520,
+    "line_start": 10,
+    "line_end": 11
+  },
+  "text": "I chose the address that only has the slower connection and asked for the faster\npackage."
+}

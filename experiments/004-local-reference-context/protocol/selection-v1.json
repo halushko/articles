@@ -1,0 +1,25 @@
+{
+  "version": "004-local-reference-v1",
+  "segmentation": "All 198 frozen sentence records from Experiment 003 prepared/memory.json; do not re-split or normalize them.",
+  "reference_pattern": "\\b(?:it|that|this|these|those|they|them|their|це|ця|цей|ці|цього|цієї|цю|цією|цим|того|та|ті|ця\\s+послуга|эта\\s+услуга)\\b",
+  "regex_flags": ["IGNORECASE", "UNICODE"],
+  "candidate_unit": "Every regex occurrence, including possible non-anaphoric uses; retain all without semantic filtering.",
+  "candidate_order": ["source path ascending", "occurrence char_start ascending", "sentence ID ascending"],
+  "diagnostics": [
+    {"id": "D01", "sentence_id": "internet-at-home:P003-S02", "reference": "It"},
+    {"id": "D02", "sentence_id": "connection-catch-up:P010-S01", "reference": "that"}
+  ],
+  "additional_selection": "First two candidates in candidate_order from distinct sentence IDs, excluding both diagnostic sentence IDs. No semantic or expected-success filter. Keep false positives as selected if the rule chooses them.",
+  "max_targets": 4,
+  "contexts": {"A": 0, "B": 1, "C": 2},
+  "boundary_policy": "Previous frozen sentences within the same document, across paragraph boundaries. Keep intervening original text as separately identified gap fragments, including headings/tables if present. Headings are not counted as sentences. At document start use all available predecessors and record any shortfall explicitly; never borrow another document or silently fill.",
+  "request_order": "D01/A, D01/B, D01/C, D02/A, D02/B, D02/C, S01/A, S01/B, S01/C, S02/A, S02/B, S02/C; omit nonexistent additional targets only.",
+  "max_requests": 12,
+  "max_request_wall_seconds": 180,
+  "max_pilot_wall_seconds": 1200,
+  "max_output_tokens_per_request": 1536,
+  "max_output_tokens_total": 18432,
+  "max_input_content_utf8_bytes_per_request": 6000,
+  "chat_template_reserve_tokens": 256,
+  "no_truncation_policy": "Abort preparation if a content byte cap is exceeded; a changed protocol must be versioned explicitly. No text shortening or lower-context fallback."
+}

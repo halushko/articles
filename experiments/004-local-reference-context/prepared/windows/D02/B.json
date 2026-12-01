@@ -1,0 +1,65 @@
+{
+  "document_id": "connection-catch-up",
+  "target_id": "connection-catch-up:P010-S01",
+  "requested_previous": 1,
+  "actual_previous": 1,
+  "shortfall": 0,
+  "sentence_ids": [
+    "connection-catch-up:P009-S02",
+    "connection-catch-up:P010-S01"
+  ],
+  "crosses_paragraph_boundary": true,
+  "fragments": [
+    {
+      "id": "connection-catch-up:P009-S02",
+      "kind": "sentence",
+      "text": "Date should be the actual\nconnection date, not whenever someone remembered to press the button.",
+      "span": {
+        "char_start": 1324,
+        "char_end": 1419,
+        "byte_start": 1324,
+        "byte_end": 1419,
+        "line_start": 28,
+        "line_end": 29
+      },
+      "contains_heading_ids": []
+    },
+    {
+      "id": "connection-catch-up:P009-S02~connection-catch-up:P010-S01",
+      "kind": "intervening_text",
+      "text": "\n\n",
+      "span": {
+        "char_start": 1419,
+        "char_end": 1421,
+        "byte_start": 1419,
+        "byte_end": 1421,
+        "line_start": 29,
+        "line_end": 30
+      },
+      "contains_heading_ids": []
+    },
+    {
+      "id": "connection-catch-up:P010-S01",
+      "kind": "sentence",
+      "text": "Sales: Okay, let's take that forward.",
+      "span": {
+        "char_start": 1421,
+        "char_end": 1458,
+        "byte_start": 1421,
+        "byte_end": 1458,
+        "line_start": 31,
+        "line_end": 31
+      },
+      "contains_heading_ids": []
+    }
+  ],
+  "span": {
+    "char_start": 1324,
+    "char_end": 1458,
+    "byte_start": 1324,
+    "byte_end": 1458,
+    "line_start": 28,
+    "line_end": 31
+  },
+  "text": "Date should be the actual\nconnection date, not whenever someone remembered to press the button.\n\nSales: Okay, let's take that forward."
+}

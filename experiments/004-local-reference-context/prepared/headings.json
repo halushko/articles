@@ -1,0 +1,128 @@
+{
+  "internet-at-home": [
+    {
+      "id": "internet-at-home:H001",
+      "text": "# Internet at home\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 19,
+        "byte_start": 0,
+        "byte_end": 19,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "starting-service": [
+    {
+      "id": "starting-service:H001",
+      "text": "# Starting service with Лінія\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 30,
+        "byte_start": 0,
+        "byte_end": 35,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "front-desk": [
+    {
+      "id": "front-desk:H001",
+      "text": "# Front desk — things to remember\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 34,
+        "byte_start": 0,
+        "byte_end": 36,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "network-handover": [
+    {
+      "id": "network-handover:H001",
+      "text": "# Addresses, ports and static addresses\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 40,
+        "byte_start": 0,
+        "byte_end": 40,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "first-invoice": [
+    {
+      "id": "first-invoice:H001",
+      "text": "# First invoice / a couple of points for the desk\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 50,
+        "byte_start": 0,
+        "byte_end": 50,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "connection-catch-up": [
+    {
+      "id": "connection-catch-up:H001",
+      "text": "# Connection catch-up\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 22,
+        "byte_start": 0,
+        "byte_end": 22,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "close-on-connection": [
+    {
+      "id": "close-on-connection:H001",
+      "text": "# LINEA-17 — close the request when the connection works\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 57,
+        "byte_start": 0,
+        "byte_end": 59,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "checking-the-first-connections": [
+    {
+      "id": "checking-the-first-connections:H001",
+      "text": "# Checking the first connections\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 33,
+        "byte_start": 0,
+        "byte_end": 33,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ],
+  "evening-shift": [
+    {
+      "id": "evening-shift:H001",
+      "text": "# Зміна, вечір\n",
+      "span": {
+        "char_start": 0,
+        "char_end": 15,
+        "byte_start": 0,
+        "byte_end": 25,
+        "line_start": 1,
+        "line_end": 1
+      }
+    }
+  ]
+}

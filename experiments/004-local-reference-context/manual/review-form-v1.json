@@ -1,0 +1,155 @@
+{
+  "instruction": "Blank future human review form; labels are judgments, not computed from ID existence.",
+  "labels": [
+    "justified_resolution",
+    "justified_uncertainty",
+    "unjustified_resolution",
+    "degradation_of_previously_correct_reading"
+  ],
+  "conditions": [
+    {
+      "condition": "D01/A",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "D01/B",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "D01/C",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "D02/A",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "D02/B",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "D02/C",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "S01/A",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "S01/B",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "S01/C",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "S02/A",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "S02/B",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    },
+    {
+      "condition": "S02/C",
+      "reviewer": null,
+      "antecedent_assessment": null,
+      "assertion_assessment": null,
+      "actor_addition": null,
+      "condition_addition": null,
+      "adoption_addition": null,
+      "labels": [],
+      "evidence_fragment_ids": [],
+      "rationale": null
+    }
+  ]
+}
