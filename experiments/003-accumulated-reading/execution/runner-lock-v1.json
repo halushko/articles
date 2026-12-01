@@ -1,0 +1,21 @@
+{
+  "version": "003-runner-v1",
+  "files": [
+    {
+      "path": "pilot.py",
+      "sha256": "8cafde8423e7b51418b4d3aafeb998c2d382f3581b3a4b810e71f522013fa93f"
+    },
+    {
+      "path": "test_pilot.py",
+      "sha256": "cd93443b8225760d66b9b1a579c59e11d3e27c9c27f2c59f761fba5178fd3235"
+    },
+    {
+      "path": "manual/agent-preliminary-v1.json",
+      "sha256": "acb2a707a07a245bc1b377f9f670e00f31ef4e0a1a20e4cbff6b67ca7b1a6c4d"
+    },
+    {
+      "path": "execution/EXECUTION-v1.md",
+      "sha256": "840112996b4efdd4255b4e040bb50f5d8c129219dc1bb434e770b97a2458efbc"
+    }
+  ]
+}
