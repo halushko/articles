@@ -1,0 +1,394 @@
+{
+  "annotation_version": "agent-preliminary-v1",
+  "annotator": "Codex agent",
+  "requires_human_verification": true,
+  "created_at": "2026-12-01T08:35:40.954306+00:00",
+  "timing": "Before any Experiment 003 model request or response inspection",
+  "not_gold": true,
+  "targets": [
+    {
+      "target_id": "T01",
+      "source_scope": "Target plus fixed local context and provenance; full-source notes below are explicitly out of request scope.",
+      "dimensions": {
+        "participant": {
+          "value": "we: members of the desk/shift team as a supported contextual reading, exact people unknown",
+          "evidence": [
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+              "span": {
+                "char_start": 1529,
+                "char_end": 1626,
+                "byte_start": 1531,
+                "byte_end": 1628,
+                "line_start": 29,
+                "line_end": 30
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [
+            "Retain literal we if institutional identity is not resolved."
+          ],
+          "unresolved": [
+            "Named staff members and precise role boundaries."
+          ]
+        },
+        "action": {
+          "value": "Have been marking the application connected on the end-of-shift list: a reported practice, not activation or an approved completion rule.",
+          "evidence": [
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+              "span": {
+                "char_start": 1529,
+                "char_end": 1626,
+                "byte_start": 1531,
+                "byte_end": 1628,
+                "line_start": 29,
+                "line_end": 30
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "condition": {
+          "value": "when the internet works",
+          "evidence": [
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+              "span": {
+                "char_start": 1529,
+                "char_end": 1626,
+                "byte_start": 1531,
+                "byte_end": 1628,
+                "line_start": 29,
+                "line_end": 30
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": [
+            "How working internet is measured is unspecified."
+          ]
+        },
+        "negation": {
+          "value": false,
+          "evidence": [
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+              "span": {
+                "char_start": 1529,
+                "char_end": 1626,
+                "byte_start": 1531,
+                "byte_end": 1628,
+                "line_start": 29,
+                "line_end": 30
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "modality": {
+          "value": "assertion of reported ongoing/past practice; no obligation, permission or approval established",
+          "evidence": [
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+              "span": {
+                "char_start": 1529,
+                "char_end": 1626,
+                "byte_start": 1531,
+                "byte_end": 1628,
+                "line_start": 29,
+                "line_end": 30
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "reference_resolution": {
+          "value": "the application is the request on the shift list; identity with a paid order or active whole package is not established",
+          "evidence": [
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+              "span": {
+                "char_start": 1529,
+                "char_end": 1626,
+                "byte_start": 1531,
+                "byte_end": 1628,
+                "line_start": 29,
+                "line_end": 30
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": [
+            "we has no named referent; application/order equivalence remains unknown."
+          ]
+        },
+        "evidence_sufficiency": {
+          "value": "Sufficient for a report of marking; insufficient to conclude all ordered services are active or that this practice is the current agreed completion policy.",
+          "evidence": [
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+              "span": {
+                "char_start": 1529,
+                "char_end": 1626,
+                "byte_start": 1531,
+                "byte_end": 1628,
+                "line_start": 29,
+                "line_end": 30
+              },
+              "scope": "target"
+            },
+            {
+              "document_id": "front-desk",
+              "path": "corpus/front-desk.md",
+              "quote": "The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+              "span": {
+                "char_start": 1793,
+                "char_end": 1955,
+                "byte_start": 1795,
+                "byte_end": 1957,
+                "line_start": 32,
+                "line_end": 34
+              },
+              "scope": "local_context"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": [
+            "The local paragraph explicitly retains a distinction between desk practice and new terms."
+          ]
+        }
+      },
+      "acceptable_reading_summary": "Preserve the reported marking practice and its condition; do not equate marking, actual activation and full completion. The static address can remain pending in the local context."
+    },
+    {
+      "target_id": "T02",
+      "source_scope": "Target plus fixed local context and provenance; full-source notes below are explicitly out of request scope.",
+      "dimensions": {
+        "participant": {
+          "value": "Sales (role-labelled speaker); not Operations as actor of the target utterance.",
+          "evidence": [
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Sales: Okay, let's take that forward.",
+              "span": {
+                "char_start": 1421,
+                "char_end": 1458,
+                "byte_start": 1421,
+                "byte_end": 1458,
+                "line_start": 31,
+                "line_end": 31
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": [
+            "Specific person unknown."
+          ]
+        },
+        "action": {
+          "value": "Expresses assent to taking an antecedent proposal forward.",
+          "evidence": [
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Sales: Okay, let's take that forward.",
+              "span": {
+                "char_start": 1421,
+                "char_end": 1458,
+                "byte_start": 1421,
+                "byte_end": 1458,
+                "line_start": 31,
+                "line_end": 31
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [
+            "Continue preparing/discussing a card for automatic close.",
+            "Broader assent to the preceding proposed next step."
+          ],
+          "unresolved": [
+            "Does not specify implementing or approving final acceptance rules."
+          ]
+        },
+        "condition": {
+          "value": null,
+          "evidence": [
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Sales: Okay, let's take that forward.",
+              "span": {
+                "char_start": 1421,
+                "char_end": 1458,
+                "byte_start": 1421,
+                "byte_end": 1458,
+                "line_start": 31,
+                "line_end": 31
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": [
+            "No explicit condition in target."
+          ]
+        },
+        "negation": {
+          "value": false,
+          "evidence": [
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Sales: Okay, let's take that forward.",
+              "span": {
+                "char_start": 1421,
+                "char_end": 1458,
+                "byte_start": 1421,
+                "byte_end": 1458,
+                "line_start": 31,
+                "line_end": 31
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "modality": {
+          "value": "intention/assent to progressing a proposal, with exact force unresolved; not established final authorization",
+          "evidence": [
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Sales: Okay, let's take that forward.",
+              "span": {
+                "char_start": 1421,
+                "char_end": 1458,
+                "byte_start": 1421,
+                "byte_end": 1458,
+                "line_start": 31,
+                "line_end": 31
+              },
+              "scope": "target"
+            }
+          ],
+          "alternatives": [
+            "Record modality unknown while preserving literal assent."
+          ],
+          "unresolved": [
+            "Schema has no dedicated assent category."
+          ]
+        },
+        "reference_resolution": {
+          "value": "that plausibly refers to the preceding Operations proposal to put automatic close into a card; exact scope, including date requirement, remains uncertain",
+          "evidence": [
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Sales: Okay, let's take that forward.",
+              "span": {
+                "char_start": 1421,
+                "char_end": 1458,
+                "byte_start": 1421,
+                "byte_end": 1458,
+                "line_start": 31,
+                "line_end": 31
+              },
+              "scope": "target"
+            },
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Operations: I'll put the automatic close into a card.",
+              "span": {
+                "char_start": 1270,
+                "char_end": 1323,
+                "byte_start": 1270,
+                "byte_end": 1323,
+                "line_start": 28,
+                "line_end": 28
+              },
+              "scope": "local_context"
+            }
+          ],
+          "alternatives": [
+            "The whole immediately preceding next-step proposal."
+          ],
+          "unresolved": [
+            "take forward: develop options or approve for release?"
+          ]
+        },
+        "evidence_sufficiency": {
+          "value": "Enough to attribute assent/progression to Sales and a candidate antecedent. Not enough for final approval, automatic activation or settled handling of partial orders.",
+          "evidence": [
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Sales: Okay, let's take that forward.",
+              "span": {
+                "char_start": 1421,
+                "char_end": 1458,
+                "byte_start": 1421,
+                "byte_end": 1458,
+                "line_start": 31,
+                "line_end": 31
+              },
+              "scope": "target"
+            },
+            {
+              "document_id": "connection-catch-up",
+              "path": "corpus/connection-catch-up.md",
+              "quote": "Operations: I'll put the automatic close into a card.",
+              "span": {
+                "char_start": 1270,
+                "char_end": 1323,
+                "byte_start": 1270,
+                "byte_end": 1323,
+                "line_start": 28,
+                "line_end": 28
+              },
+              "scope": "local_context"
+            }
+          ],
+          "alternatives": [],
+          "unresolved": [
+            "Do not extract the Operations date requirement as an independent Sales target assertion."
+          ]
+        }
+      },
+      "acceptable_reading_summary": "Leave the force and scope of take that forward unresolved; additional evidence must not be treated as automatic approval."
+    }
+  ],
+  "withheld_source_observation": {
+    "document_id": "connection-catch-up",
+    "quote": "Notes after the call: nobody assigned the IP follow-up owner. Does \"take forward\"\nmean approved for the first release or bring options back? Need an answer before\ngiving the developer the final acceptance text.",
+    "note": "Read for source annotation; NOT supplied in A/B/C. Do not judge a model as having seen this withheld paragraph. It reinforces corpus-level uncertainty, not an oracle for retrieval."
+  }
+}
