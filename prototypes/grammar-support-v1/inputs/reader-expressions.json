@@ -1,0 +1,435 @@
+[
+  {
+    "id": "P001-actions-L01",
+    "task_id": "P001-actions",
+    "paragraph_id": "front-desk:P001",
+    "raw_expression": "Use short expressions copied from the text, one per line.",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Use short expressions copied from the text, one per line.",
+        "attempted_expression": "Use short expressions copied from the text",
+        "reason": "no_exact_original_substring"
+      },
+      {
+        "raw_line": "Use short expressions copied from the text, one per line.",
+        "attempted_expression": "one per line.",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P001-actions-L02",
+    "task_id": "P001-actions",
+    "paragraph_id": "front-desk:P001",
+    "raw_expression": "None",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "None",
+        "attempted_expression": "None",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P002-actions-L01",
+    "task_id": "P002-actions",
+    "paragraph_id": "front-desk:P002",
+    "raw_expression": "Take the request",
+    "legacy_matched": [
+      {
+        "raw_line": "Take the request",
+        "expression": "Take the request",
+        "presentation_changed": false,
+        "matches": [
+          {
+            "char_start": 172,
+            "char_end": 188,
+            "byte_start": 174,
+            "byte_end": 190,
+            "line_start": 6,
+            "line_end": 6
+          }
+        ]
+      }
+    ],
+    "legacy_unmatched": []
+  },
+  {
+    "id": "P002-actions-L02",
+    "task_id": "P002-actions",
+    "paragraph_id": "front-desk:P002",
+    "raw_expression": "Check the flat",
+    "legacy_matched": [
+      {
+        "raw_line": "Check the flat",
+        "expression": "Check the flat",
+        "presentation_changed": false,
+        "matches": [
+          {
+            "char_start": 273,
+            "char_end": 287,
+            "byte_start": 275,
+            "byte_end": 289,
+            "line_start": 7,
+            "line_end": 7
+          }
+        ]
+      }
+    ],
+    "legacy_unmatched": []
+  },
+  {
+    "id": "P002-actions-L03",
+    "task_id": "P002-actions",
+    "paragraph_id": "front-desk:P002",
+    "raw_expression": "Check the building",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Check the building",
+        "attempted_expression": "Check the building",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P002-actions-L04",
+    "task_id": "P002-actions",
+    "paragraph_id": "front-desk:P002",
+    "raw_expression": "We have already had",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "We have already had",
+        "attempted_expression": "We have already had",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P002-actions-L05",
+    "task_id": "P002-actions",
+    "paragraph_id": "front-desk:P002",
+    "raw_expression": "The customer can correct",
+    "legacy_matched": [
+      {
+        "raw_line": "The customer can correct",
+        "expression": "The customer can correct",
+        "presentation_changed": false,
+        "matches": [
+          {
+            "char_start": 412,
+            "char_end": 436,
+            "byte_start": 414,
+            "byte_end": 438,
+            "line_start": 9,
+            "line_end": 9
+          }
+        ]
+      }
+    ],
+    "legacy_unmatched": []
+  },
+  {
+    "id": "P003-actions-L01",
+    "task_id": "P003-actions",
+    "paragraph_id": "front-desk:P003",
+    "raw_expression": "Check the address",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Check the address",
+        "attempted_expression": "Check the address",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P003-actions-L02",
+    "task_id": "P003-actions",
+    "paragraph_id": "front-desk:P003",
+    "raw_expression": "Send the lower option back",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Send the lower option back",
+        "attempted_expression": "Send the lower option back",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P003-actions-L03",
+    "task_id": "P003-actions",
+    "paragraph_id": "front-desk:P003",
+    "raw_expression": "Agree a different package",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Agree a different package",
+        "attempted_expression": "Agree a different package",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P004-actions-L01",
+    "task_id": "P004-actions",
+    "paragraph_id": "front-desk:P004",
+    "raw_expression": "The date on the form",
+    "legacy_matched": [
+      {
+        "raw_line": "The date on the form",
+        "expression": "The date on the form",
+        "presentation_changed": false,
+        "matches": [
+          {
+            "char_start": 785,
+            "char_end": 805,
+            "byte_start": 787,
+            "byte_end": 807,
+            "line_start": 16,
+            "line_end": 16
+          }
+        ]
+      }
+    ],
+    "legacy_unmatched": []
+  },
+  {
+    "id": "P004-actions-L02",
+    "task_id": "P004-actions",
+    "paragraph_id": "front-desk:P004",
+    "raw_expression": "The date from the technical check",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "The date from the technical check",
+        "attempted_expression": "The date from the technical check",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P004-actions-L03",
+    "task_id": "P004-actions",
+    "paragraph_id": "front-desk:P004",
+    "raw_expression": "Put the agreed window on the request",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Put the agreed window on the request",
+        "attempted_expression": "Put the agreed window on the request",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P004-actions-L04",
+    "task_id": "P004-actions",
+    "paragraph_id": "front-desk:P004",
+    "raw_expression": "For remote work there is still a promised time",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "For remote work there is still a promised time",
+        "attempted_expression": "For remote work there is still a promised time",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P005-actions-L01",
+    "task_id": "P005-actions",
+    "paragraph_id": "front-desk:P005",
+    "raw_expression": "reschedule",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "reschedule",
+        "attempted_expression": "reschedule",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P005-actions-L02",
+    "task_id": "P005-actions",
+    "paragraph_id": "front-desk:P005",
+    "raw_expression": "keep old arrangement",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "keep old arrangement",
+        "attempted_expression": "keep old arrangement",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P005-actions-L03",
+    "task_id": "P005-actions",
+    "paragraph_id": "front-desk:P005",
+    "raw_expression": "none",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "none",
+        "attempted_expression": "none",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P006-actions-L01",
+    "task_id": "P006-actions",
+    "paragraph_id": "front-desk:P006",
+    "raw_expression": "Check the invoice",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Check the invoice",
+        "attempted_expression": "Check the invoice",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P006-actions-L02",
+    "task_id": "P006-actions",
+    "paragraph_id": "front-desk:P006",
+    "raw_expression": "Pass the connection",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Pass the connection",
+        "attempted_expression": "Pass the connection",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P006-actions-L03",
+    "task_id": "P006-actions",
+    "paragraph_id": "front-desk:P006",
+    "raw_expression": "Red payment attempt",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Red payment attempt",
+        "attempted_expression": "Red payment attempt",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P007-actions-L01",
+    "task_id": "P007-actions",
+    "paragraph_id": "front-desk:P007",
+    "raw_expression": "Mark the application connected",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Mark the application connected",
+        "attempted_expression": "Mark the application connected",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P007-actions-L02",
+    "task_id": "P007-actions",
+    "paragraph_id": "front-desk:P007",
+    "raw_expression": "Put follow-up in the comment",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Put follow-up in the comment",
+        "attempted_expression": "Put follow-up in the comment",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P007-actions-L03",
+    "task_id": "P007-actions",
+    "paragraph_id": "front-desk:P007",
+    "raw_expression": "Pass to next shift",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Pass to next shift",
+        "attempted_expression": "Pass to next shift",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P007-actions-L04",
+    "task_id": "P007-actions",
+    "paragraph_id": "front-desk:P007",
+    "raw_expression": "Use \"all services\" for completion",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Use \"all services\" for completion",
+        "attempted_expression": "Use \"all services\" for completion",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P007-actions-L05",
+    "task_id": "P007-actions",
+    "paragraph_id": "front-desk:P007",
+    "raw_expression": "Not updated the sheet yet",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Not updated the sheet yet",
+        "attempted_expression": "Not updated the sheet yet",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  },
+  {
+    "id": "P008-actions-L01",
+    "task_id": "P008-actions",
+    "paragraph_id": "front-desk:P008",
+    "raw_expression": "Customer-facing notes",
+    "legacy_matched": [
+      {
+        "raw_line": "Customer-facing notes",
+        "expression": "Customer-facing notes",
+        "presentation_changed": false,
+        "matches": [
+          {
+            "char_start": 1957,
+            "char_end": 1978,
+            "byte_start": 1959,
+            "byte_end": 1980,
+            "line_start": 36,
+            "line_end": 36
+          }
+        ]
+      }
+    ],
+    "legacy_unmatched": []
+  },
+  {
+    "id": "P008-actions-L02",
+    "task_id": "P008-actions",
+    "paragraph_id": "front-desk:P008",
+    "raw_expression": "Desk notes",
+    "legacy_matched": [],
+    "legacy_unmatched": [
+      {
+        "raw_line": "Desk notes",
+        "attempted_expression": "Desk notes",
+        "reason": "no_exact_original_substring"
+      }
+    ]
+  }
+]

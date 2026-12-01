@@ -1,0 +1,49 @@
+{
+  "instrument": "Stanford Parser 4.2.0: LexicalizedParser, unlexicalized English PCFG",
+  "download_url": "https://downloads.cs.stanford.edu/nlp/software/stanford-parser-4.2.0.zip",
+  "model_resource": "edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz",
+  "files": [
+    {
+      "name": "LICENSE.txt",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "bytes": 18092
+    },
+    {
+      "name": "distribution.zip",
+      "sha256": "8c2110c78f7f82b66bcf91089a18e415669eda4346bbd9a6e3bc2bde63e5fed1",
+      "bytes": 182285548
+    },
+    {
+      "name": "englishPCFG.ser.gz",
+      "sha256": "7ddd49ad6d5fcd387267f876b2cd9fa3c8db82ea36249dfd8a5f8ec66b8fb6ac",
+      "bytes": 3311725
+    },
+    {
+      "name": "stanford-parser-4.2.0-models.jar",
+      "sha256": "e604e5582835ff810b96488c39767df9e05ae9a9cd41fe63ee3d55f8db8d9c78",
+      "bytes": 168165691
+    },
+    {
+      "name": "stanford-parser-4.2.0-sources.jar",
+      "sha256": "924754c7026b3ee44a4b8ea59989de609a97aef67fa9e3650754dff65f792abb",
+      "bytes": 3474409
+    },
+    {
+      "name": "stanford-parser.jar",
+      "sha256": "af563212c61a491a9787591f8c05e722c0924196e64a57d011c20b38de83208c",
+      "bytes": 4427418
+    }
+  ],
+  "java_image": "eclipse-temurin@sha256:78036a6fbab65d4ec169ffc1f410f377be309e548e8fbda9152823fdac73955e",
+  "dependency_representation": "original Stanford Dependencies basic; Extras.NONE; no UD conversion",
+  "tags": "Penn Treebank POS and constituency labels",
+  "parameters": {
+    "maxLength": 200,
+    "retainTmpSubcategories": true,
+    "PCFG": true,
+    "java_heap": "2g",
+    "container_cpus": 2,
+    "container_memory": "4g",
+    "network": "none"
+  }
+}

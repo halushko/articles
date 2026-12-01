@@ -1,0 +1,77 @@
+{
+  "state": "fixed_before_source_parsing",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "1ba5b26f80fe2b23e345627f4f0db2e9cd29c26b1b219625bbcd5d4e532622fa"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "68dac85cf87c9643232a07ab1d95f4a2e38fc9c1a8b846d8c5d053304402d28f"
+    },
+    {
+      "path": "GrammarBridge.java",
+      "sha256": "47f3b60b3bbba14e54fac3972693a47d03c58ef27395a825a1a55efb27510c88"
+    },
+    {
+      "path": "LICENSE.stanford-parser.txt",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b0f0a23c321894306bc9c67f233370fd359bb37dfda8434f44b1b41cca1be0a5"
+    },
+    {
+      "path": "RULES.md",
+      "sha256": "1d252554fd08e9c18708f1b57792436d5b247e913cb104753ebcd7ad695c7a9c"
+    },
+    {
+      "path": "fetch_tools.py",
+      "sha256": "912a24161cb2ed57560b4d0a0af56e8a0b50af7f63ab1eeaca7403bc41a60820"
+    },
+    {
+      "path": "inputs/reader-expressions.json",
+      "sha256": "4bfd64e3b9fec49e4f575960d935d155f3a999b3923c479dd0b40f19fb267daf"
+    },
+    {
+      "path": "inputs/saved-action-answers.json",
+      "sha256": "f0d35802193293b4498dc33547c130491e600a6fea7fe688e726260dd54d8503"
+    },
+    {
+      "path": "inputs/sentences.json",
+      "sha256": "51a58fb7e93e576ae40b6d8f7d487b6dbdd82f48314541cc620efdb2a3684221"
+    },
+    {
+      "path": "preservation.json",
+      "sha256": "81c804b0bbd6836ed1bbe3533c8659eeefcab3383431118428750caf6b1300e8"
+    },
+    {
+      "path": "process_data.py",
+      "sha256": "32f6ad56b148b0c05708b866ba17cf9993cee470b63d56388327af4bd048f129"
+    },
+    {
+      "path": "rules.json",
+      "sha256": "7a387f6326ad82ace2bec7787b7d5d5304e3e2a60ba55324c06b726952ca7f4e"
+    },
+    {
+      "path": "run_parser.py",
+      "sha256": "d74fd23869eb27d2cd3326d904a3545a4ccc320983f593015d92f9bc7fc1507a"
+    },
+    {
+      "path": "source/front-desk.md",
+      "sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367"
+    },
+    {
+      "path": "support.py",
+      "sha256": "11630e54a0e0edf36c5bcda1346eb7198ccaae8c678181ee013bbda0088a0b2b"
+    },
+    {
+      "path": "test_support.py",
+      "sha256": "0fb01fe1baadf9c0b5bcb683786e5481c3f9a234434b7a80b2c5e3a404212584"
+    },
+    {
+      "path": "toolchain.json",
+      "sha256": "bd038af42a539c0f9a94ac0e57e471a933444abb39105670a95a2162ce40275e"
+    }
+  ]
+}

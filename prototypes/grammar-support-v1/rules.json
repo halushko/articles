@@ -1,0 +1,67 @@
+{
+  "version": "grammar-support-v1",
+  "dependency_scheme": "original Stanford Dependencies basic, Extras.NONE",
+  "alignment_order": [
+    "exact original substring",
+    "PTB token sequence ignoring case/whitespace",
+    "ordered token subsequence including source lemma matches"
+  ],
+  "alignment_policy": "Within original paragraph only; retain all candidate sentences. No invented words or cross-sentence joins. At most 32 subsequence paths per sentence, with explicit overflow. Lemmas are derivative; raw reader text and source never change.",
+  "report_verbs": [
+    "say",
+    "tell",
+    "report",
+    "ask",
+    "state",
+    "write"
+  ],
+  "governing_verbs": [
+    "avoid",
+    "prevent",
+    "forbid",
+    "allow",
+    "require",
+    "try",
+    "intend",
+    "need"
+  ],
+  "restrictor_words": [
+    "only",
+    "not",
+    "n't",
+    "never"
+  ],
+  "context_relations": [
+    "advcl",
+    "ccomp",
+    "xcomp",
+    "vmod",
+    "rcmod",
+    "parataxis"
+  ],
+  "subject_relations": [
+    "nsubj",
+    "csubj",
+    "nsubjpass",
+    "csubjpass"
+  ],
+  "complement_relations": [
+    "dobj",
+    "iobj",
+    "pobj",
+    "acomp",
+    "attr",
+    "ccomp",
+    "xcomp"
+  ],
+  "rules": [
+    "G1 Preserve grammatical predicate/subject/complement links; subject is not a semantic actor.",
+    "G2 Record passive and imperative candidates; no agent/role filling.",
+    "G3 Retain attached subordinate clauses and markers; no business-precondition inference.",
+    "G4 Retain negation/modals/restrictors and governing predicates; lexical signals alone never establish scope.",
+    "G5 Retain nested reporting/complement relations and separate their grammatical subjects.",
+    "G6 Nominal/fragment labels can be useful; flag missing assertion structure without declaring no event.",
+    "G7 Audit every source sentence for sensitive structure absent from linked reader proposals."
+  ],
+  "interpretation": "All flags are review prompts, not proven Qwen/parser errors; short labels need not contain all statement context."
+}

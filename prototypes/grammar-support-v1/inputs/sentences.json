@@ -1,0 +1,450 @@
+[
+  {
+    "id": "front-desk:P001-S01",
+    "paragraph_id": "front-desk:P001",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Copied from the pilot desk sheet, 24 November.",
+    "span": {
+      "char_start": 35,
+      "char_end": 81,
+      "byte_start": 37,
+      "byte_end": 83,
+      "line_start": 3,
+      "line_end": 3
+    }
+  },
+  {
+    "id": "front-desk:P001-S02",
+    "paragraph_id": "front-desk:P001",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Please add anything the next shift\nneeds rather than leaving it only in a personal chat.",
+    "span": {
+      "char_start": 82,
+      "char_end": 170,
+      "byte_start": 84,
+      "byte_end": 172,
+      "line_start": 3,
+      "line_end": 4
+    }
+  },
+  {
+    "id": "front-desk:P002-S01",
+    "paragraph_id": "front-desk:P002",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Take the request when you start dealing with it, otherwise two of us end up\ncalling the same person.",
+    "span": {
+      "char_start": 172,
+      "char_end": 272,
+      "byte_start": 174,
+      "byte_end": 274,
+      "line_start": 6,
+      "line_end": 7
+    }
+  },
+  {
+    "id": "front-desk:P002-S02",
+    "paragraph_id": "front-desk:P002",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Check the flat as well as the building.",
+    "span": {
+      "char_start": 273,
+      "char_end": 312,
+      "byte_start": 275,
+      "byte_end": 314,
+      "line_start": 7,
+      "line_end": 7
+    }
+  },
+  {
+    "id": "front-desk:P002-S03",
+    "paragraph_id": "front-desk:P002",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "We have already\nhad an address come back with a different entrance and it looked like a duplicate.",
+    "span": {
+      "char_start": 313,
+      "char_end": 411,
+      "byte_start": 315,
+      "byte_end": 413,
+      "line_start": 7,
+      "line_end": 8
+    }
+  },
+  {
+    "id": "front-desk:P002-S04",
+    "paragraph_id": "front-desk:P002",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "The customer can correct the details when we ask a question.",
+    "span": {
+      "char_start": 412,
+      "char_end": 472,
+      "byte_start": 414,
+      "byte_end": 474,
+      "line_start": 9,
+      "line_end": 9
+    }
+  },
+  {
+    "id": "front-desk:P003-S01",
+    "paragraph_id": "front-desk:P003",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "The gigabit selection is a wish until the address has been checked.",
+    "span": {
+      "char_start": 474,
+      "char_end": 541,
+      "byte_start": 476,
+      "byte_end": 543,
+      "line_start": 11,
+      "line_end": 11
+    }
+  },
+  {
+    "id": "front-desk:P003-S02",
+    "paragraph_id": "front-desk:P003",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "For buildings\nwhere we only have a hundred, call or send the lower option back.",
+    "span": {
+      "char_start": 542,
+      "char_end": 621,
+      "byte_start": 544,
+      "byte_end": 623,
+      "line_start": 11,
+      "line_end": 12
+    }
+  },
+  {
+    "id": "front-desk:P003-S03",
+    "paragraph_id": "front-desk:P003",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Do the same for\nthe white IP if it is unavailable.",
+    "span": {
+      "char_start": 622,
+      "char_end": 672,
+      "byte_start": 624,
+      "byte_end": 674,
+      "line_start": 12,
+      "line_end": 13
+    }
+  },
+  {
+    "id": "front-desk:P003-S04",
+    "paragraph_id": "front-desk:P003",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "The customer needs to see the new monthly\namount.",
+    "span": {
+      "char_start": 673,
+      "char_end": 722,
+      "byte_start": 675,
+      "byte_end": 724,
+      "line_start": 13,
+      "line_end": 14
+    }
+  },
+  {
+    "id": "front-desk:P003-S05",
+    "paragraph_id": "front-desk:P003",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Avoid agreeing a different package only in an internal note.",
+    "span": {
+      "char_start": 723,
+      "char_end": 783,
+      "byte_start": 725,
+      "byte_end": 785,
+      "line_start": 14,
+      "line_end": 14
+    }
+  },
+  {
+    "id": "front-desk:P004-S01",
+    "paragraph_id": "front-desk:P004",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "The date on the form is the day the person would like us to come.",
+    "span": {
+      "char_start": 785,
+      "char_end": 850,
+      "byte_start": 787,
+      "byte_end": 852,
+      "line_start": 16,
+      "line_end": 16
+    }
+  },
+  {
+    "id": "front-desk:P004-S02",
+    "paragraph_id": "front-desk:P004",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "The date from\nthe technical check is when network think it can be done.",
+    "span": {
+      "char_start": 851,
+      "char_end": 922,
+      "byte_start": 853,
+      "byte_end": 924,
+      "line_start": 16,
+      "line_end": 17
+    }
+  },
+  {
+    "id": "front-desk:P004-S03",
+    "paragraph_id": "front-desk:P004",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Put the agreed window\non the request once the customer has accepted.",
+    "span": {
+      "char_start": 923,
+      "char_end": 991,
+      "byte_start": 925,
+      "byte_end": 993,
+      "line_start": 17,
+      "line_end": 18
+    }
+  },
+  {
+    "id": "front-desk:P004-S04",
+    "paragraph_id": "front-desk:P004",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "For remote work there is still a\npromised time, even though nobody needs to wait for an engineer.",
+    "span": {
+      "char_start": 992,
+      "char_end": 1089,
+      "byte_start": 994,
+      "byte_end": 1091,
+      "line_start": 18,
+      "line_end": 19
+    }
+  },
+  {
+    "id": "front-desk:P005-S01",
+    "paragraph_id": "front-desk:P005",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "When moving a slot, write the reason for the customer.",
+    "span": {
+      "char_start": 1091,
+      "char_end": 1145,
+      "byte_start": 1093,
+      "byte_end": 1147,
+      "line_start": 21,
+      "line_end": 21
+    }
+  },
+  {
+    "id": "front-desk:P005-S02",
+    "paragraph_id": "front-desk:P005",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "A note saying \"rescheduled\"\ndoes not tell them whether they need to be home tomorrow.",
+    "span": {
+      "char_start": 1146,
+      "char_end": 1231,
+      "byte_start": 1148,
+      "byte_end": 1233,
+      "line_start": 21,
+      "line_end": 22
+    }
+  },
+  {
+    "id": "front-desk:P005-S03",
+    "paragraph_id": "front-desk:P005",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Keep the old arrangement\nvisible for the next person who opens the request.",
+    "span": {
+      "char_start": 1232,
+      "char_end": 1307,
+      "byte_start": 1234,
+      "byte_end": 1309,
+      "line_start": 22,
+      "line_end": 23
+    }
+  },
+  {
+    "id": "front-desk:P006-S01",
+    "paragraph_id": "front-desk:P006",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Once the contract and money are sorted, pass the connection for execution.",
+    "span": {
+      "char_start": 1309,
+      "char_end": 1383,
+      "byte_start": 1311,
+      "byte_end": 1385,
+      "line_start": 25,
+      "line_end": 25
+    }
+  },
+  {
+    "id": "front-desk:P006-S02",
+    "paragraph_id": "front-desk:P006",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "A red\npayment attempt can mean a bank rejection or a provider problem.",
+    "span": {
+      "char_start": 1384,
+      "char_end": 1454,
+      "byte_start": 1386,
+      "byte_end": 1456,
+      "line_start": 25,
+      "line_end": 26
+    }
+  },
+  {
+    "id": "front-desk:P006-S03",
+    "paragraph_id": "front-desk:P006",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "If they paid\nalready, check the invoice before asking them to repeat it.",
+    "span": {
+      "char_start": 1455,
+      "char_end": 1527,
+      "byte_start": 1457,
+      "byte_end": 1529,
+      "line_start": 26,
+      "line_end": 27
+    }
+  },
+  {
+    "id": "front-desk:P007-S01",
+    "paragraph_id": "front-desk:P007",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+    "span": {
+      "char_start": 1529,
+      "char_end": 1626,
+      "byte_start": 1531,
+      "byte_end": 1628,
+      "line_start": 29,
+      "line_end": 30
+    }
+  },
+  {
+    "id": "front-desk:P007-S02",
+    "paragraph_id": "front-desk:P007",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift.",
+    "span": {
+      "char_start": 1627,
+      "char_end": 1735,
+      "byte_start": 1629,
+      "byte_end": 1737,
+      "line_start": 30,
+      "line_end": 31
+    }
+  },
+  {
+    "id": "front-desk:P007-S03",
+    "paragraph_id": "front-desk:P007",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Please don't lose these in the pile\nof new applications.",
+    "span": {
+      "char_start": 1736,
+      "char_end": 1792,
+      "byte_start": 1738,
+      "byte_end": 1794,
+      "line_start": 31,
+      "line_end": 32
+    }
+  },
+  {
+    "id": "front-desk:P007-S04",
+    "paragraph_id": "front-desk:P007",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+    "span": {
+      "char_start": 1793,
+      "char_end": 1955,
+      "byte_start": 1795,
+      "byte_end": 1957,
+      "line_start": 32,
+      "line_end": 34
+    }
+  },
+  {
+    "id": "front-desk:P008-S01",
+    "paragraph_id": "front-desk:P008",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Customer-facing notes and our own comments are different fields.",
+    "span": {
+      "char_start": 1957,
+      "char_end": 2021,
+      "byte_start": 1959,
+      "byte_end": 2023,
+      "line_start": 36,
+      "line_end": 36
+    }
+  },
+  {
+    "id": "front-desk:P008-S02",
+    "paragraph_id": "front-desk:P008",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Anything about\ncalling back, a delay or a changed date needs to reach the customer.",
+    "span": {
+      "char_start": 2022,
+      "char_end": 2105,
+      "byte_start": 2024,
+      "byte_end": 2107,
+      "line_start": 36,
+      "line_end": 37
+    }
+  },
+  {
+    "id": "front-desk:P008-S03",
+    "paragraph_id": "front-desk:P008",
+    "document_id": "front-desk",
+    "path": "corpus/front-desk.md",
+    "kind": "sentence",
+    "text": "Equipment\ndetails and shift handover can stay in the desk notes.",
+    "span": {
+      "char_start": 2106,
+      "char_end": 2170,
+      "byte_start": 2108,
+      "byte_end": 2172,
+      "line_start": 37,
+      "line_end": 38
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "task_id": "P001-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P001",
+    "document_id": "front-desk",
+    "answer": "Use short expressions copied from the text, one per line.\nNone",
+    "errors": []
+  },
+  {
+    "task_id": "P002-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P002",
+    "document_id": "front-desk",
+    "answer": "Take the request\nCheck the flat\nCheck the building\nWe have already had\nThe customer can correct",
+    "errors": []
+  },
+  {
+    "task_id": "P003-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P003",
+    "document_id": "front-desk",
+    "answer": "Check the address\nSend the lower option back\nAgree a different package",
+    "errors": []
+  },
+  {
+    "task_id": "P004-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P004",
+    "document_id": "front-desk",
+    "answer": "The date on the form\nThe date from the technical check\nPut the agreed window on the request\nFor remote work there is still a promised time",
+    "errors": []
+  },
+  {
+    "task_id": "P005-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P005",
+    "document_id": "front-desk",
+    "answer": "reschedule\nkeep old arrangement\nnone",
+    "errors": []
+  },
+  {
+    "task_id": "P006-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P006",
+    "document_id": "front-desk",
+    "answer": "Check the invoice\nPass the connection\nRed payment attempt",
+    "errors": []
+  },
+  {
+    "task_id": "P007-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P007",
+    "document_id": "front-desk",
+    "answer": "Mark the application connected\nPut follow-up in the comment\nPass to next shift\nUse \"all services\" for completion\nNot updated the sheet yet",
+    "errors": []
+  },
+  {
+    "task_id": "P008-actions",
+    "kind": "actions",
+    "paragraph_id": "front-desk:P008",
+    "document_id": "front-desk",
+    "answer": "Customer-facing notes\nDesk notes",
+    "errors": []
+  }
+]
