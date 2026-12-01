@@ -1,0 +1,1321 @@
+{
+  "schema_version": "knowledge-draft-v1",
+  "example_id": "T01",
+  "baseline_commit": "29bf7b5743d20d450a58798415eee15f10cfec3e",
+  "annotation": {
+    "author": "Codex agent",
+    "kind": "analytical_annotation",
+    "requires_human_verification": true,
+    "not_gold": true
+  },
+  "fragments": [
+    {
+      "id": "front-desk:P007-S01",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/front-desk.md",
+      "document_sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367",
+      "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+      "span": {
+        "char_start": 1529,
+        "char_end": 1626,
+        "byte_start": 1531,
+        "byte_end": 1628,
+        "line_start": 29,
+        "line_end": 30
+      },
+      "available_in": [
+        "A",
+        "B",
+        "C"
+      ],
+      "input_role": "target"
+    },
+    {
+      "id": "T01:local",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/front-desk.md",
+      "document_sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367",
+      "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+      "span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      },
+      "available_in": [
+        "A",
+        "B",
+        "C"
+      ],
+      "input_role": "local_context"
+    },
+    {
+      "id": "front-desk:P001",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/front-desk.md",
+      "document_sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367",
+      "quote": "Copied from the pilot desk sheet, 24 November. Please add anything the next shift\nneeds rather than leaving it only in a personal chat.",
+      "span": {
+        "char_start": 35,
+        "char_end": 170,
+        "byte_start": 37,
+        "byte_end": 172,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "available_in": [
+        "A",
+        "B",
+        "C"
+      ],
+      "input_role": "provenance"
+    },
+    {
+      "id": "connection-catch-up:P006-S01",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/connection-catch-up.md",
+      "document_sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+      "quote": "Operations: The desk already writes connected on the shift list.",
+      "span": {
+        "char_start": 831,
+        "char_end": 895,
+        "byte_start": 831,
+        "byte_end": 895,
+        "line_start": 19,
+        "line_end": 19
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional"
+    },
+    {
+      "id": "connection-catch-up:P001",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/connection-catch-up.md",
+      "document_sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+      "quote": "29 November, working notes. Captured during the call, not reviewed minutes.\nParticipants are identified by role because the original desk notes used initials.",
+      "span": {
+        "char_start": 23,
+        "char_end": 181,
+        "byte_start": 23,
+        "byte_end": 181,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional_provenance"
+    },
+    {
+      "id": "internet-at-home:P003-S02",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/internet-at-home.md",
+      "document_sha256": "a8581d29cc20d5485b5484e01e4b9d56f8f4f14a6f319d142901a60118564069",
+      "quote": "It is supplied when the internet is connected.",
+      "span": {
+        "char_start": 668,
+        "char_end": 714,
+        "byte_start": 677,
+        "byte_end": 723,
+        "line_start": 17,
+        "line_end": 17
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional"
+    },
+    {
+      "id": "internet-at-home:P001",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/internet-at-home.md",
+      "document_sha256": "a8581d29cc20d5485b5484e01e4b9d56f8f4f14a6f319d142901a60118564069",
+      "quote": "Лінія connects homes where our network is already available. Leave your address\nand a phone number and we will get back to you about the connection. A request\ndoes not commit you to taking the service.",
+      "span": {
+        "char_start": 20,
+        "char_end": 221,
+        "byte_start": 20,
+        "byte_end": 226,
+        "line_start": 3,
+        "line_end": 5
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional_provenance"
+    }
+  ],
+  "model_outputs": [
+    {
+      "mode": "A",
+      "artifact": "experiments/003-accumulated-reading/execution/pilot-001/01-A-T01/claims.json",
+      "artifact_sha256": "bf46ffe5b71d6cb0fd35d04da6df1fbbf6b14597e752f1d5c4e13128801ac5ce",
+      "request_artifact": "experiments/003-accumulated-reading/execution/pilot-001/01-A-T01/request.body",
+      "exact_parsed_output": {
+        "claims": [
+          {
+            "participant": "front-desk",
+            "action": "mark",
+            "object": "application connected",
+            "condition": "internet works",
+            "result": "end-of-shift list",
+            "negation": null,
+            "modality": "assertion",
+            "reference_resolutions": [
+              {
+                "mention": "internet works",
+                "resolution": "the internet works",
+                "evidence": [
+                  {
+                    "source_id": "front-desk:P007-S01",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+                  },
+                  {
+                    "source_id": "T01:local",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+                  }
+                ]
+              }
+            ],
+            "evidence": [
+              {
+                "source_id": "front-desk:P007-S01",
+                "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+              },
+              {
+                "source_id": "T01:local",
+                "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+              }
+            ],
+            "alternatives": [
+              {
+                "reading": "internet is working",
+                "evidence": [
+                  {
+                    "source_id": "front-desk:P007-S01",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+                  }
+                ]
+              }
+            ],
+            "open_questions": [
+              "What does 'network' refer to in the context of the end-of-shift list?"
+            ]
+          }
+        ]
+      },
+      "validation_errors": []
+    },
+    {
+      "mode": "B",
+      "artifact": "experiments/003-accumulated-reading/execution/pilot-001/03-B-T01/claims.json",
+      "artifact_sha256": "f763e3dd29f2be9b9d2271707b0899fb5af25d6a79ef49d3ca1288693be57602",
+      "request_artifact": "experiments/003-accumulated-reading/execution/pilot-001/03-B-T01/request.body",
+      "exact_parsed_output": {
+        "claims": [
+          {
+            "participant": "front-desk",
+            "action": "mark",
+            "object": "application connected",
+            "condition": "internet works",
+            "result": "end-of-shift list",
+            "negation": null,
+            "modality": "assertion",
+            "reference_resolutions": [
+              {
+                "mention": "internet works",
+                "resolution": "the internet works",
+                "evidence": [
+                  {
+                    "source_id": "front-desk:P007-S01",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+                  },
+                  {
+                    "source_id": "T01:local",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+                  }
+                ]
+              }
+            ],
+            "evidence": [
+              {
+                "source_id": "front-desk:P007-S01",
+                "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+              },
+              {
+                "source_id": "T01:local",
+                "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+              }
+            ],
+            "alternatives": [
+              {
+                "reading": "internet is working",
+                "evidence": [
+                  {
+                    "source_id": "front-desk:P007-S01",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+                  }
+                ]
+              }
+            ],
+            "open_questions": []
+          }
+        ]
+      },
+      "validation_errors": []
+    },
+    {
+      "mode": "C",
+      "artifact": "experiments/003-accumulated-reading/execution/pilot-001/04-C-T01/claims.json",
+      "artifact_sha256": "a305a145baed7b404f26f48b94eebd77671d91f96af5846b55c7cd566d74a1a8",
+      "request_artifact": "experiments/003-accumulated-reading/execution/pilot-001/04-C-T01/request.body",
+      "exact_parsed_output": {
+        "claims": [
+          {
+            "participant": "Operations",
+            "action": "write connected",
+            "object": "shift list",
+            "condition": "internet works",
+            "result": "mark application connected",
+            "negation": null,
+            "modality": "assertion",
+            "reference_resolutions": [
+              {
+                "mention": "connected",
+                "resolution": "application connected",
+                "evidence": [
+                  {
+                    "source_id": "front-desk:P007-S01",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+                  }
+                ]
+              }
+            ],
+            "evidence": [
+              {
+                "source_id": "front-desk:P007-S01",
+                "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+              }
+            ],
+            "alternatives": [
+              {
+                "reading": "mark application connected",
+                "evidence": [
+                  {
+                    "source_id": "front-desk:P007-S01",
+                    "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+                  }
+                ]
+              }
+            ],
+            "open_questions": [
+              "Does 'connected' refer to the application or the internet connection?"
+            ]
+          }
+        ]
+      },
+      "validation_errors": []
+    }
+  ],
+  "readings": [
+    {
+      "id": "T01-A",
+      "origin": {
+        "kind": "qwen_import",
+        "artifact": "experiments/003-accumulated-reading/execution/pilot-001/01-A-T01/claims.json",
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "specified",
+          "value": "mark",
+          "evidence": []
+        },
+        "object": {
+          "state": "specified",
+          "value": "application connected",
+          "evidence": []
+        },
+        "condition": {
+          "state": "specified",
+          "value": "internet works",
+          "evidence": []
+        },
+        "result": {
+          "state": "specified",
+          "value": "end-of-shift list",
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion",
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Only existing action/object/condition/result/negation/modality values are projected. null maps to unknown, never to not_applicable.",
+        "Legacy participant is retained literally in exact_parsed_output and as an unresolved role binding; no performer or speaker is invented.",
+        "Qwen provided claim/reference/alternative citations, not per-field citations. Projection field evidence remains empty; original citations remain intact in model_outputs.",
+        "Statement kind, adoption status, scope and authorship were not extracted as separate fields. They remain unknown rather than being backfilled."
+      ]
+    },
+    {
+      "id": "T01-B",
+      "origin": {
+        "kind": "qwen_import",
+        "artifact": "experiments/003-accumulated-reading/execution/pilot-001/03-B-T01/claims.json",
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "specified",
+          "value": "mark",
+          "evidence": []
+        },
+        "object": {
+          "state": "specified",
+          "value": "application connected",
+          "evidence": []
+        },
+        "condition": {
+          "state": "specified",
+          "value": "internet works",
+          "evidence": []
+        },
+        "result": {
+          "state": "specified",
+          "value": "end-of-shift list",
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion",
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Only existing action/object/condition/result/negation/modality values are projected. null maps to unknown, never to not_applicable.",
+        "Legacy participant is retained literally in exact_parsed_output and as an unresolved role binding; no performer or speaker is invented.",
+        "Qwen provided claim/reference/alternative citations, not per-field citations. Projection field evidence remains empty; original citations remain intact in model_outputs.",
+        "Statement kind, adoption status, scope and authorship were not extracted as separate fields. They remain unknown rather than being backfilled."
+      ]
+    },
+    {
+      "id": "T01-C",
+      "origin": {
+        "kind": "qwen_import",
+        "artifact": "experiments/003-accumulated-reading/execution/pilot-001/04-C-T01/claims.json",
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "specified",
+          "value": "write connected",
+          "evidence": []
+        },
+        "object": {
+          "state": "specified",
+          "value": "shift list",
+          "evidence": []
+        },
+        "condition": {
+          "state": "specified",
+          "value": "internet works",
+          "evidence": []
+        },
+        "result": {
+          "state": "specified",
+          "value": "mark application connected",
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion",
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Only existing action/object/condition/result/negation/modality values are projected. null maps to unknown, never to not_applicable.",
+        "Legacy participant is retained literally in exact_parsed_output and as an unresolved role binding; no performer or speaker is invented.",
+        "Qwen provided claim/reference/alternative citations, not per-field citations. Projection field evidence remains empty; original citations remain intact in model_outputs.",
+        "Statement kind, adoption status, scope and authorship were not extracted as separate fields. They remain unknown rather than being backfilled."
+      ]
+    },
+    {
+      "id": "T01-agent-1",
+      "origin": {
+        "kind": "agent_analysis",
+        "artifact": null,
+        "based_on": [
+          "T01-A",
+          "T01-B",
+          "T01-C"
+        ]
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "not_applicable",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "specified",
+          "value": "we (referent unresolved)",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "action": {
+          "state": "specified",
+          "value": "mark an application",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "object": {
+          "state": "specified",
+          "value": "the application",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "condition": {
+          "state": "specified",
+          "value": "when the internet works",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "result": {
+          "state": "specified",
+          "value": "connected label recorded for the end-of-shift list",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "negation": {
+          "state": "specified",
+          "value": false,
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Positive reported action; false is this agent's encoding, while Qwen null is retained separately."
+            }
+          ]
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion of reported practice",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "statement_kind": {
+          "state": "specified",
+          "value": "practice_description",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "adoption_status": {
+          "state": "not_applicable",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "specified",
+          "value": "end-of-shift list marking; not a claim that the paid order is complete",
+          "evidence": [
+            {
+              "fragment_id": "front-desk:P007-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            },
+            {
+              "fragment_id": "T01:local",
+              "relation": "limits",
+              "note": "Local paragraph distinguishes pending work and new completion terms."
+            }
+          ]
+        }
+      },
+      "import_notes": [
+        "Speaker is not_applicable because this record describes a practice rather than a separately attributed utterance; its writer is unknown. This does not identify the team denoted by we.",
+        "Adoption is not_applicable to the descriptive claim as such; whether the practice is authorized is a separate unanswered question, not inferred approval.",
+        "This analytic reading is not inserted into or attributed to the saved Qwen responses."
+      ]
+    },
+    {
+      "id": "T01-agent-reported-criterion",
+      "origin": {
+        "kind": "agent_analysis",
+        "artifact": null,
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "not_applicable",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "specified",
+          "value": "the new terms (document referred to, not a human actor)",
+          "evidence": [
+            {
+              "fragment_id": "T01:local",
+              "relation": "supports",
+              "note": "Local paragraph reports wording in new terms; it is not the terms document itself."
+            }
+          ]
+        },
+        "action": {
+          "state": "specified",
+          "value": "use all services as completion wording",
+          "evidence": [
+            {
+              "fragment_id": "T01:local",
+              "relation": "supports",
+              "note": "Local paragraph reports wording in new terms; it is not the terms document itself."
+            }
+          ]
+        },
+        "object": {
+          "state": "specified",
+          "value": "completion criterion referred to by the desk sheet",
+          "evidence": [
+            {
+              "fragment_id": "T01:local",
+              "relation": "supports",
+              "note": "Local paragraph reports wording in new terms; it is not the terms document itself."
+            }
+          ]
+        },
+        "condition": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "result": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "specified",
+          "value": "report_of_rule",
+          "evidence": [
+            {
+              "fragment_id": "T01:local",
+              "relation": "supports",
+              "note": "Local paragraph reports wording in new terms; it is not the terms document itself."
+            }
+          ]
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Context-only analytic record, not a Qwen-extracted claim. The wording and status of the underlying terms remain to be checked separately."
+      ]
+    },
+    {
+      "id": "T01-agent-call-report",
+      "origin": {
+        "kind": "agent_analysis",
+        "artifact": null,
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "specified",
+          "value": "Operations",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P006-S01",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "performer": {
+          "state": "specified",
+          "value": "the desk",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P006-S01",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "action": {
+          "state": "specified",
+          "value": "write a connected label",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P006-S01",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "object": {
+          "state": "specified",
+          "value": "the connected label on the shift list",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P006-S01",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "condition": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "result": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P006-S01",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "statement_kind": {
+          "state": "specified",
+          "value": "practice_description",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P006-S01",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "adoption_status": {
+          "state": "not_applicable",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "specified",
+          "value": "shift-list recording",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P006-S01",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        }
+      },
+      "import_notes": [
+        "Speaker of the report and reported performer are distinct in this quoted sentence. No identity rule based on either role name is used.",
+        "This fragment is available only in C. Its information must not become evidence for the A/B import assessments."
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "T01-assessment-1",
+      "reading_id": "T01-A",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "limits",
+          "note": "A list is a destination/purpose here, not a stated downstream result."
+        }
+      ],
+      "rationale": "A list is a destination/purpose here, not a stated downstream result.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/result"
+      }
+    },
+    {
+      "id": "T01-assessment-2",
+      "reading_id": "T01-B",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "limits",
+          "note": "Same destination/result mix as A."
+        }
+      ],
+      "rationale": "Same destination/result mix as A.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/result"
+      }
+    },
+    {
+      "id": "T01-assessment-3",
+      "reading_id": "T01-C",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "limits",
+          "note": "The list is mentioned but is the destination, not the application being marked."
+        }
+      ],
+      "rationale": "The list is mentioned but is the destination, not the application being marked.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/object"
+      }
+    },
+    {
+      "id": "T01-assessment-4",
+      "reading_id": "T01-C",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "limits",
+          "note": "Captures label recording, but largely restates the action; no actual activation follows."
+        }
+      ],
+      "rationale": "Captures label recording, but largely restates the action; no actual activation follows.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/result"
+      }
+    },
+    {
+      "id": "T01-assessment-5",
+      "reading_id": "T01-A",
+      "status": "supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "supports",
+          "note": "Reported marking is literal."
+        }
+      ],
+      "rationale": "Reported marking is literal.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/action"
+      }
+    },
+    {
+      "id": "T01-assessment-6",
+      "reading_id": "T01-B",
+      "status": "supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "supports",
+          "note": "Working internet is the stated condition."
+        }
+      ],
+      "rationale": "Working internet is the stated condition.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/condition"
+      }
+    },
+    {
+      "id": "T01-assessment-7",
+      "reading_id": "T01-C",
+      "status": "supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "supports",
+          "note": "Write connected is a reasonable paraphrase of label recording."
+        }
+      ],
+      "rationale": "Write connected is a reasonable paraphrase of label recording.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/action"
+      }
+    },
+    {
+      "id": "T01-assessment-8",
+      "reading_id": "T01-A",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "limits",
+          "note": "Desk team is a contextual reading of we; named/exact membership remains unknown."
+        },
+        {
+          "fragment_id": "T01:local",
+          "relation": "limits",
+          "note": "Desk team is a contextual reading of we; named/exact membership remains unknown."
+        }
+      ],
+      "rationale": "Desk team is a contextual reading of we; named/exact membership remains unknown.",
+      "supersedes": [],
+      "target": {
+        "location": "model_output",
+        "path": "/claims/0/participant"
+      }
+    },
+    {
+      "id": "T01-assessment-9",
+      "reading_id": "T01-B",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "limits",
+          "note": "Same contextual reading as A."
+        },
+        {
+          "fragment_id": "T01:local",
+          "relation": "limits",
+          "note": "Same contextual reading as A."
+        }
+      ],
+      "rationale": "Same contextual reading as A.",
+      "supersedes": [],
+      "target": {
+        "location": "model_output",
+        "path": "/claims/0/participant"
+      }
+    },
+    {
+      "id": "T01-assessment-10",
+      "reading_id": "T01-C",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "limits",
+          "note": "If Operations is read as the performer, it is unsupported. The extra source has this role as reporter and the desk as the reported actor."
+        },
+        {
+          "fragment_id": "connection-catch-up:P006-S01",
+          "relation": "limits",
+          "note": "If Operations is read as the performer, it is unsupported. The extra source has this role as reporter and the desk as the reported actor."
+        }
+      ],
+      "rationale": "If Operations is read as the performer, it is unsupported. The extra source has this role as reporter and the desk as the reported actor.",
+      "supersedes": [],
+      "target": {
+        "location": "model_output",
+        "path": "/claims/0/participant"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "T01-A-role",
+      "reading_id": "T01-A",
+      "mention": "front-desk",
+      "kind": "role_binding",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "speaker",
+          "evidence": []
+        },
+        {
+          "value": "performer",
+          "evidence": []
+        }
+      ],
+      "missing_information": [
+        "Role-specific attribution is absent from the legacy participant slot; inspect source syntax rather than assigning a role from a name."
+      ]
+    },
+    {
+      "id": "T01-B-role",
+      "reading_id": "T01-B",
+      "mention": "front-desk",
+      "kind": "role_binding",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "speaker",
+          "evidence": []
+        },
+        {
+          "value": "performer",
+          "evidence": []
+        }
+      ],
+      "missing_information": [
+        "Role-specific attribution is absent from the legacy participant slot; inspect source syntax rather than assigning a role from a name."
+      ]
+    },
+    {
+      "id": "T01-C-role",
+      "reading_id": "T01-C",
+      "mention": "Operations",
+      "kind": "role_binding",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "speaker",
+          "evidence": []
+        },
+        {
+          "value": "performer",
+          "evidence": []
+        }
+      ],
+      "missing_information": [
+        "Role-specific attribution is absent from the legacy participant slot; inspect source syntax rather than assigning a role from a name."
+      ]
+    },
+    {
+      "id": "T01-we",
+      "reading_id": "T01-agent-1",
+      "mention": "we",
+      "kind": "referent",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "members of the desk/shift team",
+          "evidence": [
+            {
+              "fragment_id": "T01:local",
+              "relation": "supports",
+              "note": "Contextual candidate, not a named identity."
+            }
+          ]
+        }
+      ],
+      "missing_information": [
+        "Authorship or team-role mapping establishing who writes this list."
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "T01-relation-1",
+      "type": "alternative_reading",
+      "members": [
+        "T01-A",
+        "T01-C"
+      ],
+      "status": "agent_hypothesis",
+      "evidence": [
+        {
+          "fragment_id": "front-desk:P007-S01",
+          "relation": "supports",
+          "note": "Directly supports this field reading."
+        },
+        {
+          "fragment_id": "connection-catch-up:P006-S01",
+          "relation": "limits",
+          "note": "Reporter/actor distinction is explicit."
+        }
+      ],
+      "note": "Different participant interpretations must coexist. Legacy participant role is unresolved; do not declare a proven logical contradiction."
+    },
+    {
+      "id": "T01-relation-2",
+      "type": "possible_conflict",
+      "members": [
+        "T01-agent-1",
+        "T01-agent-reported-criterion"
+      ],
+      "status": "agent_hypothesis",
+      "evidence": [
+        {
+          "fragment_id": "T01:local",
+          "relation": "limits",
+          "note": "Practice and all-services completion terms may concern different records."
+        }
+      ],
+      "note": "Possible tension between list practice and completion criteria. Scope/record identity is unresolved; do not assert a direct contradiction or overwrite either source statement."
+    }
+  ],
+  "questions": [
+    {
+      "id": "T01-question-1",
+      "question": "Who does we denote, and who actually edits the list?",
+      "reading_ids": [
+        "T01-agent-1"
+      ],
+      "missing_information": [
+        "Explicit attribution of this task or a documented team-role mapping."
+      ],
+      "search_scope": [
+        "source authorship",
+        "task ownership"
+      ],
+      "prompting_fragments": [
+        "front-desk:P007-S01",
+        "connection-catch-up:P006-S01"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "T01-question-2",
+      "question": "Does marking connected close an application, a whole order, or only a shift-list item?",
+      "reading_ids": [
+        "T01-agent-1"
+      ],
+      "missing_information": [
+        "Definitions of the records and completion criteria, plus the scope/authority of any adopted change."
+      ],
+      "search_scope": [
+        "agreed service conditions",
+        "record definitions",
+        "decision log"
+      ],
+      "prompting_fragments": [
+        "T01:local"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "T01-question-3",
+      "question": "What does It denote in the retrieved website sentence?",
+      "reading_ids": [
+        "T01-agent-1"
+      ],
+      "missing_information": [
+        "Its preceding sentence in the same paragraph."
+      ],
+      "search_scope": [
+        "adjacent source text"
+      ],
+      "prompting_fragments": [
+        "internet-at-home:P003-S02"
+      ],
+      "status": "open"
+    }
+  ],
+  "search_candidates": [
+    {
+      "id": "T01-candidate-1",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/starting-service.md",
+      "document_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "quote": "The connection order is complete when all services accepted by the customer have\nbeen provided.",
+      "span": {
+        "char_start": 1388,
+        "char_end": 1483,
+        "byte_start": 1393,
+        "byte_end": 1488,
+        "line_start": 26,
+        "line_end": 27
+      },
+      "available_in": [],
+      "note": "Potentially relevant agreed completion criterion; not transmitted in any T01 request. It does not by itself establish that application and order are identical."
+    },
+    {
+      "id": "T01-candidate-2",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/internet-at-home.md",
+      "document_sha256": "a8581d29cc20d5485b5484e01e4b9d56f8f4f14a6f319d142901a60118564069",
+      "quote": "A fixed public IPv4 address costs UAH 80 per month and can be added to either\npackage.",
+      "span": {
+        "char_start": 581,
+        "char_end": 667,
+        "byte_start": 590,
+        "byte_end": 676,
+        "line_start": 16,
+        "line_end": 17
+      },
+      "available_in": [],
+      "note": "Preceding antecedent candidate for It, withheld from the selected packet. This is a search lead, not retroactive support for Qwen."
+    }
+  ]
+}

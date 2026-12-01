@@ -1,0 +1,129 @@
+{
+  "baseline_commit": "29bf7b5743d20d450a58798415eee15f10cfec3e",
+  "files": [
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/01-A-T01/claims.json",
+      "sha256": "bf46ffe5b71d6cb0fd35d04da6df1fbbf6b14597e752f1d5c4e13128801ac5ce"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/01-A-T01/request.body",
+      "sha256": "35c020997f6bbbb744aa3b2782d0d6386218f005d3fc1e4262c7c2997dd1655b"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/01-A-T01/supplied-sources.json",
+      "sha256": "4b433c676d809d336ea216cb2496c36cd1bd940778afbd46a3cffda4acd41296"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/01-A-T01/validation.json",
+      "sha256": "62bf667affc3f3a35166083463eab0de18cc9a7ad5a050f6d420b015f85321ff"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/02-A-T02/claims.json",
+      "sha256": "cea269cd560b7333bc38c2e5634c75b74308c2001a7595feaa5ef4240a1eb548"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/02-A-T02/request.body",
+      "sha256": "cb3755c81dc03e1a577ed1343b8316fa8b389a7c810da67d6c6ac26f73db27f9"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/02-A-T02/supplied-sources.json",
+      "sha256": "03045474375567e62252a206db7cde27fe5e54c05a8610077c16b005cc45c904"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/02-A-T02/validation.json",
+      "sha256": "aa8523a3898986546e90c9e25d6b0bc7732f0e2d24d90020d1d73b582be5bfcb"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/03-B-T01/claims.json",
+      "sha256": "f763e3dd29f2be9b9d2271707b0899fb5af25d6a79ef49d3ca1288693be57602"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/03-B-T01/request.body",
+      "sha256": "35c020997f6bbbb744aa3b2782d0d6386218f005d3fc1e4262c7c2997dd1655b"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/03-B-T01/supplied-sources.json",
+      "sha256": "4b433c676d809d336ea216cb2496c36cd1bd940778afbd46a3cffda4acd41296"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/03-B-T01/validation.json",
+      "sha256": "62bf667affc3f3a35166083463eab0de18cc9a7ad5a050f6d420b015f85321ff"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/04-C-T01/claims.json",
+      "sha256": "a305a145baed7b404f26f48b94eebd77671d91f96af5846b55c7cd566d74a1a8"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/04-C-T01/request.body",
+      "sha256": "3ea4197de7dbf4d1de1695b9d2c35adc0d7c4406131df312bf0ed87f85ce7e43"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/04-C-T01/supplied-sources.json",
+      "sha256": "ebeed769ce49c5555df4eddfe354fc54707745ec0417684f404f55830b1ab08a"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/04-C-T01/validation.json",
+      "sha256": "8dda9b8a372a8685fd33ebf63fc6eb82f20059c9a5e4a0a8b9170514dfd7dc23"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/05-B-T02/claims.json",
+      "sha256": "cea269cd560b7333bc38c2e5634c75b74308c2001a7595feaa5ef4240a1eb548"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/05-B-T02/request.body",
+      "sha256": "cb3755c81dc03e1a577ed1343b8316fa8b389a7c810da67d6c6ac26f73db27f9"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/05-B-T02/supplied-sources.json",
+      "sha256": "03045474375567e62252a206db7cde27fe5e54c05a8610077c16b005cc45c904"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/05-B-T02/validation.json",
+      "sha256": "aa8523a3898986546e90c9e25d6b0bc7732f0e2d24d90020d1d73b582be5bfcb"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/06-C-T02/claims.json",
+      "sha256": "991f90348ac4bf36736b479a4eb3534aecc487c44a8f0a4ddd86132a8f3f730c"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/06-C-T02/request.body",
+      "sha256": "6bde1543541d2afd6477f1ef7219b363a7569e30443dab724dbe077401707819"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/06-C-T02/supplied-sources.json",
+      "sha256": "0d0a49eaaa64d91c7223ffe4bd1c536a07ffd5bc8d46576ae4df42cc15fa7829"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/06-C-T02/validation.json",
+      "sha256": "7590929c2b501fe5ea5fa8b816375421a5ffddf2102766b5f195f352b833c269"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/execution/pilot-001/summary.json",
+      "sha256": "a3d6ff902bcaffebaafc4e1fc0bbdfa564f2e3067d370d5483384c79416f3d04"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/source/corpus/close-on-connection.md",
+      "sha256": "a496bf5aad89245824235cd8a36bde1a1bca5146468c36dc30e4a892f1b5175e"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/source/corpus/connection-catch-up.md",
+      "sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/source/corpus/first-invoice.md",
+      "sha256": "ff72a3012137dffa49d3cf6fcd65bf1168fd0f8f2ef08bdc46e81c1b42f87f4f"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/source/corpus/front-desk.md",
+      "sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/source/corpus/internet-at-home.md",
+      "sha256": "a8581d29cc20d5485b5484e01e4b9d56f8f4f14a6f319d142901a60118564069"
+    },
+    {
+      "path": "experiments/003-accumulated-reading/source/corpus/starting-service.md",
+      "sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4"
+    }
+  ]
+}

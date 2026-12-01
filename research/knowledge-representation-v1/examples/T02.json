@@ -1,0 +1,1409 @@
+{
+  "schema_version": "knowledge-draft-v1",
+  "example_id": "T02",
+  "baseline_commit": "29bf7b5743d20d450a58798415eee15f10cfec3e",
+  "annotation": {
+    "author": "Codex agent",
+    "kind": "analytical_annotation",
+    "requires_human_verification": true,
+    "not_gold": true
+  },
+  "fragments": [
+    {
+      "id": "connection-catch-up:P010-S01",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/connection-catch-up.md",
+      "document_sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+      "quote": "Sales: Okay, let's take that forward.",
+      "span": {
+        "char_start": 1421,
+        "char_end": 1458,
+        "byte_start": 1421,
+        "byte_end": 1458,
+        "line_start": 31,
+        "line_end": 31
+      },
+      "available_in": [
+        "A",
+        "B",
+        "C"
+      ],
+      "input_role": "target"
+    },
+    {
+      "id": "T02:local",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/connection-catch-up.md",
+      "document_sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+      "quote": "Operations: I'll put the automatic close into a card. Date should be the actual\nconnection date, not whenever someone remembered to press the button.\n\nSales: Okay, let's take that forward.",
+      "span": {
+        "char_start": 1270,
+        "char_end": 1458,
+        "byte_start": 1270,
+        "byte_end": 1458,
+        "line_start": 28,
+        "line_end": 31
+      },
+      "available_in": [
+        "A",
+        "B",
+        "C"
+      ],
+      "input_role": "local_context"
+    },
+    {
+      "id": "connection-catch-up:P001",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/connection-catch-up.md",
+      "document_sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+      "quote": "29 November, working notes. Captured during the call, not reviewed minutes.\nParticipants are identified by role because the original desk notes used initials.",
+      "span": {
+        "char_start": 23,
+        "char_end": 181,
+        "byte_start": 23,
+        "byte_end": 181,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "available_in": [
+        "A",
+        "B",
+        "C"
+      ],
+      "input_role": "provenance"
+    },
+    {
+      "id": "close-on-connection:P003-S01",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/close-on-connection.md",
+      "document_sha256": "a496bf5aad89245824235cd8a36bde1a1bca5146468c36dc30e4a892f1b5175e",
+      "quote": "Please keep the connection date from the network result.",
+      "span": {
+        "char_start": 480,
+        "char_end": 536,
+        "byte_start": 482,
+        "byte_end": 538,
+        "line_start": 11,
+        "line_end": 11
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional"
+    },
+    {
+      "id": "close-on-connection:P001",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/close-on-connection.md",
+      "document_sha256": "a496bf5aad89245824235cd8a36bde1a1bca5146468c36dc30e4a892f1b5175e",
+      "quote": "Status: Proposed. Entered 30 November after the connection catch-up.\nOwner: Operations. Acceptance wording still being discussed.",
+      "span": {
+        "char_start": 58,
+        "char_end": 187,
+        "byte_start": 60,
+        "byte_end": 189,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional_provenance"
+    },
+    {
+      "id": "first-invoice:P004-S02",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/first-invoice.md",
+      "document_sha256": "ff72a3012137dffa49d3cf6fcd65bf1168fd0f8f2ef08bdc46e81c1b42f87f4f",
+      "quote": "The\ninvoice contains the extra, but sales say \"provided at connection\".",
+      "span": {
+        "char_start": 811,
+        "char_end": 882,
+        "byte_start": 811,
+        "byte_end": 882,
+        "line_start": 16,
+        "line_end": 17
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional"
+    },
+    {
+      "id": "first-invoice:P001",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/first-invoice.md",
+      "document_sha256": "ff72a3012137dffa49d3cf6fcd65bf1168fd0f8f2ef08bdc46e81c1b42f87f4f",
+      "quote": "Finance note circulated on 28 November. The paragraphs about late static delivery\nare questions for the next catch-up, rather than a new charging policy.",
+      "span": {
+        "char_start": 51,
+        "char_end": 204,
+        "byte_start": 51,
+        "byte_end": 204,
+        "line_start": 3,
+        "line_end": 4
+      },
+      "available_in": [
+        "C"
+      ],
+      "input_role": "additional_provenance"
+    }
+  ],
+  "model_outputs": [
+    {
+      "mode": "A",
+      "artifact": "experiments/003-accumulated-reading/execution/pilot-001/02-A-T02/claims.json",
+      "artifact_sha256": "cea269cd560b7333bc38c2e5634c75b74308c2001a7595feaa5ef4240a1eb548",
+      "request_artifact": "experiments/003-accumulated-reading/execution/pilot-001/02-A-T02/request.body",
+      "exact_parsed_output": {
+        "claims": [
+          {
+            "participant": "Sales",
+            "action": "take forward",
+            "object": "automatic close",
+            "condition": "put into a card",
+            "result": "date is the actual connection date",
+            "negation": null,
+            "modality": "assertion",
+            "reference_resolutions": [
+              {
+                "mention": "connection date",
+                "resolution": "actual connection date",
+                "evidence": [
+                  {
+                    "source_id": "T02:local",
+                    "quote": "Date should be the actual connection date, not whenever someone remembered to press the button."
+                  }
+                ]
+              }
+            ],
+            "evidence": [
+              {
+                "source_id": "connection-catch-up:P010-S01",
+                "quote": "Sales: Okay, let's take that forward."
+              },
+              {
+                "source_id": "T02:local",
+                "quote": "Operations: I'll put the automatic close into a card. Date should be the actual connection date, not whenever someone remembered to press the button."
+              }
+            ],
+            "alternatives": [
+              {
+                "reading": "Sales: Okay, let's take that forward.",
+                "evidence": [
+                  {
+                    "source_id": "connection-catch-up:P010-S01",
+                    "quote": "Sales: Okay, let's take that forward."
+                  }
+                ]
+              }
+            ],
+            "open_questions": []
+          }
+        ]
+      },
+      "validation_errors": [
+        {
+          "kind": "quote_not_in_declared_fragment",
+          "claim_index": 0,
+          "path": "evidence/1",
+          "source_id": "T02:local"
+        },
+        {
+          "kind": "quote_not_in_declared_fragment",
+          "claim_index": 0,
+          "path": "reference_resolutions/0/evidence/0",
+          "source_id": "T02:local"
+        }
+      ]
+    },
+    {
+      "mode": "B",
+      "artifact": "experiments/003-accumulated-reading/execution/pilot-001/05-B-T02/claims.json",
+      "artifact_sha256": "cea269cd560b7333bc38c2e5634c75b74308c2001a7595feaa5ef4240a1eb548",
+      "request_artifact": "experiments/003-accumulated-reading/execution/pilot-001/05-B-T02/request.body",
+      "exact_parsed_output": {
+        "claims": [
+          {
+            "participant": "Sales",
+            "action": "take forward",
+            "object": "automatic close",
+            "condition": "put into a card",
+            "result": "date is the actual connection date",
+            "negation": null,
+            "modality": "assertion",
+            "reference_resolutions": [
+              {
+                "mention": "connection date",
+                "resolution": "actual connection date",
+                "evidence": [
+                  {
+                    "source_id": "T02:local",
+                    "quote": "Date should be the actual connection date, not whenever someone remembered to press the button."
+                  }
+                ]
+              }
+            ],
+            "evidence": [
+              {
+                "source_id": "connection-catch-up:P010-S01",
+                "quote": "Sales: Okay, let's take that forward."
+              },
+              {
+                "source_id": "T02:local",
+                "quote": "Operations: I'll put the automatic close into a card. Date should be the actual connection date, not whenever someone remembered to press the button."
+              }
+            ],
+            "alternatives": [
+              {
+                "reading": "Sales: Okay, let's take that forward.",
+                "evidence": [
+                  {
+                    "source_id": "connection-catch-up:P010-S01",
+                    "quote": "Sales: Okay, let's take that forward."
+                  }
+                ]
+              }
+            ],
+            "open_questions": []
+          }
+        ]
+      },
+      "validation_errors": [
+        {
+          "kind": "quote_not_in_declared_fragment",
+          "claim_index": 0,
+          "path": "evidence/1",
+          "source_id": "T02:local"
+        },
+        {
+          "kind": "quote_not_in_declared_fragment",
+          "claim_index": 0,
+          "path": "reference_resolutions/0/evidence/0",
+          "source_id": "T02:local"
+        }
+      ]
+    },
+    {
+      "mode": "C",
+      "artifact": "experiments/003-accumulated-reading/execution/pilot-001/06-C-T02/claims.json",
+      "artifact_sha256": "991f90348ac4bf36736b479a4eb3534aecc487c44a8f0a4ddd86132a8f3f730c",
+      "request_artifact": "experiments/003-accumulated-reading/execution/pilot-001/06-C-T02/request.body",
+      "exact_parsed_output": {
+        "claims": [
+          {
+            "participant": "Sales",
+            "action": "take forward",
+            "object": "automatic close",
+            "condition": "put the automatic close into a card",
+            "result": "take that forward",
+            "negation": null,
+            "modality": "assertion",
+            "reference_resolutions": [
+              {
+                "mention": "connection date",
+                "resolution": "actual connection date",
+                "evidence": [
+                  {
+                    "source_id": "close-on-connection:P003-S01",
+                    "quote": "Please keep the connection date from the network result."
+                  }
+                ]
+              }
+            ],
+            "evidence": [
+              {
+                "source_id": "connection-catch-up:P010-S01",
+                "quote": "Sales: Okay, let's take that forward."
+              }
+            ],
+            "alternatives": [
+              {
+                "reading": "take that forward",
+                "evidence": [
+                  {
+                    "source_id": "connection-catch-up:P010-S01",
+                    "quote": "Sales: Okay, let's take that forward."
+                  }
+                ]
+              }
+            ],
+            "open_questions": [
+              "What is the connection date from the network result?"
+            ]
+          }
+        ]
+      },
+      "validation_errors": []
+    }
+  ],
+  "readings": [
+    {
+      "id": "T02-A",
+      "origin": {
+        "kind": "qwen_import",
+        "artifact": "experiments/003-accumulated-reading/execution/pilot-001/02-A-T02/claims.json",
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "specified",
+          "value": "take forward",
+          "evidence": []
+        },
+        "object": {
+          "state": "specified",
+          "value": "automatic close",
+          "evidence": []
+        },
+        "condition": {
+          "state": "specified",
+          "value": "put into a card",
+          "evidence": []
+        },
+        "result": {
+          "state": "specified",
+          "value": "date is the actual connection date",
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion",
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Only existing action/object/condition/result/negation/modality values are projected. null maps to unknown, never to not_applicable.",
+        "Legacy participant is retained literally in exact_parsed_output and as an unresolved role binding; no performer or speaker is invented.",
+        "Qwen provided claim/reference/alternative citations, not per-field citations. Projection field evidence remains empty; original citations remain intact in model_outputs.",
+        "Statement kind, adoption status, scope and authorship were not extracted as separate fields. They remain unknown rather than being backfilled."
+      ]
+    },
+    {
+      "id": "T02-B",
+      "origin": {
+        "kind": "qwen_import",
+        "artifact": "experiments/003-accumulated-reading/execution/pilot-001/05-B-T02/claims.json",
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "specified",
+          "value": "take forward",
+          "evidence": []
+        },
+        "object": {
+          "state": "specified",
+          "value": "automatic close",
+          "evidence": []
+        },
+        "condition": {
+          "state": "specified",
+          "value": "put into a card",
+          "evidence": []
+        },
+        "result": {
+          "state": "specified",
+          "value": "date is the actual connection date",
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion",
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Only existing action/object/condition/result/negation/modality values are projected. null maps to unknown, never to not_applicable.",
+        "Legacy participant is retained literally in exact_parsed_output and as an unresolved role binding; no performer or speaker is invented.",
+        "Qwen provided claim/reference/alternative citations, not per-field citations. Projection field evidence remains empty; original citations remain intact in model_outputs.",
+        "Statement kind, adoption status, scope and authorship were not extracted as separate fields. They remain unknown rather than being backfilled."
+      ]
+    },
+    {
+      "id": "T02-C",
+      "origin": {
+        "kind": "qwen_import",
+        "artifact": "experiments/003-accumulated-reading/execution/pilot-001/06-C-T02/claims.json",
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "specified",
+          "value": "take forward",
+          "evidence": []
+        },
+        "object": {
+          "state": "specified",
+          "value": "automatic close",
+          "evidence": []
+        },
+        "condition": {
+          "state": "specified",
+          "value": "put the automatic close into a card",
+          "evidence": []
+        },
+        "result": {
+          "state": "specified",
+          "value": "take that forward",
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assertion",
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Only existing action/object/condition/result/negation/modality values are projected. null maps to unknown, never to not_applicable.",
+        "Legacy participant is retained literally in exact_parsed_output and as an unresolved role binding; no performer or speaker is invented.",
+        "Qwen provided claim/reference/alternative citations, not per-field citations. Projection field evidence remains empty; original citations remain intact in model_outputs.",
+        "Statement kind, adoption status, scope and authorship were not extracted as separate fields. They remain unknown rather than being backfilled."
+      ]
+    },
+    {
+      "id": "T02-alternative-3",
+      "origin": {
+        "kind": "agent_analysis",
+        "artifact": null,
+        "based_on": [
+          "T02-agent-1"
+        ]
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "object": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "condition": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "result": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "intention to progress the proposed next step",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            },
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Candidate only; final scope not established."
+            }
+          ]
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Partial alternative, not a complete replacement record and not a Qwen output."
+      ]
+    },
+    {
+      "id": "T02-alternative-4",
+      "origin": {
+        "kind": "agent_analysis",
+        "artifact": null,
+        "based_on": [
+          "T02-agent-1"
+        ]
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "performer": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "action": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "object": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "condition": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "result": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "assent to some scope of the preceding proposal, not established approval for release",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            },
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Candidate only; final scope not established."
+            }
+          ]
+        },
+        "statement_kind": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        }
+      },
+      "import_notes": [
+        "Partial alternative, not a complete replacement record and not a Qwen output."
+      ]
+    },
+    {
+      "id": "T02-agent-1",
+      "origin": {
+        "kind": "agent_analysis",
+        "artifact": null,
+        "based_on": [
+          "T02-A",
+          "T02-B",
+          "T02-C"
+        ]
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "specified",
+          "value": "Sales",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "performer": {
+          "state": "specified",
+          "value": "Sales, as performer of the assent utterance only",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "action": {
+          "state": "specified",
+          "value": "express assent to taking something forward",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "object": {
+          "state": "ambiguous",
+          "value": null,
+          "evidence": []
+        },
+        "condition": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "result": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "negation": {
+          "state": "specified",
+          "value": false,
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "No explicit negation of the assent; this is agent encoding, not a repair of Qwen null."
+            }
+          ]
+        },
+        "modality": {
+          "state": "ambiguous",
+          "value": null,
+          "evidence": []
+        },
+        "statement_kind": {
+          "state": "specified",
+          "value": "assent",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        "adoption_status": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "specified",
+          "value": "response to the preceding proposal; final approval and implementation scope unresolved",
+          "evidence": [
+            {
+              "fragment_id": "connection-catch-up:P010-S01",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            },
+            {
+              "fragment_id": "T02:local",
+              "relation": "limits",
+              "note": "A planned card and a date requirement precede the assent; scope is not explicit."
+            }
+          ]
+        }
+      },
+      "import_notes": [
+        "The performer is the actor of the speech act, not the executor of automatic closure or the author of the minutes.",
+        "Condition, result and adoption remain unknown: omission of a condition does not prove not_applicable; assent is not sufficient evidence of formal adoption.",
+        "This analytic reading is not inserted into or attributed to the saved Qwen responses."
+      ]
+    },
+    {
+      "id": "T02-agent-preceding-plan",
+      "origin": {
+        "kind": "agent_analysis",
+        "artifact": null,
+        "based_on": []
+      },
+      "fields": {
+        "author": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "speaker": {
+          "state": "specified",
+          "value": "Operations",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "performer": {
+          "state": "specified",
+          "value": "the speaker denoted by I",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "action": {
+          "state": "specified",
+          "value": "put automatic close into a card",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "object": {
+          "state": "specified",
+          "value": "automatic-close proposal",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "condition": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "result": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "negation": {
+          "state": "unknown",
+          "value": null,
+          "evidence": []
+        },
+        "modality": {
+          "state": "specified",
+          "value": "intention",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "statement_kind": {
+          "state": "specified",
+          "value": "intention",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        },
+        "adoption_status": {
+          "state": "not_applicable",
+          "value": null,
+          "evidence": []
+        },
+        "applicability_scope": {
+          "state": "specified",
+          "value": "future card preparation, not completed implementation",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Source-specific contextual analytic reading, not a Qwen claim."
+            }
+          ]
+        }
+      },
+      "import_notes": [
+        "A plan to create a card is represented separately from Sales assent. A planned card is not encoded as an achieved result or a condition of assent.",
+        "The generic first-person relation is a contextual reading, not an identity inference from the role name."
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "T02-assessment-1",
+      "reading_id": "T02-A",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "A preceding plan to create a card is not an explicit conditional dependency for Sales."
+        }
+      ],
+      "rationale": "A preceding plan to create a card is not an explicit conditional dependency for Sales.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/condition"
+      }
+    },
+    {
+      "id": "T02-assessment-2",
+      "reading_id": "T02-B",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "A preceding plan to create a card is not an explicit conditional dependency for Sales."
+        }
+      ],
+      "rationale": "A preceding plan to create a card is not an explicit conditional dependency for Sales.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/condition"
+      }
+    },
+    {
+      "id": "T02-assessment-3",
+      "reading_id": "T02-C",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "A preceding plan to create a card is not an explicit conditional dependency for Sales."
+        }
+      ],
+      "rationale": "A preceding plan to create a card is not an explicit conditional dependency for Sales.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/condition"
+      }
+    },
+    {
+      "id": "T02-assessment-4",
+      "reading_id": "T02-A",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "A normative date requirement by the preceding speaker is not an outcome of this assent."
+        },
+        {
+          "fragment_id": "connection-catch-up:P010-S01",
+          "relation": "limits",
+          "note": "A normative date requirement by the preceding speaker is not an outcome of this assent."
+        }
+      ],
+      "rationale": "A normative date requirement by the preceding speaker is not an outcome of this assent.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/result"
+      }
+    },
+    {
+      "id": "T02-assessment-5",
+      "reading_id": "T02-B",
+      "status": "unsupported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "A normative date requirement by the preceding speaker is not an outcome of this assent."
+        },
+        {
+          "fragment_id": "connection-catch-up:P010-S01",
+          "relation": "limits",
+          "note": "A normative date requirement by the preceding speaker is not an outcome of this assent."
+        }
+      ],
+      "rationale": "A normative date requirement by the preceding speaker is not an outcome of this assent.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/result"
+      }
+    },
+    {
+      "id": "T02-assessment-6",
+      "reading_id": "T02-C",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "connection-catch-up:P010-S01",
+          "relation": "limits",
+          "note": "Repeats the target action, not a separately stated result; actual outcome is unknown."
+        }
+      ],
+      "rationale": "Repeats the target action, not a separately stated result; actual outcome is unknown.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/result"
+      }
+    },
+    {
+      "id": "T02-assessment-7",
+      "reading_id": "T02-C",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "close-on-connection:P003-S01",
+          "relation": "limits",
+          "note": "Exact proposed-story quote supports a network-sourced date, not the central that reference or final approval."
+        },
+        {
+          "fragment_id": "close-on-connection:P001",
+          "relation": "limits",
+          "note": "Exact proposed-story quote supports a network-sourced date, not the central that reference or final approval."
+        }
+      ],
+      "rationale": "Exact proposed-story quote supports a network-sourced date, not the central that reference or final approval.",
+      "supersedes": [],
+      "target": {
+        "location": "model_output",
+        "path": "/claims/0/reference_resolutions"
+      }
+    },
+    {
+      "id": "T02-assessment-8",
+      "reading_id": "T02-A",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "connection-catch-up:P010-S01",
+          "relation": "limits",
+          "note": "Assertion fails to preserve the assent/intention/decision-force ambiguity."
+        },
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "Assertion fails to preserve the assent/intention/decision-force ambiguity."
+        }
+      ],
+      "rationale": "Assertion fails to preserve the assent/intention/decision-force ambiguity.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/modality"
+      }
+    },
+    {
+      "id": "T02-assessment-9",
+      "reading_id": "T02-B",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "connection-catch-up:P010-S01",
+          "relation": "limits",
+          "note": "Repeats A, not independent validation of its modal reading."
+        },
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "Repeats A, not independent validation of its modal reading."
+        }
+      ],
+      "rationale": "Repeats A, not independent validation of its modal reading.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/modality"
+      }
+    },
+    {
+      "id": "T02-assessment-10",
+      "reading_id": "T02-C",
+      "status": "partially_supported",
+      "by": "Codex agent",
+      "evidence": [
+        {
+          "fragment_id": "connection-catch-up:P010-S01",
+          "relation": "limits",
+          "note": "Extra proposed-story status does not warrant flattening assent into a settled decision."
+        },
+        {
+          "fragment_id": "T02:local",
+          "relation": "limits",
+          "note": "Extra proposed-story status does not warrant flattening assent into a settled decision."
+        },
+        {
+          "fragment_id": "close-on-connection:P001",
+          "relation": "limits",
+          "note": "Extra proposed-story status does not warrant flattening assent into a settled decision."
+        }
+      ],
+      "rationale": "Extra proposed-story status does not warrant flattening assent into a settled decision.",
+      "supersedes": [],
+      "target": {
+        "location": "reading_field",
+        "path": "/fields/modality"
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "T02-A-role",
+      "reading_id": "T02-A",
+      "mention": "Sales",
+      "kind": "role_binding",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "speaker",
+          "evidence": []
+        },
+        {
+          "value": "performer",
+          "evidence": []
+        }
+      ],
+      "missing_information": [
+        "Role-specific attribution is absent from the legacy participant slot; inspect source syntax rather than assigning a role from a name."
+      ]
+    },
+    {
+      "id": "T02-B-role",
+      "reading_id": "T02-B",
+      "mention": "Sales",
+      "kind": "role_binding",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "speaker",
+          "evidence": []
+        },
+        {
+          "value": "performer",
+          "evidence": []
+        }
+      ],
+      "missing_information": [
+        "Role-specific attribution is absent from the legacy participant slot; inspect source syntax rather than assigning a role from a name."
+      ]
+    },
+    {
+      "id": "T02-C-role",
+      "reading_id": "T02-C",
+      "mention": "Sales",
+      "kind": "role_binding",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "speaker",
+          "evidence": []
+        },
+        {
+          "value": "performer",
+          "evidence": []
+        }
+      ],
+      "missing_information": [
+        "Role-specific attribution is absent from the legacy participant slot; inspect source syntax rather than assigning a role from a name."
+      ]
+    },
+    {
+      "id": "T02-that",
+      "reading_id": "T02-agent-1",
+      "mention": "that",
+      "kind": "referent",
+      "status": "unresolved",
+      "candidates": [
+        {
+          "value": "putting an automatic-close proposal into a card",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        },
+        {
+          "value": "the preceding proposed next step including date wording",
+          "evidence": [
+            {
+              "fragment_id": "T02:local",
+              "relation": "supports",
+              "note": "Directly supports this field reading."
+            }
+          ]
+        }
+      ],
+      "missing_information": [
+        "Clarification of the scope of assent and whether any authorized decision followed."
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "T02-relation-1",
+      "type": "alternative_reading",
+      "members": [
+        "T02-agent-1",
+        "T02-alternative-3",
+        "T02-alternative-4"
+      ],
+      "status": "agent_hypothesis",
+      "evidence": [
+        {
+          "fragment_id": "connection-catch-up:P010-S01",
+          "relation": "supports",
+          "note": "Directly supports this field reading."
+        },
+        {
+          "fragment_id": "T02:local",
+          "relation": "supports",
+          "note": "Directly supports this field reading."
+        }
+      ],
+      "note": "Both interpretations stay provisional; agreement words and later dates do not choose one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "T02-question-1",
+      "question": "What does take that forward authorize, if anything?",
+      "reading_ids": [
+        "T02-agent-1"
+      ],
+      "missing_information": [
+        "Explicit disposition, its scope, and evidence that the decision maker can authorize it."
+      ],
+      "search_scope": [
+        "reviewed decision record",
+        "follow-up discussion",
+        "accepted story criteria"
+      ],
+      "prompting_fragments": [
+        "connection-catch-up:P010-S01",
+        "T02:local",
+        "close-on-connection:P001"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "T02-question-2",
+      "question": "Does that cover only preparing a card or the date wording and closure behavior as well?",
+      "reading_ids": [
+        "T02-agent-1"
+      ],
+      "missing_information": [
+        "Resolved antecedent/scope in the discussion or a subsequent explicitly linked decision."
+      ],
+      "search_scope": [
+        "surrounding discussion",
+        "decision linkage"
+      ],
+      "prompting_fragments": [
+        "T02:local"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "T02-question-3",
+      "question": "What does extra refer to in the finance quotation?",
+      "reading_ids": [
+        "T02-agent-1"
+      ],
+      "missing_information": [
+        "Adjacent sentence identifying the charged item."
+      ],
+      "search_scope": [
+        "same-paragraph source context"
+      ],
+      "prompting_fragments": [
+        "first-invoice:P004-S02"
+      ],
+      "status": "open"
+    }
+  ],
+  "search_candidates": [
+    {
+      "id": "T02-candidate-1",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/connection-catch-up.md",
+      "document_sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+      "quote": "Notes after the call: nobody assigned the IP follow-up owner. Does \"take forward\"\nmean approved for the first release or bring options back? Need an answer before\ngiving the developer the final acceptance text.",
+      "span": {
+        "char_start": 1460,
+        "char_end": 1670,
+        "byte_start": 1460,
+        "byte_end": 1670,
+        "line_start": 33,
+        "line_end": 35
+      },
+      "available_in": [],
+      "note": "Same original document, but outside all transmitted target/local fragments. It records an open question, not the resolution."
+    },
+    {
+      "id": "T02-candidate-2",
+      "document_path": "experiments/003-accumulated-reading/source/corpus/close-on-connection.md",
+      "document_sha256": "a496bf5aad89245824235cd8a36bde1a1bca5146468c36dc30e4a892f1b5175e",
+      "quote": "Waiting for the decision on partial connections before this goes to development.",
+      "span": {
+        "char_start": 1178,
+        "char_end": 1258,
+        "byte_start": 1180,
+        "byte_end": 1260,
+        "line_start": 23,
+        "line_end": 23
+      },
+      "available_in": [],
+      "note": "Outside the selected C quote: potential lead about decision status, not evidence Qwen had."
+    }
+  ]
+}
