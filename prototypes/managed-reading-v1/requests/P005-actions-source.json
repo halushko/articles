@@ -1,0 +1,18 @@
+{
+  "document_id": "front-desk",
+  "source_path": "source/corpus/front-desk.md",
+  "source_sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367",
+  "span": {
+    "char_start": 1091,
+    "char_end": 1307,
+    "byte_start": 1093,
+    "byte_end": 1309,
+    "line_start": 21,
+    "line_end": 23
+  },
+  "question": "Which actions are described here, if any? Use short expressions copied from the text, one per line. If none are described, say so.",
+  "kind": "actions",
+  "source_block_ids": [
+    "front-desk:P005"
+  ]
+}

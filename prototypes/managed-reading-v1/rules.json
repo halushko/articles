@@ -1,0 +1,36 @@
+{
+  "version": "managed-reading-v1",
+  "main_document": "front-desk",
+  "system": "Answer using only the supplied text. If the text does not determine the answer, say so. Keep the answer brief.",
+  "questions": {
+    "mentions": "Which participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so.",
+    "actions": "Which actions are described here, if any? Use short expressions copied from the text, one per line. If none are described, say so.",
+    "reference": "What does occurrence {occurrence} of ‘{word}’ in sentence {sentence_number} refer to?",
+    "object": "What does this text say about ‘{expression}’, if anything?"
+  },
+  "reference_pattern": "\\b(?:it|that|this|these|those|they|them|their|це|ця|цей|ці|цю|цієї|того)\\b",
+  "insufficiency_patterns": [
+    "not enough information",
+    "insufficient information",
+    "insufficient context",
+    "cannot determine",
+    "not specified",
+    "not provided",
+    "does not specify",
+    "unclear"
+  ],
+  "max_requests": 24,
+  "max_followups": 3,
+  "timeout_seconds": 180,
+  "total_seconds": 1200,
+  "cleanup_reserve_seconds": 10,
+  "queue_policy": "First earliest reference; then earliest matched object with an exact-search candidate; then earliest remaining eligible issue. Tie: source char_start, issue ID. Select once after primary pass. No recursive followup in this pilot.",
+  "search_policy": "Case-sensitive exact literal with Unicode word boundaries where applicable; scan entire original corpus. Rank blocks by other-document first, then non-origin block, then descending occurrence count, path, char_start. No synonyms, translation, semantic score or gold answers.",
+  "parser_policy": "Try each line after removing bullet/number, a generic category prefix and balanced presentation quotes. Prefer whole-line exact match. If unmatched, try comma/semicolon pieces; retain every unmatched piece. No case/whitespace normalization or paraphrase acceptance.",
+  "empty_policy": "Recognized no-items answers create no forced mention/action; insufficiency markers are separately recorded. Both detectors are lexical, not semantic.",
+  "primary_policy": "All body paragraphs including metadata, in source order; mentions then actions for each. Headings do not receive tasks. Generate issues from paragraphs with at least one returned primary answer. Primary tasks precede all followups.",
+  "acceptance_policy": "All expressions, referents and descriptions remain unverified candidates. No entity merging, inferred process order, acceptance-of-policy or completeness claim.",
+  "object_label_max_chars": 100,
+  "object_label_max_words": 12,
+  "object_followup_eligibility": "Requires at least one exact original-text hit in another document. Retain all hits and no-hit issues; no manual fallback."
+}

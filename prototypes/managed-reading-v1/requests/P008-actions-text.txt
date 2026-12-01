@@ -1,0 +1,3 @@
+Customer-facing notes and our own comments are different fields. Anything about
+calling back, a delay or a changed date needs to reach the customer. Equipment
+details and shift handover can stay in the desk notes.

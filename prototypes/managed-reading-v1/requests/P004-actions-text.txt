@@ -1,0 +1,4 @@
+The date on the form is the day the person would like us to come. The date from
+the technical check is when network think it can be done. Put the agreed window
+on the request once the customer has accepted. For remote work there is still a
+promised time, even though nobody needs to wait for an engineer.

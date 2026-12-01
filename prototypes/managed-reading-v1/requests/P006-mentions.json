@@ -1,0 +1,28 @@
+{
+  "model": "qwen2.5:3b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer using only the supplied text. If the text does not determine the answer, say so. Keep the answer brief."
+    },
+    {
+      "role": "user",
+      "content": "Once the contract and money are sorted, pass the connection for execution. A red\npayment attempt can mean a bank rejection or a provider problem. If they paid\nalready, check the invoice before asking them to repeat it.\n\nWhich participants, objects or labels are mentioned here, if any? Use short expressions copied from the text, one per line. If none are identifiable, say so."
+    }
+  ],
+  "stream": false,
+  "think": false,
+  "keep_alive": "10m",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "num_thread": 8,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "top_k": 1,
+    "top_p": 1,
+    "repeat_penalty": 1.0
+  }
+}

@@ -1,0 +1,3 @@
+Once the contract and money are sorted, pass the connection for execution. A red
+payment attempt can mean a bank rejection or a provider problem. If they paid
+already, check the invoice before asking them to repeat it.

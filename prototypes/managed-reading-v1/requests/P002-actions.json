@@ -1,0 +1,28 @@
+{
+  "model": "qwen2.5:3b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer using only the supplied text. If the text does not determine the answer, say so. Keep the answer brief."
+    },
+    {
+      "role": "user",
+      "content": "Take the request when you start dealing with it, otherwise two of us end up\ncalling the same person. Check the flat as well as the building. We have already\nhad an address come back with a different entrance and it looked like a duplicate.\nThe customer can correct the details when we ask a question.\n\nWhich actions are described here, if any? Use short expressions copied from the text, one per line. If none are described, say so."
+    }
+  ],
+  "stream": false,
+  "think": false,
+  "keep_alive": "10m",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "num_thread": 8,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "top_k": 1,
+    "top_p": 1,
+    "repeat_penalty": 1.0
+  }
+}
