@@ -2,3 +2,9 @@ source/* -text
 protocol/* -text
 vendor/**/*.py -text
 prepared/**/*.json -text
+pilot-runs/**/request.body -text
+pilot-runs/**/response.body -text
+pilot-runs/**/source.md -text
+pilot-runs/**/target.txt -text
+pilot-runs/**/context.txt -text
+pilot-runs/**/ollama-server.log -text -whitespace

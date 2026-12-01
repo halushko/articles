@@ -1,0 +1,29 @@
+{
+  "scope": "technical-pilot-six-requests",
+  "frozen_at": "2026-12-01T07:46:54.761766+00:00",
+  "selection": [
+    "requests/paragraph/P004.json",
+    "requests/sentence/P004-S01.json",
+    "requests/sentence/P004-S02.json",
+    "requests/sentence/P004-S03.json",
+    "requests/sentence/P004-S04.json",
+    "requests/sentence/P004-S05.json"
+  ],
+  "inference_requests_before_freeze": 0,
+  "preparation_commit": "e393792c863a09a912abeb3d8364b6da97f736e6",
+  "files": {
+    "pilot.py": "dfd07234c269a03f6d41af1e5ce8c6ae61e6666f770a31478bbfd2b71741253c",
+    "pilot_view.py": "6629896d2ff309d115a8cc658c31302da3021b35ee57066f40a84022aedd7499",
+    "pilot_test.py": "5e1b486b036848ee6b35749a606cda0abfe6cae51f1aaefc75bfb4606c491f11",
+    "PILOT_PROTOCOL.md": "f22e880e19c22837035d6ebc2870b767d909a8657b8d8e178efbacc929bea840",
+    "protocol/lock.json": "b5dba49da949bd58b4f169df7e7ff46fb10731427c7242b5e0aa02cb17e53fea",
+    "protocol/settings.json": "df429bab8518b538b4bf65a1a0126a140a908c2a324310919901acc9df5654e5",
+    "protocol/claims.schema.json": "dd6556f7b520bf1b194c082348950328c4ddc8f717225f114a1b2adaa0b6f4eb",
+    "prepared/requests/paragraph/P004.json": "07a99f4ab895dc0c780b4fdd275a3c27257717c963fb04543140f33d97041a57",
+    "prepared/requests/sentence/P004-S01.json": "c2e7f31ce81b4eb0b640930d1a0520e34af330c0e5b0fbde733525bb54f4cd60",
+    "prepared/requests/sentence/P004-S02.json": "33c153130e76ef07bf8d8f0cbc422eff438aca27f7c4f373f1fea18b8b7bcab7",
+    "prepared/requests/sentence/P004-S03.json": "7929d74acf1a6fd99035fbb07178ba6943c49512127153ab3fea14e91ed00a86",
+    "prepared/requests/sentence/P004-S04.json": "0303ee6af1834068c120af6c06098896766feac4fcaa0106a766112bfad82b57",
+    "prepared/requests/sentence/P004-S05.json": "3950b8082a46f50b1d572cb6774d130a8f1db41bd75449424340a122a59de764"
+  }
+}
