@@ -1,0 +1,1121 @@
+{
+  "source": {
+    "path": "corpus/starting-service.md",
+    "source_commit": "633b36d879feaae0093a22afbb5b4729fcebd8a6",
+    "git_blob": "1cc296872cf15f653bb6f371f0de7566ebadb6d5",
+    "sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+    "byte_length": 2224,
+    "encoding": "utf-8"
+  },
+  "source_character_count": 2219,
+  "position_convention": "zero-based Unicode code points / UTF-8 bytes, end-exclusive; lines one-based",
+  "upstream": {
+    "commit": "32d46b055c4d2dcbf01d92a3c87c3e49971c7328",
+    "normalization_is_identity": true,
+    "full_segmenter_invoked": true,
+    "sentence_span_policy": "Re-align unchanged split_sentences output within the exact parent paragraph. Upstream inherited sentence positions are not used as exact sentence positions."
+  },
+  "segments": [
+    {
+      "id": "H001",
+      "kind": "heading",
+      "text": "# Starting service with Лінія",
+      "parsed_title": "Starting service with Лінія",
+      "span": {
+        "char_start": 0,
+        "char_end": 29,
+        "byte_start": 0,
+        "byte_end": 34,
+        "line_start": 1,
+        "line_end": 1
+      },
+      "upstream_block_id": "block_00001"
+    },
+    {
+      "id": "P001",
+      "kind": "paragraph",
+      "text": "Service conditions, revision 0.2. Agreed for the initial launch, 26 November.",
+      "span": {
+        "char_start": 31,
+        "char_end": 108,
+        "byte_start": 36,
+        "byte_end": 113,
+        "line_start": 3,
+        "line_end": 3
+      },
+      "upstream_block_id": "block_00002",
+      "upstream_source_position": {
+        "line_start": 3,
+        "line_end": 3,
+        "char_start": 31,
+        "char_end": 109
+      }
+    },
+    {
+      "id": "P002",
+      "kind": "paragraph",
+      "text": "The connection is for the address agreed with the customer. The application\nshould contain sufficient contact and address information for the company to\nconfirm the service. An incomplete application may be returned for clarification.\nWhere connection is unavailable, the customer is informed of the reason.",
+      "span": {
+        "char_start": 110,
+        "char_end": 417,
+        "byte_start": 115,
+        "byte_end": 422,
+        "line_start": 5,
+        "line_end": 8
+      },
+      "upstream_block_id": "block_00003",
+      "upstream_source_position": {
+        "line_start": 5,
+        "line_end": 8,
+        "char_start": 110,
+        "char_end": 418
+      }
+    },
+    {
+      "id": "P003",
+      "kind": "paragraph",
+      "text": "The selected package and additional services form the agreed offer. If a check\nchanges the available speed, the additional services or the price, the customer\nmust confirm the revised offer. The company cannot rely on acceptance of an\nearlier offer as acceptance of different conditions.",
+      "span": {
+        "char_start": 419,
+        "char_end": 706,
+        "byte_start": 424,
+        "byte_end": 711,
+        "line_start": 10,
+        "line_end": 13
+      },
+      "upstream_block_id": "block_00004",
+      "upstream_source_position": {
+        "line_start": 10,
+        "line_end": 13,
+        "char_start": 419,
+        "char_end": 707
+      }
+    },
+    {
+      "id": "P004",
+      "kind": "paragraph",
+      "text": "The customer signs the agreement and pays for the first month. The amount is the\nprice of the selected package together with the additional services in the offer.\nAn unsuccessful payment is not payment. A problem obtaining the signature does\nnot in itself mean that the customer has refused the contract. An explicit refusal\nends the order before fulfilment.",
+      "span": {
+        "char_start": 708,
+        "char_end": 1066,
+        "byte_start": 713,
+        "byte_end": 1071,
+        "line_start": 15,
+        "line_end": 19
+      },
+      "upstream_block_id": "block_00005",
+      "upstream_source_position": {
+        "line_start": 15,
+        "line_end": 19,
+        "char_start": 708,
+        "char_end": 1067
+      }
+    },
+    {
+      "id": "P005",
+      "kind": "paragraph",
+      "text": "Work is arranged for a period agreed with the customer. A date suggested on the\napplication is a preference. The company confirms the actual period after checking\nwhat work is required. A change to the agreed period must be explained to the\ncustomer and recorded. A missed date remains an obligation to be followed up.",
+      "span": {
+        "char_start": 1068,
+        "char_end": 1386,
+        "byte_start": 1073,
+        "byte_end": 1391,
+        "line_start": 21,
+        "line_end": 24
+      },
+      "upstream_block_id": "block_00006",
+      "upstream_source_position": {
+        "line_start": 21,
+        "line_end": 24,
+        "char_start": 1068,
+        "char_end": 1387
+      }
+    },
+    {
+      "id": "P006",
+      "kind": "paragraph",
+      "text": "The connection order is complete when all services accepted by the customer have\nbeen provided. Where work remains outstanding, the operator must retain a record\nof the unfinished part and keep the customer informed. The customer account should\nshow what is available, even if the entire order cannot yet be completed.",
+      "span": {
+        "char_start": 1388,
+        "char_end": 1706,
+        "byte_start": 1393,
+        "byte_end": 1711,
+        "line_start": 26,
+        "line_end": 29
+      },
+      "upstream_block_id": "block_00007",
+      "upstream_source_position": {
+        "line_start": 26,
+        "line_end": 29,
+        "char_start": 1388,
+        "char_end": 1707
+      }
+    },
+    {
+      "id": "P007",
+      "kind": "paragraph",
+      "text": "Before payment, an unfulfilled order may be cancelled following the customer's\ndecision. Once money has been received, cancellation requires a separate financial\narrangement. Refund handling is still being prepared; the ordinary cancellation\naction is not available for a paid order.",
+      "span": {
+        "char_start": 1708,
+        "char_end": 1991,
+        "byte_start": 1713,
+        "byte_end": 1996,
+        "line_start": 31,
+        "line_end": 34
+      },
+      "upstream_block_id": "block_00008",
+      "upstream_source_position": {
+        "line_start": 31,
+        "line_end": 34,
+        "char_start": 1708,
+        "char_end": 1992
+      }
+    },
+    {
+      "id": "P008",
+      "kind": "paragraph",
+      "text": "Static-address availability depends on the available address resource. The initial\ncheck is not a reservation. The agreed composition and amount remain relevant\nuntil a different arrangement has been accepted by the customer.",
+      "span": {
+        "char_start": 1993,
+        "char_end": 2218,
+        "byte_start": 1998,
+        "byte_end": 2223,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "upstream_block_id": "block_00009",
+      "upstream_source_position": {
+        "line_start": 36,
+        "line_end": 38,
+        "char_start": 1993,
+        "char_end": 2219
+      }
+    }
+  ],
+  "headings": [
+    {
+      "id": "H001",
+      "kind": "heading",
+      "text": "# Starting service with Лінія",
+      "parsed_title": "Starting service with Лінія",
+      "span": {
+        "char_start": 0,
+        "char_end": 29,
+        "byte_start": 0,
+        "byte_end": 34,
+        "line_start": 1,
+        "line_end": 1
+      },
+      "upstream_block_id": "block_00001"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "P001",
+      "kind": "paragraph",
+      "text": "Service conditions, revision 0.2. Agreed for the initial launch, 26 November.",
+      "span": {
+        "char_start": 31,
+        "char_end": 108,
+        "byte_start": 36,
+        "byte_end": 113,
+        "line_start": 3,
+        "line_end": 3
+      },
+      "upstream_block_id": "block_00002",
+      "upstream_source_position": {
+        "line_start": 3,
+        "line_end": 3,
+        "char_start": 31,
+        "char_end": 109
+      }
+    },
+    {
+      "id": "P002",
+      "kind": "paragraph",
+      "text": "The connection is for the address agreed with the customer. The application\nshould contain sufficient contact and address information for the company to\nconfirm the service. An incomplete application may be returned for clarification.\nWhere connection is unavailable, the customer is informed of the reason.",
+      "span": {
+        "char_start": 110,
+        "char_end": 417,
+        "byte_start": 115,
+        "byte_end": 422,
+        "line_start": 5,
+        "line_end": 8
+      },
+      "upstream_block_id": "block_00003",
+      "upstream_source_position": {
+        "line_start": 5,
+        "line_end": 8,
+        "char_start": 110,
+        "char_end": 418
+      }
+    },
+    {
+      "id": "P003",
+      "kind": "paragraph",
+      "text": "The selected package and additional services form the agreed offer. If a check\nchanges the available speed, the additional services or the price, the customer\nmust confirm the revised offer. The company cannot rely on acceptance of an\nearlier offer as acceptance of different conditions.",
+      "span": {
+        "char_start": 419,
+        "char_end": 706,
+        "byte_start": 424,
+        "byte_end": 711,
+        "line_start": 10,
+        "line_end": 13
+      },
+      "upstream_block_id": "block_00004",
+      "upstream_source_position": {
+        "line_start": 10,
+        "line_end": 13,
+        "char_start": 419,
+        "char_end": 707
+      }
+    },
+    {
+      "id": "P004",
+      "kind": "paragraph",
+      "text": "The customer signs the agreement and pays for the first month. The amount is the\nprice of the selected package together with the additional services in the offer.\nAn unsuccessful payment is not payment. A problem obtaining the signature does\nnot in itself mean that the customer has refused the contract. An explicit refusal\nends the order before fulfilment.",
+      "span": {
+        "char_start": 708,
+        "char_end": 1066,
+        "byte_start": 713,
+        "byte_end": 1071,
+        "line_start": 15,
+        "line_end": 19
+      },
+      "upstream_block_id": "block_00005",
+      "upstream_source_position": {
+        "line_start": 15,
+        "line_end": 19,
+        "char_start": 708,
+        "char_end": 1067
+      }
+    },
+    {
+      "id": "P005",
+      "kind": "paragraph",
+      "text": "Work is arranged for a period agreed with the customer. A date suggested on the\napplication is a preference. The company confirms the actual period after checking\nwhat work is required. A change to the agreed period must be explained to the\ncustomer and recorded. A missed date remains an obligation to be followed up.",
+      "span": {
+        "char_start": 1068,
+        "char_end": 1386,
+        "byte_start": 1073,
+        "byte_end": 1391,
+        "line_start": 21,
+        "line_end": 24
+      },
+      "upstream_block_id": "block_00006",
+      "upstream_source_position": {
+        "line_start": 21,
+        "line_end": 24,
+        "char_start": 1068,
+        "char_end": 1387
+      }
+    },
+    {
+      "id": "P006",
+      "kind": "paragraph",
+      "text": "The connection order is complete when all services accepted by the customer have\nbeen provided. Where work remains outstanding, the operator must retain a record\nof the unfinished part and keep the customer informed. The customer account should\nshow what is available, even if the entire order cannot yet be completed.",
+      "span": {
+        "char_start": 1388,
+        "char_end": 1706,
+        "byte_start": 1393,
+        "byte_end": 1711,
+        "line_start": 26,
+        "line_end": 29
+      },
+      "upstream_block_id": "block_00007",
+      "upstream_source_position": {
+        "line_start": 26,
+        "line_end": 29,
+        "char_start": 1388,
+        "char_end": 1707
+      }
+    },
+    {
+      "id": "P007",
+      "kind": "paragraph",
+      "text": "Before payment, an unfulfilled order may be cancelled following the customer's\ndecision. Once money has been received, cancellation requires a separate financial\narrangement. Refund handling is still being prepared; the ordinary cancellation\naction is not available for a paid order.",
+      "span": {
+        "char_start": 1708,
+        "char_end": 1991,
+        "byte_start": 1713,
+        "byte_end": 1996,
+        "line_start": 31,
+        "line_end": 34
+      },
+      "upstream_block_id": "block_00008",
+      "upstream_source_position": {
+        "line_start": 31,
+        "line_end": 34,
+        "char_start": 1708,
+        "char_end": 1992
+      }
+    },
+    {
+      "id": "P008",
+      "kind": "paragraph",
+      "text": "Static-address availability depends on the available address resource. The initial\ncheck is not a reservation. The agreed composition and amount remain relevant\nuntil a different arrangement has been accepted by the customer.",
+      "span": {
+        "char_start": 1993,
+        "char_end": 2218,
+        "byte_start": 1998,
+        "byte_end": 2223,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "upstream_block_id": "block_00009",
+      "upstream_source_position": {
+        "line_start": 36,
+        "line_end": 38,
+        "char_start": 1993,
+        "char_end": 2219
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "P001-S01",
+      "kind": "sentence",
+      "paragraph_id": "P001",
+      "text": "Service conditions, revision 0.2.",
+      "span": {
+        "char_start": 31,
+        "char_end": 64,
+        "byte_start": 36,
+        "byte_end": 69,
+        "line_start": 3,
+        "line_end": 3
+      },
+      "paragraph_span": {
+        "char_start": 31,
+        "char_end": 108,
+        "byte_start": 36,
+        "byte_end": 113,
+        "line_start": 3,
+        "line_end": 3
+      },
+      "sentence_count_in_paragraph": 2
+    },
+    {
+      "id": "P001-S02",
+      "kind": "sentence",
+      "paragraph_id": "P001",
+      "text": "Agreed for the initial launch, 26 November.",
+      "span": {
+        "char_start": 65,
+        "char_end": 108,
+        "byte_start": 70,
+        "byte_end": 113,
+        "line_start": 3,
+        "line_end": 3
+      },
+      "paragraph_span": {
+        "char_start": 31,
+        "char_end": 108,
+        "byte_start": 36,
+        "byte_end": 113,
+        "line_start": 3,
+        "line_end": 3
+      },
+      "sentence_count_in_paragraph": 2
+    },
+    {
+      "id": "P002-S01",
+      "kind": "sentence",
+      "paragraph_id": "P002",
+      "text": "The connection is for the address agreed with the customer.",
+      "span": {
+        "char_start": 110,
+        "char_end": 169,
+        "byte_start": 115,
+        "byte_end": 174,
+        "line_start": 5,
+        "line_end": 5
+      },
+      "paragraph_span": {
+        "char_start": 110,
+        "char_end": 417,
+        "byte_start": 115,
+        "byte_end": 422,
+        "line_start": 5,
+        "line_end": 8
+      },
+      "sentence_count_in_paragraph": 4
+    },
+    {
+      "id": "P002-S02",
+      "kind": "sentence",
+      "paragraph_id": "P002",
+      "text": "The application\nshould contain sufficient contact and address information for the company to\nconfirm the service.",
+      "span": {
+        "char_start": 170,
+        "char_end": 283,
+        "byte_start": 175,
+        "byte_end": 288,
+        "line_start": 5,
+        "line_end": 7
+      },
+      "paragraph_span": {
+        "char_start": 110,
+        "char_end": 417,
+        "byte_start": 115,
+        "byte_end": 422,
+        "line_start": 5,
+        "line_end": 8
+      },
+      "sentence_count_in_paragraph": 4
+    },
+    {
+      "id": "P002-S03",
+      "kind": "sentence",
+      "paragraph_id": "P002",
+      "text": "An incomplete application may be returned for clarification.",
+      "span": {
+        "char_start": 284,
+        "char_end": 344,
+        "byte_start": 289,
+        "byte_end": 349,
+        "line_start": 7,
+        "line_end": 7
+      },
+      "paragraph_span": {
+        "char_start": 110,
+        "char_end": 417,
+        "byte_start": 115,
+        "byte_end": 422,
+        "line_start": 5,
+        "line_end": 8
+      },
+      "sentence_count_in_paragraph": 4
+    },
+    {
+      "id": "P002-S04",
+      "kind": "sentence",
+      "paragraph_id": "P002",
+      "text": "Where connection is unavailable, the customer is informed of the reason.",
+      "span": {
+        "char_start": 345,
+        "char_end": 417,
+        "byte_start": 350,
+        "byte_end": 422,
+        "line_start": 8,
+        "line_end": 8
+      },
+      "paragraph_span": {
+        "char_start": 110,
+        "char_end": 417,
+        "byte_start": 115,
+        "byte_end": 422,
+        "line_start": 5,
+        "line_end": 8
+      },
+      "sentence_count_in_paragraph": 4
+    },
+    {
+      "id": "P003-S01",
+      "kind": "sentence",
+      "paragraph_id": "P003",
+      "text": "The selected package and additional services form the agreed offer.",
+      "span": {
+        "char_start": 419,
+        "char_end": 486,
+        "byte_start": 424,
+        "byte_end": 491,
+        "line_start": 10,
+        "line_end": 10
+      },
+      "paragraph_span": {
+        "char_start": 419,
+        "char_end": 706,
+        "byte_start": 424,
+        "byte_end": 711,
+        "line_start": 10,
+        "line_end": 13
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P003-S02",
+      "kind": "sentence",
+      "paragraph_id": "P003",
+      "text": "If a check\nchanges the available speed, the additional services or the price, the customer\nmust confirm the revised offer.",
+      "span": {
+        "char_start": 487,
+        "char_end": 609,
+        "byte_start": 492,
+        "byte_end": 614,
+        "line_start": 10,
+        "line_end": 12
+      },
+      "paragraph_span": {
+        "char_start": 419,
+        "char_end": 706,
+        "byte_start": 424,
+        "byte_end": 711,
+        "line_start": 10,
+        "line_end": 13
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P003-S03",
+      "kind": "sentence",
+      "paragraph_id": "P003",
+      "text": "The company cannot rely on acceptance of an\nearlier offer as acceptance of different conditions.",
+      "span": {
+        "char_start": 610,
+        "char_end": 706,
+        "byte_start": 615,
+        "byte_end": 711,
+        "line_start": 12,
+        "line_end": 13
+      },
+      "paragraph_span": {
+        "char_start": 419,
+        "char_end": 706,
+        "byte_start": 424,
+        "byte_end": 711,
+        "line_start": 10,
+        "line_end": 13
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P004-S01",
+      "kind": "sentence",
+      "paragraph_id": "P004",
+      "text": "The customer signs the agreement and pays for the first month.",
+      "span": {
+        "char_start": 708,
+        "char_end": 770,
+        "byte_start": 713,
+        "byte_end": 775,
+        "line_start": 15,
+        "line_end": 15
+      },
+      "paragraph_span": {
+        "char_start": 708,
+        "char_end": 1066,
+        "byte_start": 713,
+        "byte_end": 1071,
+        "line_start": 15,
+        "line_end": 19
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P004-S02",
+      "kind": "sentence",
+      "paragraph_id": "P004",
+      "text": "The amount is the\nprice of the selected package together with the additional services in the offer.",
+      "span": {
+        "char_start": 771,
+        "char_end": 870,
+        "byte_start": 776,
+        "byte_end": 875,
+        "line_start": 15,
+        "line_end": 16
+      },
+      "paragraph_span": {
+        "char_start": 708,
+        "char_end": 1066,
+        "byte_start": 713,
+        "byte_end": 1071,
+        "line_start": 15,
+        "line_end": 19
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P004-S03",
+      "kind": "sentence",
+      "paragraph_id": "P004",
+      "text": "An unsuccessful payment is not payment.",
+      "span": {
+        "char_start": 871,
+        "char_end": 910,
+        "byte_start": 876,
+        "byte_end": 915,
+        "line_start": 17,
+        "line_end": 17
+      },
+      "paragraph_span": {
+        "char_start": 708,
+        "char_end": 1066,
+        "byte_start": 713,
+        "byte_end": 1071,
+        "line_start": 15,
+        "line_end": 19
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P004-S04",
+      "kind": "sentence",
+      "paragraph_id": "P004",
+      "text": "A problem obtaining the signature does\nnot in itself mean that the customer has refused the contract.",
+      "span": {
+        "char_start": 911,
+        "char_end": 1012,
+        "byte_start": 916,
+        "byte_end": 1017,
+        "line_start": 17,
+        "line_end": 18
+      },
+      "paragraph_span": {
+        "char_start": 708,
+        "char_end": 1066,
+        "byte_start": 713,
+        "byte_end": 1071,
+        "line_start": 15,
+        "line_end": 19
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P004-S05",
+      "kind": "sentence",
+      "paragraph_id": "P004",
+      "text": "An explicit refusal\nends the order before fulfilment.",
+      "span": {
+        "char_start": 1013,
+        "char_end": 1066,
+        "byte_start": 1018,
+        "byte_end": 1071,
+        "line_start": 18,
+        "line_end": 19
+      },
+      "paragraph_span": {
+        "char_start": 708,
+        "char_end": 1066,
+        "byte_start": 713,
+        "byte_end": 1071,
+        "line_start": 15,
+        "line_end": 19
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P005-S01",
+      "kind": "sentence",
+      "paragraph_id": "P005",
+      "text": "Work is arranged for a period agreed with the customer.",
+      "span": {
+        "char_start": 1068,
+        "char_end": 1123,
+        "byte_start": 1073,
+        "byte_end": 1128,
+        "line_start": 21,
+        "line_end": 21
+      },
+      "paragraph_span": {
+        "char_start": 1068,
+        "char_end": 1386,
+        "byte_start": 1073,
+        "byte_end": 1391,
+        "line_start": 21,
+        "line_end": 24
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P005-S02",
+      "kind": "sentence",
+      "paragraph_id": "P005",
+      "text": "A date suggested on the\napplication is a preference.",
+      "span": {
+        "char_start": 1124,
+        "char_end": 1176,
+        "byte_start": 1129,
+        "byte_end": 1181,
+        "line_start": 21,
+        "line_end": 22
+      },
+      "paragraph_span": {
+        "char_start": 1068,
+        "char_end": 1386,
+        "byte_start": 1073,
+        "byte_end": 1391,
+        "line_start": 21,
+        "line_end": 24
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P005-S03",
+      "kind": "sentence",
+      "paragraph_id": "P005",
+      "text": "The company confirms the actual period after checking\nwhat work is required.",
+      "span": {
+        "char_start": 1177,
+        "char_end": 1253,
+        "byte_start": 1182,
+        "byte_end": 1258,
+        "line_start": 22,
+        "line_end": 23
+      },
+      "paragraph_span": {
+        "char_start": 1068,
+        "char_end": 1386,
+        "byte_start": 1073,
+        "byte_end": 1391,
+        "line_start": 21,
+        "line_end": 24
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P005-S04",
+      "kind": "sentence",
+      "paragraph_id": "P005",
+      "text": "A change to the agreed period must be explained to the\ncustomer and recorded.",
+      "span": {
+        "char_start": 1254,
+        "char_end": 1331,
+        "byte_start": 1259,
+        "byte_end": 1336,
+        "line_start": 23,
+        "line_end": 24
+      },
+      "paragraph_span": {
+        "char_start": 1068,
+        "char_end": 1386,
+        "byte_start": 1073,
+        "byte_end": 1391,
+        "line_start": 21,
+        "line_end": 24
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P005-S05",
+      "kind": "sentence",
+      "paragraph_id": "P005",
+      "text": "A missed date remains an obligation to be followed up.",
+      "span": {
+        "char_start": 1332,
+        "char_end": 1386,
+        "byte_start": 1337,
+        "byte_end": 1391,
+        "line_start": 24,
+        "line_end": 24
+      },
+      "paragraph_span": {
+        "char_start": 1068,
+        "char_end": 1386,
+        "byte_start": 1073,
+        "byte_end": 1391,
+        "line_start": 21,
+        "line_end": 24
+      },
+      "sentence_count_in_paragraph": 5
+    },
+    {
+      "id": "P006-S01",
+      "kind": "sentence",
+      "paragraph_id": "P006",
+      "text": "The connection order is complete when all services accepted by the customer have\nbeen provided.",
+      "span": {
+        "char_start": 1388,
+        "char_end": 1483,
+        "byte_start": 1393,
+        "byte_end": 1488,
+        "line_start": 26,
+        "line_end": 27
+      },
+      "paragraph_span": {
+        "char_start": 1388,
+        "char_end": 1706,
+        "byte_start": 1393,
+        "byte_end": 1711,
+        "line_start": 26,
+        "line_end": 29
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P006-S02",
+      "kind": "sentence",
+      "paragraph_id": "P006",
+      "text": "Where work remains outstanding, the operator must retain a record\nof the unfinished part and keep the customer informed.",
+      "span": {
+        "char_start": 1484,
+        "char_end": 1604,
+        "byte_start": 1489,
+        "byte_end": 1609,
+        "line_start": 27,
+        "line_end": 28
+      },
+      "paragraph_span": {
+        "char_start": 1388,
+        "char_end": 1706,
+        "byte_start": 1393,
+        "byte_end": 1711,
+        "line_start": 26,
+        "line_end": 29
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P006-S03",
+      "kind": "sentence",
+      "paragraph_id": "P006",
+      "text": "The customer account should\nshow what is available, even if the entire order cannot yet be completed.",
+      "span": {
+        "char_start": 1605,
+        "char_end": 1706,
+        "byte_start": 1610,
+        "byte_end": 1711,
+        "line_start": 28,
+        "line_end": 29
+      },
+      "paragraph_span": {
+        "char_start": 1388,
+        "char_end": 1706,
+        "byte_start": 1393,
+        "byte_end": 1711,
+        "line_start": 26,
+        "line_end": 29
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P007-S01",
+      "kind": "sentence",
+      "paragraph_id": "P007",
+      "text": "Before payment, an unfulfilled order may be cancelled following the customer's\ndecision.",
+      "span": {
+        "char_start": 1708,
+        "char_end": 1796,
+        "byte_start": 1713,
+        "byte_end": 1801,
+        "line_start": 31,
+        "line_end": 32
+      },
+      "paragraph_span": {
+        "char_start": 1708,
+        "char_end": 1991,
+        "byte_start": 1713,
+        "byte_end": 1996,
+        "line_start": 31,
+        "line_end": 34
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P007-S02",
+      "kind": "sentence",
+      "paragraph_id": "P007",
+      "text": "Once money has been received, cancellation requires a separate financial\narrangement.",
+      "span": {
+        "char_start": 1797,
+        "char_end": 1882,
+        "byte_start": 1802,
+        "byte_end": 1887,
+        "line_start": 32,
+        "line_end": 33
+      },
+      "paragraph_span": {
+        "char_start": 1708,
+        "char_end": 1991,
+        "byte_start": 1713,
+        "byte_end": 1996,
+        "line_start": 31,
+        "line_end": 34
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P007-S03",
+      "kind": "sentence",
+      "paragraph_id": "P007",
+      "text": "Refund handling is still being prepared; the ordinary cancellation\naction is not available for a paid order.",
+      "span": {
+        "char_start": 1883,
+        "char_end": 1991,
+        "byte_start": 1888,
+        "byte_end": 1996,
+        "line_start": 33,
+        "line_end": 34
+      },
+      "paragraph_span": {
+        "char_start": 1708,
+        "char_end": 1991,
+        "byte_start": 1713,
+        "byte_end": 1996,
+        "line_start": 31,
+        "line_end": 34
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P008-S01",
+      "kind": "sentence",
+      "paragraph_id": "P008",
+      "text": "Static-address availability depends on the available address resource.",
+      "span": {
+        "char_start": 1993,
+        "char_end": 2063,
+        "byte_start": 1998,
+        "byte_end": 2068,
+        "line_start": 36,
+        "line_end": 36
+      },
+      "paragraph_span": {
+        "char_start": 1993,
+        "char_end": 2218,
+        "byte_start": 1998,
+        "byte_end": 2223,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P008-S02",
+      "kind": "sentence",
+      "paragraph_id": "P008",
+      "text": "The initial\ncheck is not a reservation.",
+      "span": {
+        "char_start": 2064,
+        "char_end": 2103,
+        "byte_start": 2069,
+        "byte_end": 2108,
+        "line_start": 36,
+        "line_end": 37
+      },
+      "paragraph_span": {
+        "char_start": 1993,
+        "char_end": 2218,
+        "byte_start": 1998,
+        "byte_end": 2223,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "sentence_count_in_paragraph": 3
+    },
+    {
+      "id": "P008-S03",
+      "kind": "sentence",
+      "paragraph_id": "P008",
+      "text": "The agreed composition and amount remain relevant\nuntil a different arrangement has been accepted by the customer.",
+      "span": {
+        "char_start": 2104,
+        "char_end": 2218,
+        "byte_start": 2109,
+        "byte_end": 2223,
+        "line_start": 37,
+        "line_end": 38
+      },
+      "paragraph_span": {
+        "char_start": 1993,
+        "char_end": 2218,
+        "byte_start": 1998,
+        "byte_end": 2223,
+        "line_start": 36,
+        "line_end": 38
+      },
+      "sentence_count_in_paragraph": 3
+    }
+  ],
+  "separators": [
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 29,
+        "char_end": 31,
+        "byte_start": 34,
+        "byte_end": 36,
+        "line_start": 1,
+        "line_end": 2
+      }
+    },
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 108,
+        "char_end": 110,
+        "byte_start": 113,
+        "byte_end": 115,
+        "line_start": 3,
+        "line_end": 4
+      }
+    },
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 417,
+        "char_end": 419,
+        "byte_start": 422,
+        "byte_end": 424,
+        "line_start": 8,
+        "line_end": 9
+      }
+    },
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 706,
+        "char_end": 708,
+        "byte_start": 711,
+        "byte_end": 713,
+        "line_start": 13,
+        "line_end": 14
+      }
+    },
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 1066,
+        "char_end": 1068,
+        "byte_start": 1071,
+        "byte_end": 1073,
+        "line_start": 19,
+        "line_end": 20
+      }
+    },
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 1386,
+        "char_end": 1388,
+        "byte_start": 1391,
+        "byte_end": 1393,
+        "line_start": 24,
+        "line_end": 25
+      }
+    },
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 1706,
+        "char_end": 1708,
+        "byte_start": 1711,
+        "byte_end": 1713,
+        "line_start": 29,
+        "line_end": 30
+      }
+    },
+    {
+      "text": "\n\n",
+      "span": {
+        "char_start": 1991,
+        "char_end": 1993,
+        "byte_start": 1996,
+        "byte_end": 1998,
+        "line_start": 34,
+        "line_end": 35
+      }
+    },
+    {
+      "text": "\n",
+      "span": {
+        "char_start": 2218,
+        "char_end": 2219,
+        "byte_start": 2223,
+        "byte_end": 2224,
+        "line_start": 38,
+        "line_end": 38
+      }
+    }
+  ]
+}

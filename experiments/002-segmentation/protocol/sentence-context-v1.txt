@@ -1,0 +1,6 @@
+Mode sentence-context-v1.
+TARGET is one original sentence. CONTEXT is its entire containing paragraph,
+including the target. Use CONTEXT only to interpret TARGET. Do not extract claims
+whose action or relation belongs solely to another sentence in CONTEXT.
+The evidence quote must stay wholly within TARGET. Preserve unresolved references
+as unknown or ambiguous when the paragraph does not determine them.

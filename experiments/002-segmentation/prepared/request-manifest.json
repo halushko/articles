@@ -1,0 +1,774 @@
+[
+  {
+    "mode": "paragraph",
+    "target_id": "P001",
+    "target_span": {
+      "char_start": 31,
+      "char_end": 108,
+      "byte_start": 36,
+      "byte_end": 113,
+      "line_start": 3,
+      "line_end": 3
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P001.json",
+    "request_sha256": "96249196869cc7884dc337c7a6dda84d8b8e8d04ded6691c2d8390f0e5c13282"
+  },
+  {
+    "mode": "paragraph",
+    "target_id": "P002",
+    "target_span": {
+      "char_start": 110,
+      "char_end": 417,
+      "byte_start": 115,
+      "byte_end": 422,
+      "line_start": 5,
+      "line_end": 8
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P002.json",
+    "request_sha256": "bb5416580de82700f703d079d01bf56b180c9a1335b34802ddbcfe875561f337"
+  },
+  {
+    "mode": "paragraph",
+    "target_id": "P003",
+    "target_span": {
+      "char_start": 419,
+      "char_end": 706,
+      "byte_start": 424,
+      "byte_end": 711,
+      "line_start": 10,
+      "line_end": 13
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P003.json",
+    "request_sha256": "19e6586915440fda0a9b511a7782c3b0a45f15e1e49c7bbbf2a236ce438485ce"
+  },
+  {
+    "mode": "paragraph",
+    "target_id": "P004",
+    "target_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P004.json",
+    "request_sha256": "07a99f4ab895dc0c780b4fdd275a3c27257717c963fb04543140f33d97041a57"
+  },
+  {
+    "mode": "paragraph",
+    "target_id": "P005",
+    "target_span": {
+      "char_start": 1068,
+      "char_end": 1386,
+      "byte_start": 1073,
+      "byte_end": 1391,
+      "line_start": 21,
+      "line_end": 24
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P005.json",
+    "request_sha256": "6d420636585c29bd19bd4cf8272544600e8191ff2bad8d8574cb8bdc4b1595d7"
+  },
+  {
+    "mode": "paragraph",
+    "target_id": "P006",
+    "target_span": {
+      "char_start": 1388,
+      "char_end": 1706,
+      "byte_start": 1393,
+      "byte_end": 1711,
+      "line_start": 26,
+      "line_end": 29
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P006.json",
+    "request_sha256": "49a16d43ff86d69669933ecea52d3fd5e940b6605575f0aade5df7776fb70f53"
+  },
+  {
+    "mode": "paragraph",
+    "target_id": "P007",
+    "target_span": {
+      "char_start": 1708,
+      "char_end": 1991,
+      "byte_start": 1713,
+      "byte_end": 1996,
+      "line_start": 31,
+      "line_end": 34
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P007.json",
+    "request_sha256": "0cb1a0d96c42f39d2f1c2201bf8a8ec01f17ff011a52504d80ee39e4597bfc4e"
+  },
+  {
+    "mode": "paragraph",
+    "target_id": "P008",
+    "target_span": {
+      "char_start": 1993,
+      "char_end": 2218,
+      "byte_start": 1998,
+      "byte_end": 2223,
+      "line_start": 36,
+      "line_end": 38
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P008.json",
+    "request_sha256": "e5cddac8ad03ee6d8e1578e2bc74ad3d561b67bc31f6f2c6a0d515c3ec70aefa"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P001-S01",
+    "target_span": {
+      "char_start": 31,
+      "char_end": 64,
+      "byte_start": 36,
+      "byte_end": 69,
+      "line_start": 3,
+      "line_end": 3
+    },
+    "context_id": "P001",
+    "context_span": {
+      "char_start": 31,
+      "char_end": 108,
+      "byte_start": 36,
+      "byte_end": 113,
+      "line_start": 3,
+      "line_end": 3
+    },
+    "path": "requests/sentence/P001-S01.json",
+    "request_sha256": "aa670811cc7475cbb5428d03ceafb939732f21b0bcb2ada8e5294c43ca81fbd7"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P001-S02",
+    "target_span": {
+      "char_start": 65,
+      "char_end": 108,
+      "byte_start": 70,
+      "byte_end": 113,
+      "line_start": 3,
+      "line_end": 3
+    },
+    "context_id": "P001",
+    "context_span": {
+      "char_start": 31,
+      "char_end": 108,
+      "byte_start": 36,
+      "byte_end": 113,
+      "line_start": 3,
+      "line_end": 3
+    },
+    "path": "requests/sentence/P001-S02.json",
+    "request_sha256": "c417183272968c8c1d9db8796a990cf027ccba8545132b089d873992e6ca0e42"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P002-S01",
+    "target_span": {
+      "char_start": 110,
+      "char_end": 169,
+      "byte_start": 115,
+      "byte_end": 174,
+      "line_start": 5,
+      "line_end": 5
+    },
+    "context_id": "P002",
+    "context_span": {
+      "char_start": 110,
+      "char_end": 417,
+      "byte_start": 115,
+      "byte_end": 422,
+      "line_start": 5,
+      "line_end": 8
+    },
+    "path": "requests/sentence/P002-S01.json",
+    "request_sha256": "b0a6c7922d89b300f97185e2420e6b737d8e3141e4d5b398f824193005ada68a"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P002-S02",
+    "target_span": {
+      "char_start": 170,
+      "char_end": 283,
+      "byte_start": 175,
+      "byte_end": 288,
+      "line_start": 5,
+      "line_end": 7
+    },
+    "context_id": "P002",
+    "context_span": {
+      "char_start": 110,
+      "char_end": 417,
+      "byte_start": 115,
+      "byte_end": 422,
+      "line_start": 5,
+      "line_end": 8
+    },
+    "path": "requests/sentence/P002-S02.json",
+    "request_sha256": "e5b3b391d5c2517049c1c111d4d74981e4832182f485f7eb5a38441c5a1d4962"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P002-S03",
+    "target_span": {
+      "char_start": 284,
+      "char_end": 344,
+      "byte_start": 289,
+      "byte_end": 349,
+      "line_start": 7,
+      "line_end": 7
+    },
+    "context_id": "P002",
+    "context_span": {
+      "char_start": 110,
+      "char_end": 417,
+      "byte_start": 115,
+      "byte_end": 422,
+      "line_start": 5,
+      "line_end": 8
+    },
+    "path": "requests/sentence/P002-S03.json",
+    "request_sha256": "5935950fd2198c0b1a9f1d8bdf120f71122776eebfdb508f0c6332ae7a69c6bb"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P002-S04",
+    "target_span": {
+      "char_start": 345,
+      "char_end": 417,
+      "byte_start": 350,
+      "byte_end": 422,
+      "line_start": 8,
+      "line_end": 8
+    },
+    "context_id": "P002",
+    "context_span": {
+      "char_start": 110,
+      "char_end": 417,
+      "byte_start": 115,
+      "byte_end": 422,
+      "line_start": 5,
+      "line_end": 8
+    },
+    "path": "requests/sentence/P002-S04.json",
+    "request_sha256": "ba6ea8f9b726257ed0acbb72c369ff074bc0eaa027431f6af4367e84c160f92f"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P003-S01",
+    "target_span": {
+      "char_start": 419,
+      "char_end": 486,
+      "byte_start": 424,
+      "byte_end": 491,
+      "line_start": 10,
+      "line_end": 10
+    },
+    "context_id": "P003",
+    "context_span": {
+      "char_start": 419,
+      "char_end": 706,
+      "byte_start": 424,
+      "byte_end": 711,
+      "line_start": 10,
+      "line_end": 13
+    },
+    "path": "requests/sentence/P003-S01.json",
+    "request_sha256": "fa861d9f37da2cbc917c0680f5f4b491e939978fe39f82799796b230ed0df499"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P003-S02",
+    "target_span": {
+      "char_start": 487,
+      "char_end": 609,
+      "byte_start": 492,
+      "byte_end": 614,
+      "line_start": 10,
+      "line_end": 12
+    },
+    "context_id": "P003",
+    "context_span": {
+      "char_start": 419,
+      "char_end": 706,
+      "byte_start": 424,
+      "byte_end": 711,
+      "line_start": 10,
+      "line_end": 13
+    },
+    "path": "requests/sentence/P003-S02.json",
+    "request_sha256": "e1183677d75c2df6d6d37ac991f41ebe0df1e6645daccad8c1204a79797d5804"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P003-S03",
+    "target_span": {
+      "char_start": 610,
+      "char_end": 706,
+      "byte_start": 615,
+      "byte_end": 711,
+      "line_start": 12,
+      "line_end": 13
+    },
+    "context_id": "P003",
+    "context_span": {
+      "char_start": 419,
+      "char_end": 706,
+      "byte_start": 424,
+      "byte_end": 711,
+      "line_start": 10,
+      "line_end": 13
+    },
+    "path": "requests/sentence/P003-S03.json",
+    "request_sha256": "f38d0720a33372208f53075a9635c23a52c6352f771250df6f9af390bdf65124"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P004-S01",
+    "target_span": {
+      "char_start": 708,
+      "char_end": 770,
+      "byte_start": 713,
+      "byte_end": 775,
+      "line_start": 15,
+      "line_end": 15
+    },
+    "context_id": "P004",
+    "context_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "path": "requests/sentence/P004-S01.json",
+    "request_sha256": "c2e7f31ce81b4eb0b640930d1a0520e34af330c0e5b0fbde733525bb54f4cd60"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P004-S02",
+    "target_span": {
+      "char_start": 771,
+      "char_end": 870,
+      "byte_start": 776,
+      "byte_end": 875,
+      "line_start": 15,
+      "line_end": 16
+    },
+    "context_id": "P004",
+    "context_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "path": "requests/sentence/P004-S02.json",
+    "request_sha256": "33c153130e76ef07bf8d8f0cbc422eff438aca27f7c4f373f1fea18b8b7bcab7"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P004-S03",
+    "target_span": {
+      "char_start": 871,
+      "char_end": 910,
+      "byte_start": 876,
+      "byte_end": 915,
+      "line_start": 17,
+      "line_end": 17
+    },
+    "context_id": "P004",
+    "context_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "path": "requests/sentence/P004-S03.json",
+    "request_sha256": "7929d74acf1a6fd99035fbb07178ba6943c49512127153ab3fea14e91ed00a86"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P004-S04",
+    "target_span": {
+      "char_start": 911,
+      "char_end": 1012,
+      "byte_start": 916,
+      "byte_end": 1017,
+      "line_start": 17,
+      "line_end": 18
+    },
+    "context_id": "P004",
+    "context_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "path": "requests/sentence/P004-S04.json",
+    "request_sha256": "0303ee6af1834068c120af6c06098896766feac4fcaa0106a766112bfad82b57"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P004-S05",
+    "target_span": {
+      "char_start": 1013,
+      "char_end": 1066,
+      "byte_start": 1018,
+      "byte_end": 1071,
+      "line_start": 18,
+      "line_end": 19
+    },
+    "context_id": "P004",
+    "context_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "path": "requests/sentence/P004-S05.json",
+    "request_sha256": "3950b8082a46f50b1d572cb6774d130a8f1db41bd75449424340a122a59de764"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P005-S01",
+    "target_span": {
+      "char_start": 1068,
+      "char_end": 1123,
+      "byte_start": 1073,
+      "byte_end": 1128,
+      "line_start": 21,
+      "line_end": 21
+    },
+    "context_id": "P005",
+    "context_span": {
+      "char_start": 1068,
+      "char_end": 1386,
+      "byte_start": 1073,
+      "byte_end": 1391,
+      "line_start": 21,
+      "line_end": 24
+    },
+    "path": "requests/sentence/P005-S01.json",
+    "request_sha256": "4d198984a79d5779158c27033a10b082bc28e0ad4e5a93f90a76fb4aa1633826"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P005-S02",
+    "target_span": {
+      "char_start": 1124,
+      "char_end": 1176,
+      "byte_start": 1129,
+      "byte_end": 1181,
+      "line_start": 21,
+      "line_end": 22
+    },
+    "context_id": "P005",
+    "context_span": {
+      "char_start": 1068,
+      "char_end": 1386,
+      "byte_start": 1073,
+      "byte_end": 1391,
+      "line_start": 21,
+      "line_end": 24
+    },
+    "path": "requests/sentence/P005-S02.json",
+    "request_sha256": "26fb5a168c772632f3918206c9d86010a89c58340d8dcec18e5f4db14b42d0bc"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P005-S03",
+    "target_span": {
+      "char_start": 1177,
+      "char_end": 1253,
+      "byte_start": 1182,
+      "byte_end": 1258,
+      "line_start": 22,
+      "line_end": 23
+    },
+    "context_id": "P005",
+    "context_span": {
+      "char_start": 1068,
+      "char_end": 1386,
+      "byte_start": 1073,
+      "byte_end": 1391,
+      "line_start": 21,
+      "line_end": 24
+    },
+    "path": "requests/sentence/P005-S03.json",
+    "request_sha256": "57e4fb53b7dc185fd7cd531a77fd23cc0d6bc8b2d0cf16c557cc33bf878fa2eb"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P005-S04",
+    "target_span": {
+      "char_start": 1254,
+      "char_end": 1331,
+      "byte_start": 1259,
+      "byte_end": 1336,
+      "line_start": 23,
+      "line_end": 24
+    },
+    "context_id": "P005",
+    "context_span": {
+      "char_start": 1068,
+      "char_end": 1386,
+      "byte_start": 1073,
+      "byte_end": 1391,
+      "line_start": 21,
+      "line_end": 24
+    },
+    "path": "requests/sentence/P005-S04.json",
+    "request_sha256": "3d0e1655f63acefef78d00a12b1809d4dc47467b2cf0e9b5318d11d8fae834c4"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P005-S05",
+    "target_span": {
+      "char_start": 1332,
+      "char_end": 1386,
+      "byte_start": 1337,
+      "byte_end": 1391,
+      "line_start": 24,
+      "line_end": 24
+    },
+    "context_id": "P005",
+    "context_span": {
+      "char_start": 1068,
+      "char_end": 1386,
+      "byte_start": 1073,
+      "byte_end": 1391,
+      "line_start": 21,
+      "line_end": 24
+    },
+    "path": "requests/sentence/P005-S05.json",
+    "request_sha256": "ea5f28c92d9cde907560271e75378ba54f71a4bc77e61c4819447c46341ea65d"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P006-S01",
+    "target_span": {
+      "char_start": 1388,
+      "char_end": 1483,
+      "byte_start": 1393,
+      "byte_end": 1488,
+      "line_start": 26,
+      "line_end": 27
+    },
+    "context_id": "P006",
+    "context_span": {
+      "char_start": 1388,
+      "char_end": 1706,
+      "byte_start": 1393,
+      "byte_end": 1711,
+      "line_start": 26,
+      "line_end": 29
+    },
+    "path": "requests/sentence/P006-S01.json",
+    "request_sha256": "bbdc1a1f46a8478d081ffd470e71ec1ca0038dc6f7cb4b82edb95d45e606f6be"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P006-S02",
+    "target_span": {
+      "char_start": 1484,
+      "char_end": 1604,
+      "byte_start": 1489,
+      "byte_end": 1609,
+      "line_start": 27,
+      "line_end": 28
+    },
+    "context_id": "P006",
+    "context_span": {
+      "char_start": 1388,
+      "char_end": 1706,
+      "byte_start": 1393,
+      "byte_end": 1711,
+      "line_start": 26,
+      "line_end": 29
+    },
+    "path": "requests/sentence/P006-S02.json",
+    "request_sha256": "4bb0a498f1a7f176b299d913a27cd52f6b78d198f7f07ced98615414e41a21a4"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P006-S03",
+    "target_span": {
+      "char_start": 1605,
+      "char_end": 1706,
+      "byte_start": 1610,
+      "byte_end": 1711,
+      "line_start": 28,
+      "line_end": 29
+    },
+    "context_id": "P006",
+    "context_span": {
+      "char_start": 1388,
+      "char_end": 1706,
+      "byte_start": 1393,
+      "byte_end": 1711,
+      "line_start": 26,
+      "line_end": 29
+    },
+    "path": "requests/sentence/P006-S03.json",
+    "request_sha256": "cc94a099973e5bc622b668035af6ae2ad79d51e6e73fbeb2fe921ed1eea51105"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P007-S01",
+    "target_span": {
+      "char_start": 1708,
+      "char_end": 1796,
+      "byte_start": 1713,
+      "byte_end": 1801,
+      "line_start": 31,
+      "line_end": 32
+    },
+    "context_id": "P007",
+    "context_span": {
+      "char_start": 1708,
+      "char_end": 1991,
+      "byte_start": 1713,
+      "byte_end": 1996,
+      "line_start": 31,
+      "line_end": 34
+    },
+    "path": "requests/sentence/P007-S01.json",
+    "request_sha256": "cdd7c41814e79d3052e4d298af6217770474740872da9314eaab902c0ccd2722"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P007-S02",
+    "target_span": {
+      "char_start": 1797,
+      "char_end": 1882,
+      "byte_start": 1802,
+      "byte_end": 1887,
+      "line_start": 32,
+      "line_end": 33
+    },
+    "context_id": "P007",
+    "context_span": {
+      "char_start": 1708,
+      "char_end": 1991,
+      "byte_start": 1713,
+      "byte_end": 1996,
+      "line_start": 31,
+      "line_end": 34
+    },
+    "path": "requests/sentence/P007-S02.json",
+    "request_sha256": "bb8c1669e020cbe9380abc08157d55c1773e4b186253299f3fa19d6c096dedc5"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P007-S03",
+    "target_span": {
+      "char_start": 1883,
+      "char_end": 1991,
+      "byte_start": 1888,
+      "byte_end": 1996,
+      "line_start": 33,
+      "line_end": 34
+    },
+    "context_id": "P007",
+    "context_span": {
+      "char_start": 1708,
+      "char_end": 1991,
+      "byte_start": 1713,
+      "byte_end": 1996,
+      "line_start": 31,
+      "line_end": 34
+    },
+    "path": "requests/sentence/P007-S03.json",
+    "request_sha256": "db3ae4320ec562c516c4b9f1fb2c1acc32df902022833ce36c43938893ea4fbd"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P008-S01",
+    "target_span": {
+      "char_start": 1993,
+      "char_end": 2063,
+      "byte_start": 1998,
+      "byte_end": 2068,
+      "line_start": 36,
+      "line_end": 36
+    },
+    "context_id": "P008",
+    "context_span": {
+      "char_start": 1993,
+      "char_end": 2218,
+      "byte_start": 1998,
+      "byte_end": 2223,
+      "line_start": 36,
+      "line_end": 38
+    },
+    "path": "requests/sentence/P008-S01.json",
+    "request_sha256": "f409e7819954ed6593bece42c7f13e9c6a6d144658b93d41af8b6f9518890c3e"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P008-S02",
+    "target_span": {
+      "char_start": 2064,
+      "char_end": 2103,
+      "byte_start": 2069,
+      "byte_end": 2108,
+      "line_start": 36,
+      "line_end": 37
+    },
+    "context_id": "P008",
+    "context_span": {
+      "char_start": 1993,
+      "char_end": 2218,
+      "byte_start": 1998,
+      "byte_end": 2223,
+      "line_start": 36,
+      "line_end": 38
+    },
+    "path": "requests/sentence/P008-S02.json",
+    "request_sha256": "818cf2a165ce0bf85719161e3777ef829273517a2f8d539d6aef54a52ca227b4"
+  },
+  {
+    "mode": "sentence",
+    "target_id": "P008-S03",
+    "target_span": {
+      "char_start": 2104,
+      "char_end": 2218,
+      "byte_start": 2109,
+      "byte_end": 2223,
+      "line_start": 37,
+      "line_end": 38
+    },
+    "context_id": "P008",
+    "context_span": {
+      "char_start": 1993,
+      "char_end": 2218,
+      "byte_start": 1998,
+      "byte_end": 2223,
+      "line_start": 36,
+      "line_end": 38
+    },
+    "path": "requests/sentence/P008-S03.json",
+    "request_sha256": "e54e120fd2d87b0bf83b9a98476ea38ee215b62f576f05b9aaa11b90687ce026"
+  }
+]

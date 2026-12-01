@@ -1,0 +1,4 @@
+Mode paragraph-v1.
+TARGET is the entire original paragraph. No additional source context is supplied.
+Read the whole target and extract its distinct claims. Do not infer missing
+participants, decisions, conditions, results or dates from an unseen document.

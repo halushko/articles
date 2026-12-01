@@ -1,0 +1,80 @@
+{
+  "repository": "https://github.com/halushko/articles",
+  "branch": "2026-06-sermentation",
+  "commit": "32d46b055c4d2dcbf01d92a3c87c3e49971c7328",
+  "policy": "Unmodified standard-library segmenter and dependencies. Optional CLI/unstructured integration excluded.",
+  "files": [
+    {
+      "original_path": "src/fragment_segmenter/__init__.py",
+      "vendored_path": "vendor/fragment_segmenter/__init__.py",
+      "git_blob": "116a1d2bf9ec4334e27566daab0b311fcb650fd5",
+      "sha256": "00c0e4f48a09023bd102a47b660b129385c853b81eb6b17ceb1ad518e35f2919"
+    },
+    {
+      "original_path": "src/fragment_segmenter/detectors.py",
+      "vendored_path": "vendor/fragment_segmenter/detectors.py",
+      "git_blob": "4e008ec33d327b5a8454d14ba568f7c6fe7f30ad",
+      "sha256": "5dd63ff63890ddea10a083683bf88b9206f194a3c981693878694c4309427d6e"
+    },
+    {
+      "original_path": "src/fragment_segmenter/fragment_factory.py",
+      "vendored_path": "vendor/fragment_segmenter/fragment_factory.py",
+      "git_blob": "4c646df7fadd2c4917e5856e910b2c3a324d28c0",
+      "sha256": "8f77d44cde95cb5335dfe4134a737a14ded27855438d3496c49bceecc9011889"
+    },
+    {
+      "original_path": "src/fragment_segmenter/models.py",
+      "vendored_path": "vendor/fragment_segmenter/models.py",
+      "git_blob": "1eb4e69355e9c4ecb8ee4ca2ee2689510799e85e",
+      "sha256": "a4af1185a61e43993baa025f100dd30083b4f38a292ce2b3640dba902ac53e28"
+    },
+    {
+      "original_path": "src/fragment_segmenter/normalizer.py",
+      "vendored_path": "vendor/fragment_segmenter/normalizer.py",
+      "git_blob": "bad21f8bb1cfbe366cc2bdfc57084d211a6bbe53",
+      "sha256": "ccac993d2244e193955e92f48f470430925efb61dc9ce59ec780610a45cf6f0d"
+    },
+    {
+      "original_path": "src/fragment_segmenter/partitioners/__init__.py",
+      "vendored_path": "vendor/fragment_segmenter/partitioners/__init__.py",
+      "git_blob": "722f8e1ac6827e5355127cccd7815e3146528d54",
+      "sha256": "f6146ddce2d00f159d6473b3d00247e2313b6cdcea06f5876940c4ad3dede17b"
+    },
+    {
+      "original_path": "src/fragment_segmenter/partitioners/base.py",
+      "vendored_path": "vendor/fragment_segmenter/partitioners/base.py",
+      "git_blob": "d3689125c90c4d3ddf74e615657aa5cb42053a34",
+      "sha256": "718a281975213dcf4a21feb21e88452c8a5cc106c21cf2c9f556d777f8b6c6d8"
+    },
+    {
+      "original_path": "src/fragment_segmenter/partitioners/markdown_rule.py",
+      "vendored_path": "vendor/fragment_segmenter/partitioners/markdown_rule.py",
+      "git_blob": "64c052ff342b8ee529e0b2487040ed1c4e58755a",
+      "sha256": "4ed0c3fdca2a1d02e455cdd33b84383c4be817fc1db3f765ccefc879a2b7d3f2"
+    },
+    {
+      "original_path": "src/fragment_segmenter/partitioners/plain_text.py",
+      "vendored_path": "vendor/fragment_segmenter/partitioners/plain_text.py",
+      "git_blob": "3690baeeed3367b1812db368aaf937e142a3428a",
+      "sha256": "61e55e9482775c4bc3dccdda32bce3387816f5c1acddd162b9e6f767ffd30b2b"
+    },
+    {
+      "original_path": "src/fragment_segmenter/process_splitter.py",
+      "vendored_path": "vendor/fragment_segmenter/process_splitter.py",
+      "git_blob": "e4f561c97b2f670b96012173d2e3a2680336e6a4",
+      "sha256": "d5adbe53cd65104dd0d4f5e6fec1f1f6dadd3306621c72764d444fad30e4fa16"
+    },
+    {
+      "original_path": "src/fragment_segmenter/segmenter.py",
+      "vendored_path": "vendor/fragment_segmenter/segmenter.py",
+      "git_blob": "e574d15de08e055f0e7500cc792119ce7a2db58a",
+      "sha256": "e949f310dd772b38588521430ec6d50e3c8ef9e11cf70bc3e72ff38d5f292efd"
+    },
+    {
+      "original_path": "src/fragment_segmenter/sentence_splitter.py",
+      "vendored_path": "vendor/fragment_segmenter/sentence_splitter.py",
+      "git_blob": "7dfe2988c4b34b8efa81b17b752c3823391050da",
+      "sha256": "2b7e2bdeead9ff203d612a905c5986ebbd5a3422f7a7d58f959abc1dda80bde3"
+    }
+  ]
+}

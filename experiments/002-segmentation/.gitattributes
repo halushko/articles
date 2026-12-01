@@ -1,0 +1,4 @@
+source/* -text
+protocol/* -text
+vendor/**/*.py -text
+prepared/**/*.json -text
