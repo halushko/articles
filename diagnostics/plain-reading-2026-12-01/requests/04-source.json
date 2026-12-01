@@ -1,0 +1,15 @@
+{
+  "source_path": "experiments/004-local-reference-context/source/corpus/connection-catch-up.md",
+  "source_sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26",
+  "span": {
+    "char_start": 1270,
+    "char_end": 1458,
+    "byte_start": 1270,
+    "byte_end": 1458,
+    "line_start": 28,
+    "line_end": 31
+  },
+  "comparison_condition": "D02/C",
+  "source_commit": "3d6207c61829dd0f1d045a946d5bab865af6b631",
+  "question": "What does Sales agree to here, and what remains unclear?"
+}

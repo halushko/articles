@@ -1,0 +1,77 @@
+{
+  "version": "plain-diagnostic-v1",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "786f1c95b5abb0636c7452f83c464578c84c5dd2a573822458a05699090795a2"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b"
+    },
+    {
+      "path": "PRELIMINARY_CRITERIA.md",
+      "sha256": "6388780708843fc66cf5cebcba9b49904ab20f127a310e55bb653d050c2ebc38"
+    },
+    {
+      "path": "request-manifest.json",
+      "sha256": "b22cb6387d0178dfd2130060ce1f2f5f37742f7e37e6555cbf23162771e126fa"
+    },
+    {
+      "path": "requests/01-source.json",
+      "sha256": "35e03064ea1ad8fceb1a17debdfd59292228a9e4b7ad2f3c2f4d5f09467c5fc7"
+    },
+    {
+      "path": "requests/01-text.txt",
+      "sha256": "489ae177e5778876ea37117244b6ba538217d92574d6d6f39a18b0a680625549"
+    },
+    {
+      "path": "requests/01.json",
+      "sha256": "a1d1f530cd99acae2c8c96bd708988bf1d1c40f62a4cf6d3359439c5c771c994"
+    },
+    {
+      "path": "requests/02-source.json",
+      "sha256": "338951ecfcf22aa962fc404ff508cf2fabba62df4234eb2b48e407315a0ff6bc"
+    },
+    {
+      "path": "requests/02-text.txt",
+      "sha256": "bf5cce253816918c07c1548f51240effc80e403edd6f3853746d023163942fc2"
+    },
+    {
+      "path": "requests/02.json",
+      "sha256": "b79d4d50a845dce7d65828405fc6a07bcba1e928873a31faaf7a174de8b54bb8"
+    },
+    {
+      "path": "requests/03-source.json",
+      "sha256": "ac44357d2974626b6f9f38ed5b2b8faf47bf014e0eabcde4c3dc472a332f8424"
+    },
+    {
+      "path": "requests/03-text.txt",
+      "sha256": "843f1dcd6a81a0285a039f5cf893782f36160752e99b3730f5623ffaf6e12fd9"
+    },
+    {
+      "path": "requests/03.json",
+      "sha256": "6bdba4c14a8f4dc1ceb22e2911c2da42ee6e48086bfccf01f27239a43d718424"
+    },
+    {
+      "path": "requests/04-source.json",
+      "sha256": "7a63cea12d4e49f433425cd460747fe293bc7c992f044076e321579257dc09c9"
+    },
+    {
+      "path": "requests/04-text.txt",
+      "sha256": "33e51c27384fc1637eff6bd1a7056489b996ec8ad3b2ea8808a8b2a23df551fe"
+    },
+    {
+      "path": "requests/04.json",
+      "sha256": "8666c58a6e6f7d6ea44ad1e63354e7e4b0719b676b903bbcdb8b9e8495cc5b03"
+    },
+    {
+      "path": "run_once.py",
+      "sha256": "7e6d0e34270d37b0c27885d50ae3e1673ea8d1b00507352aecd1a1900710bba6"
+    },
+    {
+      "path": "settings.json",
+      "sha256": "777c562b68a59ccc47a40c09954d3696b39701317d8d6445f4b59f0356b1e044"
+    }
+  ]
+}

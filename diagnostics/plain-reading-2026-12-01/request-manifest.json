@@ -1,0 +1,26 @@
+[
+  {
+    "case": "01",
+    "request_path": "requests/01.json",
+    "sha256": "a1d1f530cd99acae2c8c96bd708988bf1d1c40f62a4cf6d3359439c5c771c994",
+    "comparison_condition": "D01/A"
+  },
+  {
+    "case": "02",
+    "request_path": "requests/02.json",
+    "sha256": "b79d4d50a845dce7d65828405fc6a07bcba1e928873a31faaf7a174de8b54bb8",
+    "comparison_condition": "D01/B"
+  },
+  {
+    "case": "03",
+    "request_path": "requests/03.json",
+    "sha256": "6bdba4c14a8f4dc1ceb22e2911c2da42ee6e48086bfccf01f27239a43d718424",
+    "comparison_condition": "S01/A"
+  },
+  {
+    "case": "04",
+    "request_path": "requests/04.json",
+    "sha256": "8666c58a6e6f7d6ea44ad1e63354e7e4b0719b676b903bbcdb8b9e8495cc5b03",
+    "comparison_condition": "D02/C"
+  }
+]
