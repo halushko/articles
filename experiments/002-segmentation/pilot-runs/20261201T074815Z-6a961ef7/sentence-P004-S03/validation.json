@@ -1,0 +1,40 @@
+{
+  "links": [
+    {
+      "claim_index": 0,
+      "claim_id": "sentence-P004-S03-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "unique",
+      "matches": [
+        {
+          "start_char": 871,
+          "end_char": 910,
+          "start_byte": 876,
+          "end_byte": 915,
+          "start_line": 17,
+          "end_line": 17
+        }
+      ],
+      "target_matches": [
+        {
+          "start_char": 871,
+          "end_char": 910,
+          "start_byte": 876,
+          "end_byte": 915,
+          "start_line": 17,
+          "end_line": 17
+        }
+      ]
+    }
+  ],
+  "claim_count": 1,
+  "quote_supported_count": 1,
+  "semantics_reviewed": false,
+  "position_convention": "zero-based Unicode code points / UTF-8 bytes; end-exclusive; lines one-based",
+  "exact_source_count": 1,
+  "exact_target_count": 1,
+  "schema_valid": true,
+  "errors": [],
+  "json_valid": true,
+  "passed": true
+}

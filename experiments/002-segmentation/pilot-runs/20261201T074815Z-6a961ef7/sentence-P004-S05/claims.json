@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "participant": null,
+      "speaker": "the document",
+      "action": "refuse",
+      "object": "the order",
+      "condition": "the customer has refused the contract",
+      "result": "the order is not fulfilled",
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "An explicit refusal ends the order before fulfilment.",
+      "unknowns": [],
+      "ambiguities": []
+    }
+  ]
+}

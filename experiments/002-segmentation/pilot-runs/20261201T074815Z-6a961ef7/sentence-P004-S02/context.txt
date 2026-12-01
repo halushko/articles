@@ -1,0 +1,5 @@
+The customer signs the agreement and pays for the first month. The amount is the
+price of the selected package together with the additional services in the offer.
+An unsuccessful payment is not payment. A problem obtaining the signature does
+not in itself mean that the customer has refused the contract. An explicit refusal
+ends the order before fulfilment.

@@ -1,0 +1,21 @@
+{
+    "claims": [
+        {
+            "participant": null,
+            "speaker": "the document",
+            "action": "define",
+            "object": "amount",
+            "condition": "the amount is defined",
+            "result": "the amount is the price of the selected package together with the additional services in the offer",
+            "negation": null,
+            "modality": null,
+            "statement_type": "definition",
+            "decision_status": null,
+            "temporal_scope": null,
+            "scope": null,
+            "quote": "The amount is the price of the selected package together with the additional services in the offer.",
+            "unknowns": [],
+            "ambiguities": []
+        }
+    ]
+}

@@ -1,0 +1,73 @@
+{
+  "request_id": "sentence-P004-S04",
+  "mode": "sentence",
+  "started_at": "2026-12-01T07:50:35.437Z",
+  "request_sha256": "0303ee6af1834068c120af6c06098896766feac4fcaa0106a766112bfad82b57",
+  "selection": {
+    "mode": "sentence",
+    "target_id": "P004-S04",
+    "target_span": {
+      "char_start": 911,
+      "char_end": 1012,
+      "byte_start": 916,
+      "byte_end": 1017,
+      "line_start": 17,
+      "line_end": 18
+    },
+    "context_id": "P004",
+    "context_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "path": "requests/sentence/P004-S04.json",
+    "request_sha256": "0303ee6af1834068c120af6c06098896766feac4fcaa0106a766112bfad82b57"
+  },
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "generation_parameters": {
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 6144,
+      "num_thread": 8,
+      "num_batch": 128,
+      "num_gpu": 0,
+      "top_k": 1,
+      "top_p": 1,
+      "repeat_penalty": 1.0
+    },
+    "think": false,
+    "stream": false,
+    "keep_alive": "10m"
+  },
+  "timeout_seconds": 1200,
+  "inference_attempts": 1,
+  "http_status": 200,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:50:48 GMT",
+    "Content-Length": "1169",
+    "Connection": "close"
+  },
+  "ended_at": "2026-12-01T07:50:48.152Z",
+  "wall_seconds": 13.003259,
+  "response_sha256": "cd94bebfad64aa2f445394fe028ae1e647d825509207d36f98345733abd16421",
+  "ollama_metrics": {
+    "created_at": "2026-12-01T07:50:48.148563084Z",
+    "done": true,
+    "done_reason": "stop",
+    "load_duration": 2058517,
+    "prompt_eval_count": 1549,
+    "prompt_eval_duration": 1757343000,
+    "eval_count": 157,
+    "eval_duration": 11211510000,
+    "total_duration": 12998036509
+  }
+}

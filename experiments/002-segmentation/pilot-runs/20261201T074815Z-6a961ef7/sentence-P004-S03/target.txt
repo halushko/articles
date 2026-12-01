@@ -1,0 +1,1 @@
+An unsuccessful payment is not payment.

@@ -1,0 +1,29 @@
+{
+  "links": [
+    {
+      "claim_index": 0,
+      "claim_id": "sentence-P004-S02-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  ],
+  "claim_count": 1,
+  "quote_supported_count": 0,
+  "semantics_reviewed": false,
+  "position_convention": "zero-based Unicode code points / UTF-8 bytes; end-exclusive; lines one-based",
+  "exact_source_count": 0,
+  "exact_target_count": 0,
+  "schema_valid": true,
+  "errors": [
+    {
+      "kind": "quote_not_found",
+      "claim_index": 0,
+      "quote": "The amount is the price of the selected package together with the additional services in the offer.",
+      "message": "No nonempty exact contiguous occurrence in the associated source."
+    }
+  ],
+  "json_valid": true,
+  "passed": false
+}

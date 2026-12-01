@@ -1,0 +1,45 @@
+{
+  "request_id": "paragraph-P004",
+  "mode": "paragraph",
+  "started_at": "2026-12-01T07:48:15.537Z",
+  "request_sha256": "07a99f4ab895dc0c780b4fdd275a3c27257717c963fb04543140f33d97041a57",
+  "selection": {
+    "mode": "paragraph",
+    "target_id": "P004",
+    "target_span": {
+      "char_start": 708,
+      "char_end": 1066,
+      "byte_start": 713,
+      "byte_end": 1071,
+      "line_start": 15,
+      "line_end": 19
+    },
+    "context_id": null,
+    "context_span": null,
+    "path": "requests/paragraph/P004.json",
+    "request_sha256": "07a99f4ab895dc0c780b4fdd275a3c27257717c963fb04543140f33d97041a57"
+  },
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "generation_parameters": {
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 6144,
+      "num_thread": 8,
+      "num_batch": 128,
+      "num_gpu": 0,
+      "top_k": 1,
+      "top_p": 1,
+      "repeat_penalty": 1.0
+    },
+    "think": false,
+    "stream": false,
+    "keep_alive": "10m"
+  },
+  "timeout_seconds": 1200,
+  "inference_attempts": 1
+}

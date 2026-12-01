@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "participant": "customer",
+      "speaker": "the system",
+      "action": "signs",
+      "object": "the agreement",
+      "condition": "the customer has signed the agreement and paid for the first month",
+      "result": "the customer has paid for the first month",
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The customer signs the agreement and pays for the first month.",
+      "unknowns": [],
+      "ambiguities": []
+    }
+  ]
+}

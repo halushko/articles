@@ -1,0 +1,56 @@
+{
+  "integrity_passed": true,
+  "source_bytes_match": true,
+  "requests_checked": [
+    {
+      "request_id": "paragraph-P004",
+      "request_bytes_match_frozen": true,
+      "response_hash_valid": true,
+      "parsed_claims_match_response": true,
+      "recomputed_source_and_target_links_match": true,
+      "token_counts_match_response": true
+    },
+    {
+      "request_id": "sentence-P004-S01",
+      "request_bytes_match_frozen": true,
+      "response_hash_valid": true,
+      "parsed_claims_match_response": true,
+      "recomputed_source_and_target_links_match": true,
+      "token_counts_match_response": true
+    },
+    {
+      "request_id": "sentence-P004-S02",
+      "request_bytes_match_frozen": true,
+      "response_hash_valid": true,
+      "parsed_claims_match_response": true,
+      "recomputed_source_and_target_links_match": true,
+      "token_counts_match_response": true
+    },
+    {
+      "request_id": "sentence-P004-S03",
+      "request_bytes_match_frozen": true,
+      "response_hash_valid": true,
+      "parsed_claims_match_response": true,
+      "recomputed_source_and_target_links_match": true,
+      "token_counts_match_response": true
+    },
+    {
+      "request_id": "sentence-P004-S04",
+      "request_bytes_match_frozen": true,
+      "response_hash_valid": true,
+      "parsed_claims_match_response": true,
+      "recomputed_source_and_target_links_match": true,
+      "token_counts_match_response": true
+    },
+    {
+      "request_id": "sentence-P004-S05",
+      "request_bytes_match_frozen": true,
+      "response_hash_valid": true,
+      "parsed_claims_match_response": true,
+      "recomputed_source_and_target_links_match": true,
+      "token_counts_match_response": true
+    }
+  ],
+  "group_totals_recomputed": true,
+  "semantic_review": "not performed"
+}

@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T07:50:59.399937986Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n    \"claims\": [\n        {\n            \"participant\": null,\n            \"speaker\": \"the document\",\n            \"action\": \"refuse\",\n            \"object\": \"the order\",\n            \"condition\": \"the customer has refused the contract\",\n            \"result\": \"the order is not fulfilled\",\n            \"negation\": null,\n            \"modality\": \"assertion\",\n            \"statement_type\": \"observation\",\n            \"decision_status\": null,\n            \"temporal_scope\": null,\n            \"scope\": null,\n            \"quote\": \"An explicit refusal ends the order before fulfilment.\",\n            \"unknowns\": [],\n            \"ambiguities\": []\n        }\n    ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 11243747359,
+  "load_duration": 2131663,
+  "prompt_eval_count": 1541,
+  "prompt_eval_cached_count": 1427,
+  "prompt_eval_duration": 1647832000,
+  "eval_count": 140,
+  "eval_duration": 9568551000
+}

@@ -1,0 +1,512 @@
+<!doctype html><html lang=en><meta charset=utf-8>
+<meta name=viewport content='width=device-width,initial-scale=1'>
+<title>Experiment 002 technical pilot</title><style>body{font:15px/1.5 system-ui;color:#24324c;background:#f4f6fa;margin:24px}
+h1{font-size:25px}main{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+section{min-width:0}article,.group{background:white;border:1px solid #dce2ec;border-radius:10px;padding:16px;margin:12px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 ui-monospace,monospace}
+.quote{border-left:3px solid #8ba2db;padding-left:12px;white-space:pre-wrap}.bad{color:#ac3434}.muted{color:#6f7c91}
+table{border-collapse:collapse;background:white;width:100%;font-size:13px}td,th{padding:8px;border:1px solid #e1e6ef;text-align:left}
+@media(max-width:800px){main{grid-template-columns:1fr}}</style>
+<h1>Experiment 002 · technical comparison</h1>
+<p>All semantic judgements remain unreviewed. Exact citations are mechanical checks.</p>
+<p>20261201T074815Z-6a961ef7</p>
+<table><tr><th>Request</th><th>Seconds</th><th>Input</th><th>Output</th><th>JSON / schema</th><th>Target quotes</th></tr>
+<tr><td>paragraph-P004</td><td>95.481</td><td>1483</td><td>887</td><td>True/True</td><td>1/7</td></tr>
+<tr><td>sentence-P004-S01</td><td>20.693</td><td>1542</td><td>152</td><td>True/True</td><td>1/1</td></tr>
+<tr><td>sentence-P004-S02</td><td>13.431</td><td>1549</td><td>154</td><td>True/True</td><td>0/1</td></tr>
+<tr><td>sentence-P004-S03</td><td>10.746</td><td>1537</td><td>134</td><td>True/True</td><td>1/1</td></tr>
+<tr><td>sentence-P004-S04</td><td>13.003</td><td>1549</td><td>157</td><td>True/True</td><td>0/1</td></tr>
+<tr><td>sentence-P004-S05</td><td>11.248</td><td>1541</td><td>140</td><td>True/True</td><td>0/1</td></tr>
+</table><h2>Group totals</h2><pre>{
+  &quot;paragraph&quot;: {
+    &quot;requests&quot;: 1,
+    &quot;wall_seconds_sum&quot;: 95.481498,
+    &quot;known_input_tokens_sum&quot;: 1483,
+    &quot;known_output_tokens_sum&quot;: 887,
+    &quot;missing_token_metrics_requests&quot;: 0,
+    &quot;json_valid_requests&quot;: 1,
+    &quot;schema_valid_requests&quot;: 1,
+    &quot;fully_passed_requests&quot;: 0,
+    &quot;claims&quot;: 7,
+    &quot;exact_target_quotes&quot;: 1,
+    &quot;load_duration_known_seconds_sum&quot;: 12.637525226,
+    &quot;prompt_eval_duration_known_seconds_sum&quot;: 19.067178,
+    &quot;eval_duration_known_seconds_sum&quot;: 63.727878,
+    &quot;total_duration_known_seconds_sum&quot;: 95.462788203
+  },
+  &quot;sentence&quot;: {
+    &quot;requests&quot;: 5,
+    &quot;wall_seconds_sum&quot;: 69.121239,
+    &quot;known_input_tokens_sum&quot;: 7718,
+    &quot;known_output_tokens_sum&quot;: 737,
+    &quot;missing_token_metrics_requests&quot;: 0,
+    &quot;json_valid_requests&quot;: 5,
+    &quot;schema_valid_requests&quot;: 5,
+    &quot;fully_passed_requests&quot;: 2,
+    &quot;claims&quot;: 5,
+    &quot;exact_target_quotes&quot;: 2,
+    &quot;load_duration_known_seconds_sum&quot;: 0.012533161,
+    &quot;prompt_eval_duration_known_seconds_sum&quot;: 16.955111,
+    &quot;eval_duration_known_seconds_sum&quot;: 51.923198,
+    &quot;total_duration_known_seconds_sum&quot;: 69.098636009
+  }
+}</pre><main>
+<section><h2>paragraph</h2>
+<div class=group><h3>paragraph-P004</h3><details><summary>Exact target / context</summary><pre>The customer signs the agreement and pays for the first month. The amount is the
+price of the selected package together with the additional services in the offer.
+An unsuccessful payment is not payment. A problem obtaining the signature does
+not in itself mean that the customer has refused the contract. An explicit refusal
+ends the order before fulfilment.</pre>
+</details>
+<details><summary class=bad>Validation diagnostics</summary><pre>[
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 1,
+    &quot;quote&quot;: &quot;The customer pays for the first month.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  },
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 2,
+    &quot;quote&quot;: &quot;The amount is the price of the selected package together with the additional services in the offer.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  },
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 3,
+    &quot;quote&quot;: &quot;The amount is the price of the selected package together with the additional services in the offer.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  },
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 4,
+    &quot;quote&quot;: &quot;The customer pays for the first month.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  },
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 5,
+    &quot;quote&quot;: &quot;A problem obtaining the signature does not in itself mean that the customer has refused the contract.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  },
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 6,
+    &quot;quote&quot;: &quot;An explicit refusal ends the order before fulfilment.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  }
+]</pre></details>
+<article><strong>paragraph-P004-C001</strong><p class=muted>Semantic review: unreviewed · exact target quote</p><pre>{
+  &quot;participant&quot;: &quot;The customer&quot;,
+  &quot;speaker&quot;: null,
+  &quot;action&quot;: &quot;signs the agreement&quot;,
+  &quot;object&quot;: &quot;the agreement&quot;,
+  &quot;condition&quot;: null,
+  &quot;result&quot;: &quot;the customer pays for the first month&quot;,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;The customer signs the agreement and pays for the first month.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 0,
+  &quot;claim_id&quot;: &quot;paragraph-P004-C001&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;unique&quot;,
+  &quot;matches&quot;: [
+    {
+      &quot;start_char&quot;: 708,
+      &quot;end_char&quot;: 770,
+      &quot;start_byte&quot;: 713,
+      &quot;end_byte&quot;: 775,
+      &quot;start_line&quot;: 15,
+      &quot;end_line&quot;: 15
+    }
+  ],
+  &quot;target_matches&quot;: [
+    {
+      &quot;start_char&quot;: 708,
+      &quot;end_char&quot;: 770,
+      &quot;start_byte&quot;: 713,
+      &quot;end_byte&quot;: 775,
+      &quot;start_line&quot;: 15,
+      &quot;end_line&quot;: 15
+    }
+  ]
+}</pre></details></article>
+<article><strong>paragraph-P004-C002</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: &quot;The customer&quot;,
+  &quot;speaker&quot;: null,
+  &quot;action&quot;: &quot;pays for the first month&quot;,
+  &quot;object&quot;: null,
+  &quot;condition&quot;: null,
+  &quot;result&quot;: null,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;The customer pays for the first month.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 1,
+  &quot;claim_id&quot;: &quot;paragraph-P004-C002&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+<article><strong>paragraph-P004-C003</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: &quot;The customer&quot;,
+  &quot;speaker&quot;: null,
+  &quot;action&quot;: &quot;selects a package&quot;,
+  &quot;object&quot;: &quot;the selected package&quot;,
+  &quot;condition&quot;: null,
+  &quot;result&quot;: null,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;The amount is the price of the selected package together with the additional services in the offer.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 2,
+  &quot;claim_id&quot;: &quot;paragraph-P004-C003&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+<article><strong>paragraph-P004-C004</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: &quot;The customer&quot;,
+  &quot;speaker&quot;: null,
+  &quot;action&quot;: &quot;pays for the additional services&quot;,
+  &quot;object&quot;: &quot;the additional services&quot;,
+  &quot;condition&quot;: null,
+  &quot;result&quot;: null,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;The amount is the price of the selected package together with the additional services in the offer.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 3,
+  &quot;claim_id&quot;: &quot;paragraph-P004-C004&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+<article><strong>paragraph-P004-C005</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: &quot;The customer&quot;,
+  &quot;speaker&quot;: null,
+  &quot;action&quot;: &quot;pays for the first month&quot;,
+  &quot;object&quot;: null,
+  &quot;condition&quot;: null,
+  &quot;result&quot;: null,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;The customer pays for the first month.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 4,
+  &quot;claim_id&quot;: &quot;paragraph-P004-C005&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+<article><strong>paragraph-P004-C006</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: &quot;The customer&quot;,
+  &quot;speaker&quot;: null,
+  &quot;action&quot;: &quot;refuses the contract&quot;,
+  &quot;object&quot;: null,
+  &quot;condition&quot;: null,
+  &quot;result&quot;: null,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;A problem obtaining the signature does not in itself mean that the customer has refused the contract.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 5,
+  &quot;claim_id&quot;: &quot;paragraph-P004-C006&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+<article><strong>paragraph-P004-C007</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: &quot;The customer&quot;,
+  &quot;speaker&quot;: null,
+  &quot;action&quot;: &quot;explicitly refuses the contract&quot;,
+  &quot;object&quot;: null,
+  &quot;condition&quot;: null,
+  &quot;result&quot;: null,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;An explicit refusal ends the order before fulfilment.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 6,
+  &quot;claim_id&quot;: &quot;paragraph-P004-C007&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+</div>
+</section>
+<section><h2>sentence</h2>
+<div class=group><h3>sentence-P004-S01</h3><details><summary>Exact target / context</summary><pre>The customer signs the agreement and pays for the first month.</pre>
+<pre>The customer signs the agreement and pays for the first month. The amount is the
+price of the selected package together with the additional services in the offer.
+An unsuccessful payment is not payment. A problem obtaining the signature does
+not in itself mean that the customer has refused the contract. An explicit refusal
+ends the order before fulfilment.</pre>
+</details>
+<article><strong>sentence-P004-S01-C001</strong><p class=muted>Semantic review: unreviewed · exact target quote</p><pre>{
+  &quot;participant&quot;: &quot;customer&quot;,
+  &quot;speaker&quot;: &quot;the system&quot;,
+  &quot;action&quot;: &quot;signs&quot;,
+  &quot;object&quot;: &quot;the agreement&quot;,
+  &quot;condition&quot;: &quot;the customer has signed the agreement and paid for the first month&quot;,
+  &quot;result&quot;: &quot;the customer has paid for the first month&quot;,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;The customer signs the agreement and pays for the first month.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 0,
+  &quot;claim_id&quot;: &quot;sentence-P004-S01-C001&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;unique&quot;,
+  &quot;matches&quot;: [
+    {
+      &quot;start_char&quot;: 708,
+      &quot;end_char&quot;: 770,
+      &quot;start_byte&quot;: 713,
+      &quot;end_byte&quot;: 775,
+      &quot;start_line&quot;: 15,
+      &quot;end_line&quot;: 15
+    }
+  ],
+  &quot;target_matches&quot;: [
+    {
+      &quot;start_char&quot;: 708,
+      &quot;end_char&quot;: 770,
+      &quot;start_byte&quot;: 713,
+      &quot;end_byte&quot;: 775,
+      &quot;start_line&quot;: 15,
+      &quot;end_line&quot;: 15
+    }
+  ]
+}</pre></details></article>
+</div>
+<div class=group><h3>sentence-P004-S02</h3><details><summary>Exact target / context</summary><pre>The amount is the
+price of the selected package together with the additional services in the offer.</pre>
+<pre>The customer signs the agreement and pays for the first month. The amount is the
+price of the selected package together with the additional services in the offer.
+An unsuccessful payment is not payment. A problem obtaining the signature does
+not in itself mean that the customer has refused the contract. An explicit refusal
+ends the order before fulfilment.</pre>
+</details>
+<details><summary class=bad>Validation diagnostics</summary><pre>[
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 0,
+    &quot;quote&quot;: &quot;The amount is the price of the selected package together with the additional services in the offer.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  }
+]</pre></details>
+<article><strong>sentence-P004-S02-C001</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: null,
+  &quot;speaker&quot;: &quot;the document&quot;,
+  &quot;action&quot;: &quot;define&quot;,
+  &quot;object&quot;: &quot;amount&quot;,
+  &quot;condition&quot;: &quot;the amount is defined&quot;,
+  &quot;result&quot;: &quot;the amount is the price of the selected package together with the additional services in the offer&quot;,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: null,
+  &quot;statement_type&quot;: &quot;definition&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;The amount is the price of the selected package together with the additional services in the offer.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 0,
+  &quot;claim_id&quot;: &quot;sentence-P004-S02-C001&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+</div>
+<div class=group><h3>sentence-P004-S03</h3><details><summary>Exact target / context</summary><pre>An unsuccessful payment is not payment.</pre>
+<pre>The customer signs the agreement and pays for the first month. The amount is the
+price of the selected package together with the additional services in the offer.
+An unsuccessful payment is not payment. A problem obtaining the signature does
+not in itself mean that the customer has refused the contract. An explicit refusal
+ends the order before fulfilment.</pre>
+</details>
+<article><strong>sentence-P004-S03-C001</strong><p class=muted>Semantic review: unreviewed · exact target quote</p><pre>{
+  &quot;participant&quot;: null,
+  &quot;speaker&quot;: &quot;The text&quot;,
+  &quot;action&quot;: &quot;assertion&quot;,
+  &quot;object&quot;: &quot;an unsuccessful payment&quot;,
+  &quot;condition&quot;: &quot;is not payment&quot;,
+  &quot;result&quot;: &quot;an unsuccessful payment is not payment&quot;,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: null,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;An unsuccessful payment is not payment.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 0,
+  &quot;claim_id&quot;: &quot;sentence-P004-S03-C001&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;unique&quot;,
+  &quot;matches&quot;: [
+    {
+      &quot;start_char&quot;: 871,
+      &quot;end_char&quot;: 910,
+      &quot;start_byte&quot;: 876,
+      &quot;end_byte&quot;: 915,
+      &quot;start_line&quot;: 17,
+      &quot;end_line&quot;: 17
+    }
+  ],
+  &quot;target_matches&quot;: [
+    {
+      &quot;start_char&quot;: 871,
+      &quot;end_char&quot;: 910,
+      &quot;start_byte&quot;: 876,
+      &quot;end_byte&quot;: 915,
+      &quot;start_line&quot;: 17,
+      &quot;end_line&quot;: 17
+    }
+  ]
+}</pre></details></article>
+</div>
+<div class=group><h3>sentence-P004-S04</h3><details><summary>Exact target / context</summary><pre>A problem obtaining the signature does
+not in itself mean that the customer has refused the contract.</pre>
+<pre>The customer signs the agreement and pays for the first month. The amount is the
+price of the selected package together with the additional services in the offer.
+An unsuccessful payment is not payment. A problem obtaining the signature does
+not in itself mean that the customer has refused the contract. An explicit refusal
+ends the order before fulfilment.</pre>
+</details>
+<details><summary class=bad>Validation diagnostics</summary><pre>[
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 0,
+    &quot;quote&quot;: &quot;An problem obtaining the signature does not in itself mean that the customer has refused the contract.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  }
+]</pre></details>
+<article><strong>sentence-P004-S04-C001</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: &quot;the customer&quot;,
+  &quot;speaker&quot;: &quot;the customer&quot;,
+  &quot;action&quot;: &quot;has refused the contract&quot;,
+  &quot;object&quot;: &quot;the contract&quot;,
+  &quot;condition&quot;: &quot;a problem obtaining the signature&quot;,
+  &quot;result&quot;: &quot;an explicit refusal ends the order before fulfilment&quot;,
+  &quot;negation&quot;: false,
+  &quot;modality&quot;: &quot;possibility&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: &quot;unresolved&quot;,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;An problem obtaining the signature does not in itself mean that the customer has refused the contract.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 0,
+  &quot;claim_id&quot;: &quot;sentence-P004-S04-C001&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+</div>
+<div class=group><h3>sentence-P004-S05</h3><details><summary>Exact target / context</summary><pre>An explicit refusal
+ends the order before fulfilment.</pre>
+<pre>The customer signs the agreement and pays for the first month. The amount is the
+price of the selected package together with the additional services in the offer.
+An unsuccessful payment is not payment. A problem obtaining the signature does
+not in itself mean that the customer has refused the contract. An explicit refusal
+ends the order before fulfilment.</pre>
+</details>
+<details><summary class=bad>Validation diagnostics</summary><pre>[
+  {
+    &quot;kind&quot;: &quot;quote_not_found&quot;,
+    &quot;claim_index&quot;: 0,
+    &quot;quote&quot;: &quot;An explicit refusal ends the order before fulfilment.&quot;,
+    &quot;message&quot;: &quot;No nonempty exact contiguous occurrence in the associated source.&quot;
+  }
+]</pre></details>
+<article><strong>sentence-P004-S05-C001</strong><p class=muted>Semantic review: unreviewed · quote failed target check</p><pre>{
+  &quot;participant&quot;: null,
+  &quot;speaker&quot;: &quot;the document&quot;,
+  &quot;action&quot;: &quot;refuse&quot;,
+  &quot;object&quot;: &quot;the order&quot;,
+  &quot;condition&quot;: &quot;the customer has refused the contract&quot;,
+  &quot;result&quot;: &quot;the order is not fulfilled&quot;,
+  &quot;negation&quot;: null,
+  &quot;modality&quot;: &quot;assertion&quot;,
+  &quot;statement_type&quot;: &quot;observation&quot;,
+  &quot;decision_status&quot;: null,
+  &quot;temporal_scope&quot;: null,
+  &quot;scope&quot;: null,
+  &quot;quote&quot;: &quot;An explicit refusal ends the order before fulfilment.&quot;,
+  &quot;unknowns&quot;: [],
+  &quot;ambiguities&quot;: []
+}</pre><details><summary>Exact source positions</summary><pre>{
+  &quot;claim_index&quot;: 0,
+  &quot;claim_id&quot;: &quot;sentence-P004-S05-C001&quot;,
+  &quot;source_sha256&quot;: &quot;b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4&quot;,
+  &quot;match_status&quot;: &quot;missing&quot;,
+  &quot;matches&quot;: [],
+  &quot;target_matches&quot;: []
+}</pre></details></article>
+</div>
+</section>
+</main></html>

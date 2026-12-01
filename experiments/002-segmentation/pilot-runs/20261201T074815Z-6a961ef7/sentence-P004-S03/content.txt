@@ -1,0 +1,21 @@
+{
+    "claims": [
+        {
+            "participant": null,
+            "speaker": "The text",
+            "action": "assertion",
+            "object": "an unsuccessful payment",
+            "condition": "is not payment",
+            "result": "an unsuccessful payment is not payment",
+            "negation": null,
+            "modality": null,
+            "statement_type": "observation",
+            "decision_status": null,
+            "temporal_scope": null,
+            "scope": null,
+            "quote": "An unsuccessful payment is not payment.",
+            "unknowns": [],
+            "ambiguities": []
+        }
+    ]
+}

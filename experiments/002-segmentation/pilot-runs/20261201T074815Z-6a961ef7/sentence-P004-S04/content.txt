@@ -1,0 +1,21 @@
+{
+    "claims": [
+        {
+            "participant": "the customer",
+            "speaker": "the customer",
+            "action": "has refused the contract",
+            "object": "the contract",
+            "condition": "a problem obtaining the signature",
+            "result": "an explicit refusal ends the order before fulfilment",
+            "negation": false,
+            "modality": "possibility",
+            "statement_type": "observation",
+            "decision_status": "unresolved",
+            "temporal_scope": null,
+            "scope": null,
+            "quote": "An problem obtaining the signature does not in itself mean that the customer has refused the contract.",
+            "unknowns": [],
+            "ambiguities": []
+        }
+    ]
+}

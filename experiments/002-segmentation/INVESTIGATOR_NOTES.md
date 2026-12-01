@@ -28,3 +28,23 @@ considered explicitly at review.
 No claim count, correctness improvement, runtime improvement or causal effect
 has been observed in Experiment 002. Its outputs are segmentation and request
 artifacts. The next decision belongs at the human inspection gate.
+
+## Approved technical pilot — completed
+
+The user reviewed preparation and authorized exactly P004 plus its five sentence
+targets. I ran those six frozen requests in the stated order. All six completed
+normally. Four failed only the mechanical citation criterion; those failures were
+retained and did not trigger repairs or additional calls.
+
+The observed result is 7 raw paragraph records with 1 exact-supported quote,
+and 5 raw sentence records with 2 exact-supported quotes.
+I have deliberately assigned no semantic correctness, equivalence, omission or
+duplicate labels. comparison.json leaves every semantic_judgement null.
+
+The sentence group was faster in total client wall time in this ordered pilot,
+but used more reported input tokens. Cold loading, prefix caching, different
+output sizes, target scope and instructions remain confounds. I do not infer a
+general speed or quality benefit from these six observations.
+
+The original 36-request preparation remains frozen. This approval and execution
+covered only six requests. The card closes with the technical report.

@@ -1,7 +1,9 @@
 # Experiment 002 — segmentation and claim extraction
 
-Status — preparation for human inspection. No model inference has been run.
-Full extraction is gated on review of the segmentation and request examples.
+Status — the approved six-request technical pilot is complete.
+See PILOT_REPORT.md and pilot-runs/20261201T074815Z-6a961ef7.
+The original preparation below records the pre-inference inspection gate.
+The other 30 prepared requests remain unexecuted.
 
 ## Fixed baseline
 

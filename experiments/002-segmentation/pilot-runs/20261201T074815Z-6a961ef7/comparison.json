@@ -1,0 +1,428 @@
+[
+  {
+    "request_id": "paragraph-P004",
+    "claim_id": "paragraph-P004-C001",
+    "mode": "paragraph",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "The customer",
+      "speaker": null,
+      "action": "signs the agreement",
+      "object": "the agreement",
+      "condition": null,
+      "result": "the customer pays for the first month",
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The customer signs the agreement and pays for the first month.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 0,
+      "claim_id": "paragraph-P004-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "unique",
+      "matches": [
+        {
+          "start_char": 708,
+          "end_char": 770,
+          "start_byte": 713,
+          "end_byte": 775,
+          "start_line": 15,
+          "end_line": 15
+        }
+      ],
+      "target_matches": [
+        {
+          "start_char": 708,
+          "end_char": 770,
+          "start_byte": 713,
+          "end_byte": 775,
+          "start_line": 15,
+          "end_line": 15
+        }
+      ]
+    }
+  },
+  {
+    "request_id": "paragraph-P004",
+    "claim_id": "paragraph-P004-C002",
+    "mode": "paragraph",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "The customer",
+      "speaker": null,
+      "action": "pays for the first month",
+      "object": null,
+      "condition": null,
+      "result": null,
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The customer pays for the first month.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 1,
+      "claim_id": "paragraph-P004-C002",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "paragraph-P004",
+    "claim_id": "paragraph-P004-C003",
+    "mode": "paragraph",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "The customer",
+      "speaker": null,
+      "action": "selects a package",
+      "object": "the selected package",
+      "condition": null,
+      "result": null,
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The amount is the price of the selected package together with the additional services in the offer.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 2,
+      "claim_id": "paragraph-P004-C003",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "paragraph-P004",
+    "claim_id": "paragraph-P004-C004",
+    "mode": "paragraph",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "The customer",
+      "speaker": null,
+      "action": "pays for the additional services",
+      "object": "the additional services",
+      "condition": null,
+      "result": null,
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The amount is the price of the selected package together with the additional services in the offer.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 3,
+      "claim_id": "paragraph-P004-C004",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "paragraph-P004",
+    "claim_id": "paragraph-P004-C005",
+    "mode": "paragraph",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "The customer",
+      "speaker": null,
+      "action": "pays for the first month",
+      "object": null,
+      "condition": null,
+      "result": null,
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The customer pays for the first month.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 4,
+      "claim_id": "paragraph-P004-C005",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "paragraph-P004",
+    "claim_id": "paragraph-P004-C006",
+    "mode": "paragraph",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "The customer",
+      "speaker": null,
+      "action": "refuses the contract",
+      "object": null,
+      "condition": null,
+      "result": null,
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "A problem obtaining the signature does not in itself mean that the customer has refused the contract.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 5,
+      "claim_id": "paragraph-P004-C006",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "paragraph-P004",
+    "claim_id": "paragraph-P004-C007",
+    "mode": "paragraph",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "The customer",
+      "speaker": null,
+      "action": "explicitly refuses the contract",
+      "object": null,
+      "condition": null,
+      "result": null,
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "An explicit refusal ends the order before fulfilment.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 6,
+      "claim_id": "paragraph-P004-C007",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "sentence-P004-S01",
+    "claim_id": "sentence-P004-S01-C001",
+    "mode": "sentence",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "customer",
+      "speaker": "the system",
+      "action": "signs",
+      "object": "the agreement",
+      "condition": "the customer has signed the agreement and paid for the first month",
+      "result": "the customer has paid for the first month",
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The customer signs the agreement and pays for the first month.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 0,
+      "claim_id": "sentence-P004-S01-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "unique",
+      "matches": [
+        {
+          "start_char": 708,
+          "end_char": 770,
+          "start_byte": 713,
+          "end_byte": 775,
+          "start_line": 15,
+          "end_line": 15
+        }
+      ],
+      "target_matches": [
+        {
+          "start_char": 708,
+          "end_char": 770,
+          "start_byte": 713,
+          "end_byte": 775,
+          "start_line": 15,
+          "end_line": 15
+        }
+      ]
+    }
+  },
+  {
+    "request_id": "sentence-P004-S02",
+    "claim_id": "sentence-P004-S02-C001",
+    "mode": "sentence",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": null,
+      "speaker": "the document",
+      "action": "define",
+      "object": "amount",
+      "condition": "the amount is defined",
+      "result": "the amount is the price of the selected package together with the additional services in the offer",
+      "negation": null,
+      "modality": null,
+      "statement_type": "definition",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "The amount is the price of the selected package together with the additional services in the offer.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 0,
+      "claim_id": "sentence-P004-S02-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "sentence-P004-S03",
+    "claim_id": "sentence-P004-S03-C001",
+    "mode": "sentence",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": null,
+      "speaker": "The text",
+      "action": "assertion",
+      "object": "an unsuccessful payment",
+      "condition": "is not payment",
+      "result": "an unsuccessful payment is not payment",
+      "negation": null,
+      "modality": null,
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "An unsuccessful payment is not payment.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 0,
+      "claim_id": "sentence-P004-S03-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "unique",
+      "matches": [
+        {
+          "start_char": 871,
+          "end_char": 910,
+          "start_byte": 876,
+          "end_byte": 915,
+          "start_line": 17,
+          "end_line": 17
+        }
+      ],
+      "target_matches": [
+        {
+          "start_char": 871,
+          "end_char": 910,
+          "start_byte": 876,
+          "end_byte": 915,
+          "start_line": 17,
+          "end_line": 17
+        }
+      ]
+    }
+  },
+  {
+    "request_id": "sentence-P004-S04",
+    "claim_id": "sentence-P004-S04-C001",
+    "mode": "sentence",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": "the customer",
+      "speaker": "the customer",
+      "action": "has refused the contract",
+      "object": "the contract",
+      "condition": "a problem obtaining the signature",
+      "result": "an explicit refusal ends the order before fulfilment",
+      "negation": false,
+      "modality": "possibility",
+      "statement_type": "observation",
+      "decision_status": "unresolved",
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "An problem obtaining the signature does not in itself mean that the customer has refused the contract.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 0,
+      "claim_id": "sentence-P004-S04-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  },
+  {
+    "request_id": "sentence-P004-S05",
+    "claim_id": "sentence-P004-S05-C001",
+    "mode": "sentence",
+    "semantic_judgement": null,
+    "claim": {
+      "participant": null,
+      "speaker": "the document",
+      "action": "refuse",
+      "object": "the order",
+      "condition": "the customer has refused the contract",
+      "result": "the order is not fulfilled",
+      "negation": null,
+      "modality": "assertion",
+      "statement_type": "observation",
+      "decision_status": null,
+      "temporal_scope": null,
+      "scope": null,
+      "quote": "An explicit refusal ends the order before fulfilment.",
+      "unknowns": [],
+      "ambiguities": []
+    },
+    "evidence": {
+      "claim_index": 0,
+      "claim_id": "sentence-P004-S05-C001",
+      "source_sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4",
+      "match_status": "missing",
+      "matches": [],
+      "target_matches": []
+    }
+  }
+]

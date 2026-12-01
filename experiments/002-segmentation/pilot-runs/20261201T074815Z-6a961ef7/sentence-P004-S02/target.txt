@@ -1,0 +1,2 @@
+The amount is the
+price of the selected package together with the additional services in the offer.
