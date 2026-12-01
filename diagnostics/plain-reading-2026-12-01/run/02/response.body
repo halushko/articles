@@ -1,0 +1,1 @@
+{"model":"qwen2.5:3b","created_at":"2026-12-01T11:37:50.382079412Z","message":{"role":"assistant","content":"It refers to a fixed public IPv4 address."},"done":true,"done_reason":"stop","total_duration":1884818829,"load_duration":2617268,"prompt_eval_count":83,"prompt_eval_cached_count":34,"prompt_eval_duration":931010000,"eval_count":11,"eval_duration":939213000}

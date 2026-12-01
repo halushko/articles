@@ -1,0 +1,263 @@
+{
+  "Id": "9f222a2828e25eb5ddfe74e117b8e0a2d329ac47d5f03b5c3c7ebc6d685f7f74",
+  "Created": "2026-12-01T08:38:05.187870406Z",
+  "Path": "/bin/ollama",
+  "Args": [
+    "serve"
+  ],
+  "State": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 26867,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-01T11:37:29.991854333Z",
+    "FinishedAt": "2026-12-01T11:03:54.050523752Z"
+  },
+  "Image": "sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec",
+  "ResolvConfPath": "/var/lib/docker/containers/9f222a2828e25eb5ddfe74e117b8e0a2d329ac47d5f03b5c3c7ebc6d685f7f74/resolv.conf",
+  "HostnamePath": "/var/lib/docker/containers/9f222a2828e25eb5ddfe74e117b8e0a2d329ac47d5f03b5c3c7ebc6d685f7f74/hostname",
+  "HostsPath": "/var/lib/docker/containers/9f222a2828e25eb5ddfe74e117b8e0a2d329ac47d5f03b5c3c7ebc6d685f7f74/hosts",
+  "LogPath": "/var/lib/docker/containers/9f222a2828e25eb5ddfe74e117b8e0a2d329ac47d5f03b5c3c7ebc6d685f7f74/9f222a2828e25eb5ddfe74e117b8e0a2d329ac47d5f03b5c3c7ebc6d685f7f74-json.log",
+  "Name": "/scopus-2026-qwen25-reader",
+  "RestartCount": 0,
+  "Driver": "overlayfs",
+  "Platform": "linux",
+  "MountLabel": "",
+  "ProcessLabel": "",
+  "AppArmorProfile": "",
+  "ExecIDs": null,
+  "HostConfig": {
+    "Binds": [
+      "jarvis-llm-index_ollama_models:/model-store:ro"
+    ],
+    "ContainerIDFile": "",
+    "LogConfig": {
+      "Type": "json-file",
+      "Config": {}
+    },
+    "NetworkMode": "scopus-2026-qwen25-reader_default",
+    "PortBindings": {
+      "11434/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "11435"
+        }
+      ]
+    },
+    "RestartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "AutoRemove": false,
+    "VolumeDriver": "",
+    "VolumesFrom": null,
+    "ConsoleSize": [
+      0,
+      0
+    ],
+    "CapAdd": null,
+    "CapDrop": null,
+    "CgroupnsMode": "host",
+    "Dns": null,
+    "DnsOptions": null,
+    "DnsSearch": null,
+    "ExtraHosts": [],
+    "GroupAdd": null,
+    "IpcMode": "private",
+    "Cgroup": "",
+    "Links": null,
+    "OomScoreAdj": 0,
+    "PidMode": "",
+    "Privileged": false,
+    "PublishAllPorts": false,
+    "ReadonlyRootfs": false,
+    "SecurityOpt": null,
+    "UTSMode": "",
+    "UsernsMode": "",
+    "ShmSize": 67108864,
+    "Runtime": "runc",
+    "Isolation": "",
+    "CpuShares": 0,
+    "Memory": 8589934592,
+    "NanoCpus": 8000000000,
+    "CgroupParent": "",
+    "BlkioWeight": 0,
+    "BlkioWeightDevice": null,
+    "BlkioDeviceReadBps": null,
+    "BlkioDeviceWriteBps": null,
+    "BlkioDeviceReadIOps": null,
+    "BlkioDeviceWriteIOps": null,
+    "CpuPeriod": 0,
+    "CpuQuota": 0,
+    "CpuRealtimePeriod": 0,
+    "CpuRealtimeRuntime": 0,
+    "CpusetCpus": "",
+    "CpusetMems": "",
+    "Devices": null,
+    "DeviceCgroupRules": null,
+    "DeviceRequests": null,
+    "MemoryReservation": 0,
+    "MemorySwap": 17179869184,
+    "MemorySwappiness": null,
+    "OomKillDisable": false,
+    "PidsLimit": null,
+    "Ulimits": null,
+    "CpuCount": 0,
+    "CpuPercent": 0,
+    "IOMaximumIOps": 0,
+    "IOMaximumBandwidth": 0,
+    "MaskedPaths": [
+      "/proc/asound",
+      "/proc/acpi",
+      "/proc/interrupts",
+      "/proc/kcore",
+      "/proc/keys",
+      "/proc/latency_stats",
+      "/proc/timer_list",
+      "/proc/timer_stats",
+      "/proc/sched_debug",
+      "/proc/scsi",
+      "/sys/firmware",
+      "/sys/devices/virtual/powercap"
+    ],
+    "ReadonlyPaths": [
+      "/proc/bus",
+      "/proc/fs",
+      "/proc/irq",
+      "/proc/sys",
+      "/proc/sysrq-trigger"
+    ]
+  },
+  "GraphDriver": {
+    "Data": null,
+    "Name": "overlayfs"
+  },
+  "Mounts": [
+    {
+      "Type": "volume",
+      "Name": "jarvis-llm-index_ollama_models",
+      "Source": "/var/lib/docker/volumes/jarvis-llm-index_ollama_models/_data",
+      "Destination": "/model-store",
+      "Driver": "local",
+      "Mode": "ro",
+      "RW": false,
+      "Propagation": ""
+    }
+  ],
+  "Config": {
+    "Hostname": "9f222a2828e2",
+    "Domainname": "",
+    "User": "",
+    "AttachStdin": false,
+    "AttachStdout": true,
+    "AttachStderr": true,
+    "ExposedPorts": {
+      "11434/tcp": {}
+    },
+    "Tty": false,
+    "OpenStdin": false,
+    "StdinOnce": false,
+    "Env": [
+      "OLLAMA_HOST=0.0.0.0:11434",
+      "OLLAMA_MODELS=/model-store/models",
+      "OLLAMA_NUM_PARALLEL=1",
+      "OLLAMA_MAX_LOADED_MODELS=1",
+      "OLLAMA_NO_CLOUD=true",
+      "OLLAMA_NOPRUNE=true",
+      "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "LD_LIBRARY_PATH=/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+      "NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+      "NVIDIA_VISIBLE_DEVICES=all"
+    ],
+    "Cmd": [
+      "serve"
+    ],
+    "Image": "ollama/ollama@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec",
+    "Volumes": null,
+    "WorkingDir": "",
+    "Entrypoint": [
+      "/bin/ollama"
+    ],
+    "OnBuild": null,
+    "Labels": {
+      "com.docker.compose.config-hash": "3fcb81ede6a0d7fc7726ada3df58715699033eefba7bf5e0b973fb01508592d2",
+      "com.docker.compose.container-number": "1",
+      "com.docker.compose.depends_on": "",
+      "com.docker.compose.image": "sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec",
+      "com.docker.compose.oneoff": "False",
+      "com.docker.compose.project": "scopus-2026-qwen25-reader",
+      "com.docker.compose.project.config_files": "/home/dima/projects/articles-scopus/worktrees/research/experiments/001-document-reader/ollama-cpu.compose.yaml",
+      "com.docker.compose.project.working_dir": "/home/dima/projects/articles-scopus/worktrees/research/experiments/001-document-reader",
+      "com.docker.compose.service": "ollama",
+      "com.docker.compose.version": "2.35.1",
+      "desktop.docker.io/wsl-distro": "Ubuntu",
+      "org.opencontainers.image.version": "24.04"
+    }
+  },
+  "NetworkSettings": {
+    "Bridge": "",
+    "SandboxID": "5b41dc533218b0d43c484cd29489944f48bd3961aaacb007b2d50677dbfa0240",
+    "SandboxKey": "/var/run/docker/netns/5b41dc533218",
+    "Ports": {
+      "11434/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "11435"
+        }
+      ]
+    },
+    "HairpinMode": false,
+    "LinkLocalIPv6Address": "",
+    "LinkLocalIPv6PrefixLen": 0,
+    "SecondaryIPAddresses": null,
+    "SecondaryIPv6Addresses": null,
+    "EndpointID": "",
+    "Gateway": "",
+    "GlobalIPv6Address": "",
+    "GlobalIPv6PrefixLen": 0,
+    "IPAddress": "",
+    "IPPrefixLen": 0,
+    "IPv6Gateway": "",
+    "MacAddress": "",
+    "Networks": {
+      "scopus-2026-qwen25-reader_default": {
+        "IPAMConfig": null,
+        "Links": null,
+        "Aliases": [
+          "scopus-2026-qwen25-reader",
+          "ollama"
+        ],
+        "MacAddress": "aa:d5:ab:60:d1:f1",
+        "DriverOpts": null,
+        "GwPriority": 0,
+        "NetworkID": "d304a1c22f805ee6a7539f88a03e64517ca08cd3c044b6931021188691a3b0f0",
+        "EndpointID": "ddf8b6988ccb7708fdab65f8a54706d1b5c35a04dd3e9e07e6324fa60ef9f3ef",
+        "Gateway": "172.20.0.1",
+        "IPAddress": "172.20.0.2",
+        "IPPrefixLen": 16,
+        "IPv6Gateway": "",
+        "GlobalIPv6Address": "",
+        "GlobalIPv6PrefixLen": 0,
+        "DNSNames": [
+          "scopus-2026-qwen25-reader",
+          "ollama",
+          "9f222a2828e2"
+        ]
+      }
+    }
+  },
+  "ImageManifestDescriptor": {
+    "mediaType": "application/vnd.oci.image.manifest.v1+json",
+    "digest": "sha256:4e0d5daa6c5cd91e27011977031466844c5ea4ba2393b35e78068835edec040b",
+    "size": 1065,
+    "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source_path": "experiments/004-local-reference-context/source/corpus/internet-at-home.md",
+  "source_sha256": "a8581d29cc20d5485b5484e01e4b9d56f8f4f14a6f319d142901a60118564069",
+  "span": {
+    "char_start": 668,
+    "char_end": 714,
+    "byte_start": 677,
+    "byte_end": 723,
+    "line_start": 17,
+    "line_end": 17
+  },
+  "comparison_condition": "D01/A",
+  "source_commit": "3d6207c61829dd0f1d045a946d5bab865af6b631",
+  "question": "What does ‘It’ refer to in this sentence?"
+}

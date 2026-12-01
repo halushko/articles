@@ -1,0 +1,12 @@
+{
+  "command": [
+    "docker",
+    "stop",
+    "--time",
+    "2",
+    "scopus-2026-qwen25-reader"
+  ],
+  "exit_code": 0,
+  "stdout": "Flag --time has been deprecated, use --timeout instead\nscopus-2026-qwen25-reader\n",
+  "stderr": ""
+}

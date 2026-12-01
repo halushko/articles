@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T11:37:52.357020948Z",
+  "message": {
+    "role": "assistant",
+    "content": "It refers to the sales sheet."
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1815409628,
+  "load_duration": 2804977,
+  "prompt_eval_count": 69,
+  "prompt_eval_cached_count": 34,
+  "prompt_eval_duration": 977079000,
+  "eval_count": 8,
+  "eval_duration": 822619000
+}

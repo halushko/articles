@@ -1,0 +1,50 @@
+{
+  "started_at": "2026-12-01T11:37:29.611731+00:00",
+  "results": [
+    {
+      "case": "01",
+      "directory": "01",
+      "wall_seconds": 15.536716,
+      "input_tokens": 59,
+      "output_tokens": 4,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "02",
+      "directory": "02",
+      "wall_seconds": 1.890232,
+      "input_tokens": 83,
+      "output_tokens": 11,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "03",
+      "directory": "03",
+      "wall_seconds": 1.821303,
+      "input_tokens": 69,
+      "output_tokens": 8,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    },
+    {
+      "case": "04",
+      "directory": "04",
+      "wall_seconds": 3.686582,
+      "input_tokens": 91,
+      "output_tokens": 27,
+      "errors": [],
+      "fatal": false,
+      "transport": false
+    }
+  ],
+  "unexecuted": [],
+  "errors": [],
+  "ended_at": "2026-12-01T11:37:56.970520+00:00",
+  "wall_seconds": 27.405661,
+  "stop_reason": "completed"
+}
