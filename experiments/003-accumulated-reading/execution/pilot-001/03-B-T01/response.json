@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T08:40:21.510145183Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"claims\": [\n    {\n      \"participant\": \"front-desk\",\n      \"action\": \"mark\",\n      \"object\": \"application connected\",\n      \"condition\": \"internet works\",\n      \"result\": \"end-of-shift list\",\n      \"negation\": null,\n      \"modality\": \"assertion\",\n      \"reference_resolutions\": [\n        {\n          \"mention\": \"internet works\",\n          \"resolution\": \"the internet works\",\n          \"evidence\": [\n            {\n              \"source_id\": \"front-desk:P007-S01\",\n              \"quote\": \"For the end-of-shift list we have been marking the application connected when\\nthe internet works.\"\n            },\n            {\n              \"source_id\": \"T01:local\",\n              \"quote\": \"For the end-of-shift list we have been marking the application connected when\\nthe internet works. If the static address is still with network, put the follow-up\\nin the comment and pass it to the next shift. Please don't lose these in the pile\\nof new applications. The new terms use \\\"all services\\\" for completion; I have not\\nupdated this bit of the sheet yet because the team still asks which screen they\\nare supposed to close.\"\n            }\n          ]\n        }\n      ],\n      \"evidence\": [\n        {\n          \"source_id\": \"front-desk:P007-S01\",\n          \"quote\": \"For the end-of-shift list we have been marking the application connected when\\nthe internet works.\"\n        },\n        {\n          \"source_id\": \"T01:local\",\n          \"quote\": \"For the end-of-shift list we have been marking the application connected when\\nthe internet works. If the static address is still with network, put the follow-up\\nin the comment and pass it to the next shift. Please don't lose these in the pile\\nof new applications. The new terms use \\\"all services\\\" for completion; I have not\\nupdated this bit of the sheet yet because the team still asks which screen they\\nare supposed to close.\"\n        }\n      ],\n      \"alternatives\": [\n        {\n          \"reading\": \"internet is working\",\n          \"evidence\": [\n            {\n              \"source_id\": \"front-desk:P007-S01\",\n              \"quote\": \"For the end-of-shift list we have been marking the application connected when\\nthe internet works.\"\n            }\n          ]\n        }\n      ],\n      \"open_questions\": []\n    }\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 41071215274,
+  "load_duration": 1878926,
+  "prompt_eval_count": 1221,
+  "prompt_eval_cached_count": 911,
+  "prompt_eval_duration": 4682348000,
+  "eval_count": 516,
+  "eval_duration": 36365518000
+}

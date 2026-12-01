@@ -1,0 +1,12 @@
+{
+  "request_id": "B/T02",
+  "ordinal": 5,
+  "started_at": "2026-12-01T08:40:46.695341+00:00",
+  "request_sha256": "cb3755c81dc03e1a577ed1343b8316fa8b389a7c810da67d6c6ac26f73db27f9",
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "timeout_seconds": 180,
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "inference_attempts": 1
+}

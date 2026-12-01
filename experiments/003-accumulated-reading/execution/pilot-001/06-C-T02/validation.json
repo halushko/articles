@@ -1,0 +1,64 @@
+{
+  "schema_valid": true,
+  "claim_count": 1,
+  "claims_with_target_evidence": 1,
+  "citation_count": 3,
+  "exact_citation_count": 3,
+  "links": [
+    {
+      "claim_index": 0,
+      "path": "evidence/0",
+      "source_id": "connection-catch-up:P010-S01",
+      "quote": "Sales: Okay, let's take that forward.",
+      "matches": [
+        {
+          "document_id": "connection-catch-up",
+          "char_start": 1421,
+          "char_end": 1458,
+          "byte_start": 1421,
+          "byte_end": 1458,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ]
+    },
+    {
+      "claim_index": 0,
+      "path": "reference_resolutions/0/evidence/0",
+      "source_id": "close-on-connection:P003-S01",
+      "quote": "Please keep the connection date from the network result.",
+      "matches": [
+        {
+          "document_id": "close-on-connection",
+          "char_start": 480,
+          "char_end": 536,
+          "byte_start": 482,
+          "byte_end": 538,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ]
+    },
+    {
+      "claim_index": 0,
+      "path": "alternatives/0/evidence/0",
+      "source_id": "connection-catch-up:P010-S01",
+      "quote": "Sales: Okay, let's take that forward.",
+      "matches": [
+        {
+          "document_id": "connection-catch-up",
+          "char_start": 1421,
+          "char_end": 1458,
+          "byte_start": 1421,
+          "byte_end": 1458,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "semantics_reviewed": false,
+  "json_valid": true,
+  "passed": true
+}

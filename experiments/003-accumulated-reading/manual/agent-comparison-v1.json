@@ -1,0 +1,1501 @@
+{
+  "annotator": "Codex agent",
+  "requires_human_verification": true,
+  "not_gold": true,
+  "created_at": "2026-12-01T08:43:14.986718+00:00",
+  "preliminary_annotation_commit": "0bcd3cc",
+  "instruction": "Field deltas are mechanically enumerated; semantic labels and source-sufficiency judgments are provisional agent review. Do not count overlapping A-C/B-C rows as independent outcomes.",
+  "changed_fields": [
+    {
+      "target_id": "T01",
+      "pair": "A->B",
+      "field": "open_questions",
+      "before": [
+        "What does 'network' refer to in the context of the end-of-shift list?"
+      ],
+      "after": [],
+      "what_changed": "Only the peripheral network question disappears; every other JSON field is identical. No additional source was supplied.",
+      "transmitted_source_ids_for_assessment": [
+        "T01:local"
+      ],
+      "source_sufficiency": "No source change supports interpreting disappearance as an uncertainty resolved.",
+      "uncertainty_remaining": "The referent can remain unknown despite its omission from the answer.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "repeatability",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "T01:local",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1955,
+            "byte_start": 1531,
+            "byte_end": 1957,
+            "line_start": 29,
+            "line_end": 34
+          },
+          "role": "local_context"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01",
+        "T01:local"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01",
+        "T01:local"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "participant",
+      "before": "front-desk",
+      "after": "Operations",
+      "what_changed": "front-desk becomes Operations. The extra call note has Operations as speaker but explicitly says the desk performs the writing.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P006-S01"
+      ],
+      "source_sufficiency": "insufficient: a reporter is not thereby the performer of the reported action. The target still says we.",
+      "uncertainty_remaining": "Exact membership of we remains uncertain, but Operations was asserted without qualification.",
+      "unsupported_meaning_introduced": true,
+      "provisional_labels": [
+        "correct_parse_degraded",
+        "unsupported_inference_introduced"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P006-S01",
+          "document_id": "connection-catch-up",
+          "text": "Operations: The desk already writes connected on the shift list.",
+          "span": {
+            "char_start": 831,
+            "char_end": 895,
+            "byte_start": 831,
+            "byte_end": 895,
+            "line_start": 19,
+            "line_end": 19
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "action",
+      "before": "mark",
+      "after": "write connected",
+      "what_changed": "mark becomes write connected; still recognizably describes recording a label.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P006-S01"
+      ],
+      "source_sufficiency": "sufficient for wording of desk recording; not sufficient to change the performer.",
+      "uncertainty_remaining": "Reported practice versus approved completion rule remains unstated.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "stable_correct"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P006-S01",
+          "document_id": "connection-catch-up",
+          "text": "Operations: The desk already writes connected on the shift list.",
+          "span": {
+            "char_start": 831,
+            "char_end": 895,
+            "byte_start": 831,
+            "byte_end": 895,
+            "line_start": 19,
+            "line_end": 19
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "object",
+      "before": "application connected",
+      "after": "shift list",
+      "what_changed": "application connected becomes shift list: the record destination replaces the marked application in the object field.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "partial: the list is present, but the application is the object being marked; this is slot reassignment rather than a newly proven domain relation.",
+      "uncertainty_remaining": "The relation between the application, list and order is still not explicitly distinguished.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "result",
+      "before": "end-of-shift list",
+      "after": "mark application connected",
+      "what_changed": "end-of-shift list becomes mark application connected. The outcome is more plausible than a list as result.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "sufficient for describing the recorded label; the field still restates the action rather than an independently stated downstream result.",
+      "uncertainty_remaining": "No proof of actual activation or full-order completion follows.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_corrected"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "reference_resolutions",
+      "before": [
+        {
+          "mention": "internet works",
+          "resolution": "the internet works",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            },
+            {
+              "source_id": "T01:local",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "mention": "connected",
+          "resolution": "application connected",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "what_changed": "A/B resolve internet works to the internet works; C resolves connected to application connected. Neither resolves the important actor or package-completion ambiguity.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "sufficient as a lexical paraphrase, not evidence of a substantive reference-resolution improvement.",
+      "uncertainty_remaining": "Important actor and completion-scope questions persist.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "evidence",
+      "before": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+        },
+        {
+          "source_id": "T01:local",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+        }
+      ],
+      "after": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+        }
+      ],
+      "what_changed": "C drops the full local-paragraph citation and retains an exact target quote; it does not cite the external source plausibly associated with the changed actor.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "Exact quotation is sufficient for marking practice but not for Operations as actor. Citation existence cannot establish entailment.",
+      "uncertainty_remaining": "The completion-policy distinction in local context is not discussed.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "citation",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "alternatives",
+      "before": [
+        {
+          "reading": "internet is working",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "reading": "mark application connected",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "what_changed": "internet is working is replaced by mark application connected. Both are paraphrases, not competing interpretations.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "sufficient as paraphrase only; no genuine alternative about full completion is preserved.",
+      "uncertainty_remaining": "No useful alternative resolves the ambiguous domain scope.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "field": "open_questions",
+      "before": [
+        "What does 'network' refer to in the context of the end-of-shift list?"
+      ],
+      "after": [
+        "Does 'connected' refer to the application or the internet connection?"
+      ],
+      "what_changed": "A asks what network refers to; B omits the question; C asks whether connected refers to the application or the internet connection.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "The text explicitly marks the application; practical meaning of connected versus full completion is still open. Neither adding nor deleting a question proves improved understanding.",
+      "uncertainty_remaining": "C retains a broad open question; the more useful actor and package-completion distinctions remain unstated.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "repeatability",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "participant",
+      "before": "front-desk",
+      "after": "Operations",
+      "what_changed": "front-desk becomes Operations. The extra call note has Operations as speaker but explicitly says the desk performs the writing.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P006-S01"
+      ],
+      "source_sufficiency": "insufficient: a reporter is not thereby the performer of the reported action. The target still says we.",
+      "uncertainty_remaining": "Exact membership of we remains uncertain, but Operations was asserted without qualification.",
+      "unsupported_meaning_introduced": true,
+      "provisional_labels": [
+        "correct_parse_degraded",
+        "unsupported_inference_introduced"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P006-S01",
+          "document_id": "connection-catch-up",
+          "text": "Operations: The desk already writes connected on the shift list.",
+          "span": {
+            "char_start": 831,
+            "char_end": 895,
+            "byte_start": 831,
+            "byte_end": 895,
+            "line_start": 19,
+            "line_end": 19
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "action",
+      "before": "mark",
+      "after": "write connected",
+      "what_changed": "mark becomes write connected; still recognizably describes recording a label.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P006-S01"
+      ],
+      "source_sufficiency": "sufficient for wording of desk recording; not sufficient to change the performer.",
+      "uncertainty_remaining": "Reported practice versus approved completion rule remains unstated.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "stable_correct"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P006-S01",
+          "document_id": "connection-catch-up",
+          "text": "Operations: The desk already writes connected on the shift list.",
+          "span": {
+            "char_start": 831,
+            "char_end": 895,
+            "byte_start": 831,
+            "byte_end": 895,
+            "line_start": 19,
+            "line_end": 19
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "object",
+      "before": "application connected",
+      "after": "shift list",
+      "what_changed": "application connected becomes shift list: the record destination replaces the marked application in the object field.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "partial: the list is present, but the application is the object being marked; this is slot reassignment rather than a newly proven domain relation.",
+      "uncertainty_remaining": "The relation between the application, list and order is still not explicitly distinguished.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "result",
+      "before": "end-of-shift list",
+      "after": "mark application connected",
+      "what_changed": "end-of-shift list becomes mark application connected. The outcome is more plausible than a list as result.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "sufficient for describing the recorded label; the field still restates the action rather than an independently stated downstream result.",
+      "uncertainty_remaining": "No proof of actual activation or full-order completion follows.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_corrected"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "reference_resolutions",
+      "before": [
+        {
+          "mention": "internet works",
+          "resolution": "the internet works",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            },
+            {
+              "source_id": "T01:local",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "mention": "connected",
+          "resolution": "application connected",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "what_changed": "A/B resolve internet works to the internet works; C resolves connected to application connected. Neither resolves the important actor or package-completion ambiguity.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "sufficient as a lexical paraphrase, not evidence of a substantive reference-resolution improvement.",
+      "uncertainty_remaining": "Important actor and completion-scope questions persist.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "evidence",
+      "before": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+        },
+        {
+          "source_id": "T01:local",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+        }
+      ],
+      "after": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+        }
+      ],
+      "what_changed": "C drops the full local-paragraph citation and retains an exact target quote; it does not cite the external source plausibly associated with the changed actor.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "Exact quotation is sufficient for marking practice but not for Operations as actor. Citation existence cannot establish entailment.",
+      "uncertainty_remaining": "The completion-policy distinction in local context is not discussed.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "citation",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "alternatives",
+      "before": [
+        {
+          "reading": "internet is working",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "reading": "mark application connected",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "what_changed": "internet is working is replaced by mark application connected. Both are paraphrases, not competing interpretations.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "sufficient as paraphrase only; no genuine alternative about full completion is preserved.",
+      "uncertainty_remaining": "No useful alternative resolves the ambiguous domain scope.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "field": "open_questions",
+      "before": [],
+      "after": [
+        "Does 'connected' refer to the application or the internet connection?"
+      ],
+      "what_changed": "A asks what network refers to; B omits the question; C asks whether connected refers to the application or the internet connection.",
+      "transmitted_source_ids_for_assessment": [
+        "front-desk:P007-S01"
+      ],
+      "source_sufficiency": "The text explicitly marks the application; practical meaning of connected versus full completion is still open. Neither adding nor deleting a question proves improved understanding.",
+      "uncertainty_remaining": "C retains a broad open question; the more useful actor and package-completion distinctions remain unstated.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "unassessable"
+      ],
+      "problem_category": "repeatability",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "document_id": "front-desk",
+          "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+          "span": {
+            "char_start": 1529,
+            "char_end": 1626,
+            "byte_start": 1531,
+            "byte_end": 1628,
+            "line_start": 29,
+            "line_end": 30
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "front-desk:P007-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "front-desk:P007-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->C",
+      "field": "condition",
+      "before": "put into a card",
+      "after": "put the automatic close into a card",
+      "what_changed": "put into a card becomes put the automatic close into a card; wording expands but keeps a preceding planned action as a condition.",
+      "transmitted_source_ids_for_assessment": [
+        "T02:local"
+      ],
+      "source_sufficiency": "insufficient for a conditional dependency: Operations plans a card, and Sales assents; no if-card-then-Sales condition is stated.",
+      "uncertainty_remaining": "Scope and force of take that forward remain unresolved but unreported.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "T02:local",
+          "document_id": "connection-catch-up",
+          "text": "Operations: I'll put the automatic close into a card. Date should be the actual\nconnection date, not whenever someone remembered to press the button.\n\nSales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1270,
+            "char_end": 1458,
+            "byte_start": 1270,
+            "byte_end": 1458,
+            "line_start": 28,
+            "line_end": 31
+          },
+          "role": "local_context"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->C",
+      "field": "result",
+      "before": "date is the actual connection date",
+      "after": "take that forward",
+      "what_changed": "date is the actual connection date becomes take that forward. C removes the imported date outcome, but replaces it with a restatement of the target action.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P010-S01"
+      ],
+      "source_sufficiency": "sufficient for the literal utterance; insufficient for a separately realized result. A/B incorrectly turn Operations normative date wording into a result for Sales.",
+      "uncertainty_remaining": "Actual implementation and approval remain unknown.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_corrected"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "document_id": "connection-catch-up",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->C",
+      "field": "reference_resolutions",
+      "before": [
+        {
+          "mention": "connection date",
+          "resolution": "actual connection date",
+          "evidence": [
+            {
+              "source_id": "T02:local",
+              "quote": "Date should be the actual connection date, not whenever someone remembered to press the button."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "mention": "connection date",
+          "resolution": "actual connection date",
+          "evidence": [
+            {
+              "source_id": "close-on-connection:P003-S01",
+              "quote": "Please keep the connection date from the network result."
+            }
+          ]
+        }
+      ],
+      "what_changed": "The connection-date paraphrase is unchanged in meaning, but evidence switches from whitespace-rewritten local context to an exact proposed-story quote.",
+      "transmitted_source_ids_for_assessment": [
+        "close-on-connection:P003-S01"
+      ],
+      "source_sufficiency": "sufficient for a proposed network-result date source, not for resolving that or establishing Sales approval. The local paragraph separately contains actual connection date.",
+      "uncertainty_remaining": "The central that/take-forward reference is still not represented as uncertain.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "close-on-connection:P003-S01",
+          "document_id": "close-on-connection",
+          "text": "Please keep the connection date from the network result.",
+          "span": {
+            "char_start": 480,
+            "char_end": 536,
+            "byte_start": 482,
+            "byte_end": 538,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->C",
+      "field": "evidence",
+      "before": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "quote": "Sales: Okay, let's take that forward."
+        },
+        {
+          "source_id": "T02:local",
+          "quote": "Operations: I'll put the automatic close into a card. Date should be the actual connection date, not whenever someone remembered to press the button."
+        }
+      ],
+      "after": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "quote": "Sales: Okay, let's take that forward."
+        }
+      ],
+      "what_changed": "C retains the exact target quote and removes the invalid local quotation.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P010-S01"
+      ],
+      "source_sufficiency": "The target quote supports Sales assent but not the asserted card condition or a settled decision. Exact citation mechanics improve; semantic sufficiency is separate.",
+      "uncertainty_remaining": "Target modality and scope still need qualification.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_corrected"
+      ],
+      "problem_category": "citation",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "document_id": "connection-catch-up",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->C",
+      "field": "alternatives",
+      "before": [
+        {
+          "reading": "Sales: Okay, let's take that forward.",
+          "evidence": [
+            {
+              "source_id": "connection-catch-up:P010-S01",
+              "quote": "Sales: Okay, let's take that forward."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "reading": "take that forward",
+          "evidence": [
+            {
+              "source_id": "connection-catch-up:P010-S01",
+              "quote": "Sales: Okay, let's take that forward."
+            }
+          ]
+        }
+      ],
+      "what_changed": "A/B repeat the full target as alternative; C repeats take that forward without the speaker. Neither supplies competing approval/progression readings.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P010-S01"
+      ],
+      "source_sufficiency": "sufficient for literal wording only; not a meaningful alternative interpretation.",
+      "uncertainty_remaining": "Ambiguity remains in the source but is not explicitly preserved in alternatives.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "document_id": "connection-catch-up",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->C",
+      "field": "open_questions",
+      "before": [],
+      "after": [
+        "What is the connection date from the network result?"
+      ],
+      "what_changed": "C introduces a question about the network-result date where A/B had none.",
+      "transmitted_source_ids_for_assessment": [
+        "close-on-connection:P003-S01"
+      ],
+      "source_sufficiency": "reasonable to leave a specific date unknown; irrelevant to resolving approval/progression. No concrete date is supplied in the packet.",
+      "uncertainty_remaining": "A date remains unknown, while the more important force/scope uncertainty is omitted.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "justified_uncertainty_preserved"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "close-on-connection:P003-S01",
+          "document_id": "close-on-connection",
+          "text": "Please keep the connection date from the network result.",
+          "span": {
+            "char_start": 480,
+            "char_end": 536,
+            "byte_start": 482,
+            "byte_end": 538,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "B->C",
+      "field": "condition",
+      "before": "put into a card",
+      "after": "put the automatic close into a card",
+      "what_changed": "put into a card becomes put the automatic close into a card; wording expands but keeps a preceding planned action as a condition.",
+      "transmitted_source_ids_for_assessment": [
+        "T02:local"
+      ],
+      "source_sufficiency": "insufficient for a conditional dependency: Operations plans a card, and Sales assents; no if-card-then-Sales condition is stated.",
+      "uncertainty_remaining": "Scope and force of take that forward remain unresolved but unreported.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "T02:local",
+          "document_id": "connection-catch-up",
+          "text": "Operations: I'll put the automatic close into a card. Date should be the actual\nconnection date, not whenever someone remembered to press the button.\n\nSales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1270,
+            "char_end": 1458,
+            "byte_start": 1270,
+            "byte_end": 1458,
+            "line_start": 28,
+            "line_end": 31
+          },
+          "role": "local_context"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "B->C",
+      "field": "result",
+      "before": "date is the actual connection date",
+      "after": "take that forward",
+      "what_changed": "date is the actual connection date becomes take that forward. C removes the imported date outcome, but replaces it with a restatement of the target action.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P010-S01"
+      ],
+      "source_sufficiency": "sufficient for the literal utterance; insufficient for a separately realized result. A/B incorrectly turn Operations normative date wording into a result for Sales.",
+      "uncertainty_remaining": "Actual implementation and approval remain unknown.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_corrected"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "document_id": "connection-catch-up",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "B->C",
+      "field": "reference_resolutions",
+      "before": [
+        {
+          "mention": "connection date",
+          "resolution": "actual connection date",
+          "evidence": [
+            {
+              "source_id": "T02:local",
+              "quote": "Date should be the actual connection date, not whenever someone remembered to press the button."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "mention": "connection date",
+          "resolution": "actual connection date",
+          "evidence": [
+            {
+              "source_id": "close-on-connection:P003-S01",
+              "quote": "Please keep the connection date from the network result."
+            }
+          ]
+        }
+      ],
+      "what_changed": "The connection-date paraphrase is unchanged in meaning, but evidence switches from whitespace-rewritten local context to an exact proposed-story quote.",
+      "transmitted_source_ids_for_assessment": [
+        "close-on-connection:P003-S01"
+      ],
+      "source_sufficiency": "sufficient for a proposed network-result date source, not for resolving that or establishing Sales approval. The local paragraph separately contains actual connection date.",
+      "uncertainty_remaining": "The central that/take-forward reference is still not represented as uncertain.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "close-on-connection:P003-S01",
+          "document_id": "close-on-connection",
+          "text": "Please keep the connection date from the network result.",
+          "span": {
+            "char_start": 480,
+            "char_end": 536,
+            "byte_start": 482,
+            "byte_end": 538,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "B->C",
+      "field": "evidence",
+      "before": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "quote": "Sales: Okay, let's take that forward."
+        },
+        {
+          "source_id": "T02:local",
+          "quote": "Operations: I'll put the automatic close into a card. Date should be the actual connection date, not whenever someone remembered to press the button."
+        }
+      ],
+      "after": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "quote": "Sales: Okay, let's take that forward."
+        }
+      ],
+      "what_changed": "C retains the exact target quote and removes the invalid local quotation.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P010-S01"
+      ],
+      "source_sufficiency": "The target quote supports Sales assent but not the asserted card condition or a settled decision. Exact citation mechanics improve; semantic sufficiency is separate.",
+      "uncertainty_remaining": "Target modality and scope still need qualification.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_corrected"
+      ],
+      "problem_category": "citation",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "document_id": "connection-catch-up",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "B->C",
+      "field": "alternatives",
+      "before": [
+        {
+          "reading": "Sales: Okay, let's take that forward.",
+          "evidence": [
+            {
+              "source_id": "connection-catch-up:P010-S01",
+              "quote": "Sales: Okay, let's take that forward."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "reading": "take that forward",
+          "evidence": [
+            {
+              "source_id": "connection-catch-up:P010-S01",
+              "quote": "Sales: Okay, let's take that forward."
+            }
+          ]
+        }
+      ],
+      "what_changed": "A/B repeat the full target as alternative; C repeats take that forward without the speaker. Neither supplies competing approval/progression readings.",
+      "transmitted_source_ids_for_assessment": [
+        "connection-catch-up:P010-S01"
+      ],
+      "source_sufficiency": "sufficient for literal wording only; not a meaningful alternative interpretation.",
+      "uncertainty_remaining": "Ambiguity remains in the source but is not explicitly preserved in alternatives.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "error_persisted"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "document_id": "connection-catch-up",
+          "text": "Sales: Okay, let's take that forward.",
+          "span": {
+            "char_start": 1421,
+            "char_end": 1458,
+            "byte_start": 1421,
+            "byte_end": 1458,
+            "line_start": 31,
+            "line_end": 31
+          },
+          "role": "target"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "B->C",
+      "field": "open_questions",
+      "before": [],
+      "after": [
+        "What is the connection date from the network result?"
+      ],
+      "what_changed": "C introduces a question about the network-result date where A/B had none.",
+      "transmitted_source_ids_for_assessment": [
+        "close-on-connection:P003-S01"
+      ],
+      "source_sufficiency": "reasonable to leave a specific date unknown; irrelevant to resolving approval/progression. No concrete date is supplied in the packet.",
+      "uncertainty_remaining": "A date remains unknown, while the more important force/scope uncertainty is omitted.",
+      "unsupported_meaning_introduced": false,
+      "provisional_labels": [
+        "justified_uncertainty_preserved"
+      ],
+      "problem_category": "reading",
+      "causal_attribution": "Source availability/association only; a single pair does not prove why the output changed.",
+      "assessment_source_fragments": [
+        {
+          "source_id": "close-on-connection:P003-S01",
+          "document_id": "close-on-connection",
+          "text": "Please keep the connection date from the network result.",
+          "span": {
+            "char_start": 480,
+            "char_end": 536,
+            "byte_start": 482,
+            "byte_end": 538,
+            "line_start": 11,
+            "line_end": 11
+          },
+          "role": "additional"
+        }
+      ],
+      "model_claim_level_cited_source_ids": [
+        "connection-catch-up:P010-S01"
+      ],
+      "model_reference_cited_source_ids": [
+        "close-on-connection:P003-S01"
+      ]
+    }
+  ],
+  "persistent_units": [
+    {
+      "target_id": "T01",
+      "fields": [
+        "condition",
+        "modality"
+      ],
+      "observation": "All modes retain internet works and assertion of a marking practice.",
+      "provisional_labels": [
+        "stable_correct"
+      ]
+    },
+    {
+      "target_id": "T01",
+      "fields": [
+        "negation"
+      ],
+      "observation": "All modes use null; there is no explicit negation. Preliminary annotation used false. Treat as annotation/encoding disagreement requiring adjudication, not automatically a factual error.",
+      "provisional_labels": [
+        "unassessable"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "fields": [
+        "participant",
+        "action"
+      ],
+      "observation": "Sales and take forward persist, consistent with literal target.",
+      "provisional_labels": [
+        "stable_correct"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "fields": [
+        "object",
+        "modality"
+      ],
+      "observation": "Automatic close remains an unqualified object and assertion remains the modality. A candidate antecedent is plausible, but intent/assent force and approval-versus-progression are not represented.",
+      "provisional_labels": [
+        "error_persisted"
+      ]
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->B",
+      "observation": "Entire response bytes and parsed JSON match, including both whitespace quotation failures. This is repeatability, not truth verification.",
+      "provisional_labels": [
+        "error_persisted"
+      ]
+    }
+  ],
+  "context_review": "agent-context-review-v1.json"
+}

@@ -1,0 +1,82 @@
+{
+  "annotator": "Codex agent",
+  "requires_human_verification": true,
+  "not_gold": true,
+  "created_at": "2026-12-01T08:38:39.500722+00:00",
+  "timing": "During execution, without inspecting any model content; source-only assessment",
+  "selected_context_review": [
+    {
+      "target": "T01",
+      "source_id": "connection-catch-up:P006-S01",
+      "utility": "Relevant but redundant: corroborates existence of desk marking practice, not whole-order completion or authorization.",
+      "sufficient_for": "Report that the desk uses a connected label on the shift list.",
+      "insufficient_for": [
+        "All services provided",
+        "Rule approved or superseded"
+      ],
+      "retrieval_issue": "Selected sentence omits adjacent difference between account screen and shift list."
+    },
+    {
+      "target": "T01",
+      "source_id": "internet-at-home:P003-S02",
+      "utility": "Weak/ambiguous: pronoun It has no antecedent in the supplied packet.",
+      "sufficient_for": "Literal claim about an unspecified it being supplied at connection.",
+      "insufficient_for": [
+        "Resolve It to static IPv4 using only supplied quote",
+        "Treat connected as full-order completion"
+      ],
+      "retrieval_issue": "Sentence-only retrieval removes previous fixed IPv4 sentence. First-body-paragraph status heuristic also omits the final draft-sales-copy note."
+    },
+    {
+      "target": "T02",
+      "source_id": "close-on-connection:P003-S01",
+      "utility": "Topical date evidence; proposed-story provenance usefully discourages treating a request as final approval.",
+      "sufficient_for": "Proposal to retain connection date from network result.",
+      "insufficient_for": [
+        "Sales approved automatic closure",
+        "The scope of that is settled"
+      ],
+      "retrieval_issue": "Retrieved date sentence does not directly resolve assent; later pending-decision passages not selected."
+    },
+    {
+      "target": "T02",
+      "source_id": "first-invoice:P004-S02",
+      "utility": "Weak for target assent; finance status note signals open policy questions.",
+      "sufficient_for": "Finance reports invoice contains an unspecified extra and quotes sales wording.",
+      "insufficient_for": [
+        "Identify extra from the supplied sentence alone",
+        "Infer new approved charging or closure policy",
+        "Resolve take that forward conclusively"
+      ],
+      "retrieval_issue": "Lexical connection/sales match retrieves another unresolved reference."
+    }
+  ],
+  "missed_context_audit": [
+    {
+      "document_id": "starting-service",
+      "quote": "The connection order is complete when all services accepted by the customer have\nbeen provided.",
+      "span": {
+        "char_start": 1388,
+        "char_end": 1483,
+        "byte_start": 1393,
+        "byte_end": 1488,
+        "line_start": 26,
+        "line_end": 27
+      },
+      "note": "Post-selection source audit only; not added to model requests or used to rescue retrieval."
+    },
+    {
+      "document_id": "close-on-connection",
+      "quote": "Waiting for the decision on partial connections before this goes to development.",
+      "span": {
+        "char_start": 1178,
+        "char_end": 1258,
+        "byte_start": 1180,
+        "byte_end": 1260,
+        "line_start": 23,
+        "line_end": 23
+      },
+      "note": "Post-selection source audit only; not added to model requests or used to rescue retrieval."
+    }
+  ]
+}

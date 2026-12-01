@@ -1,0 +1,41 @@
+{
+  "connection-catch-up:P010-S01": {
+    "document_id": "connection-catch-up",
+    "text": "Sales: Okay, let's take that forward.",
+    "span": {
+      "char_start": 1421,
+      "char_end": 1458,
+      "byte_start": 1421,
+      "byte_end": 1458,
+      "line_start": 31,
+      "line_end": 31
+    },
+    "role": "target"
+  },
+  "T02:local": {
+    "document_id": "connection-catch-up",
+    "text": "Operations: I'll put the automatic close into a card. Date should be the actual\nconnection date, not whenever someone remembered to press the button.\n\nSales: Okay, let's take that forward.",
+    "span": {
+      "char_start": 1270,
+      "char_end": 1458,
+      "byte_start": 1270,
+      "byte_end": 1458,
+      "line_start": 28,
+      "line_end": 31
+    },
+    "role": "local_context"
+  },
+  "connection-catch-up:P001": {
+    "document_id": "connection-catch-up",
+    "text": "29 November, working notes. Captured during the call, not reviewed minutes.\nParticipants are identified by role because the original desk notes used initials.",
+    "span": {
+      "char_start": 23,
+      "char_end": 181,
+      "byte_start": 23,
+      "byte_end": 181,
+      "line_start": 3,
+      "line_end": 4
+    },
+    "role": "provenance"
+  }
+}

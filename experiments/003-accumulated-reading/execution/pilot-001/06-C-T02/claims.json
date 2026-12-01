@@ -1,0 +1,45 @@
+{
+  "claims": [
+    {
+      "participant": "Sales",
+      "action": "take forward",
+      "object": "automatic close",
+      "condition": "put the automatic close into a card",
+      "result": "take that forward",
+      "negation": null,
+      "modality": "assertion",
+      "reference_resolutions": [
+        {
+          "mention": "connection date",
+          "resolution": "actual connection date",
+          "evidence": [
+            {
+              "source_id": "close-on-connection:P003-S01",
+              "quote": "Please keep the connection date from the network result."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "quote": "Sales: Okay, let's take that forward."
+        }
+      ],
+      "alternatives": [
+        {
+          "reading": "take that forward",
+          "evidence": [
+            {
+              "source_id": "connection-catch-up:P010-S01",
+              "quote": "Sales: Okay, let's take that forward."
+            }
+          ]
+        }
+      ],
+      "open_questions": [
+        "What is the connection date from the network result?"
+      ]
+    }
+  ]
+}

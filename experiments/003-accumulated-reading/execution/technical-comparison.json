@@ -1,0 +1,84 @@
+{
+  "model_identity": {
+    "version": "0.40.18"
+  },
+  "pilot_wall_seconds": 218.595117,
+  "by_condition": {
+    "A": {
+      "requests": 2,
+      "wall_seconds_sum": 93.127188,
+      "known_input_tokens_sum": 2385,
+      "known_output_tokens_sum": 861,
+      "missing_token_metrics": 0,
+      "json_valid": 2,
+      "schema_valid": 2,
+      "passed": 1
+    },
+    "B": {
+      "requests": 2,
+      "wall_seconds_sum": 68.816436,
+      "known_input_tokens_sum": 2385,
+      "known_output_tokens_sum": 840,
+      "missing_token_metrics": 0,
+      "json_valid": 2,
+      "schema_valid": 2,
+      "passed": 1
+    },
+    "C": {
+      "requests": 2,
+      "wall_seconds_sum": 53.276427999999996,
+      "known_input_tokens_sum": 2912,
+      "known_output_tokens_sum": 582,
+      "missing_token_metrics": 0,
+      "json_valid": 2,
+      "schema_valid": 2,
+      "passed": 2
+    }
+  },
+  "repeatability": {
+    "T01": {
+      "request_bytes_equal": true,
+      "response_content_bytes_equal": false,
+      "parsed_json_equal": false,
+      "note": "Repeatability, not truth or independent semantic confirmation."
+    },
+    "T02": {
+      "request_bytes_equal": true,
+      "response_content_bytes_equal": true,
+      "parsed_json_equal": true,
+      "note": "Repeatability, not truth or independent semantic confirmation."
+    }
+  },
+  "context_cost": {
+    "T01": {
+      "rendered_packet_utf8_bytes": 1081,
+      "rendered_packet_characters": 1076,
+      "selected_sources": [
+        "connection-catch-up:P006-S01",
+        "internet-at-home:P003-S02"
+      ],
+      "C_minus_B_wall_seconds": -15.779353999999998,
+      "C_minus_B_input_tokens": 272,
+      "C_minus_B_output_tokens": -215,
+      "C_minus_B_prompt_eval_duration_seconds": -0.666008,
+      "C_minus_B_load_duration_seconds": 3.7123e-05,
+      "C_minus_B_eval_duration_seconds": -15.122196,
+      "C_minus_B_total_duration_seconds": -15.780805772
+    },
+    "T02": {
+      "rendered_packet_utf8_bytes": 1003,
+      "rendered_packet_characters": 1003,
+      "selected_sources": [
+        "close-on-connection:P003-S01",
+        "first-invoice:P004-S02"
+      ],
+      "C_minus_B_wall_seconds": 0.23934599999999762,
+      "C_minus_B_input_tokens": 255,
+      "C_minus_B_output_tokens": -43,
+      "C_minus_B_prompt_eval_duration_seconds": -0.285204,
+      "C_minus_B_load_duration_seconds": 0.000989071,
+      "C_minus_B_eval_duration_seconds": 0.522791,
+      "C_minus_B_total_duration_seconds": 0.238587517
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "command": "docker stop scopus-2026-qwen25-reader",
+  "exit_code": 0,
+  "output": "scopus-2026-qwen25-reader\n",
+  "reason": "Six-request pilot completed; stop only the experimental service without further inference."
+}

@@ -1,0 +1,218 @@
+{
+  "model": "qwen2.5:3b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Read only the supplied source fragments and return JSON using the schema.\nExtract claims about TARGET, using LOCAL_CONTEXT and ADDITIONAL_SOURCES only\nas evidence for interpreting that target. These labels and source identifiers\nare not part of the original text. Do not extract unrelated context-only claims.\n\nKeep the participant, action, object, condition, result, negation and modality\nseparate. Missing information remains null. Interpretations are hypotheses until\nsupported by cited original text. Do not turn a document label, date, speaker\nor audience into an actor unless the source establishes that role.\n\nResolve a reference only when the supplied fragments support that resolution.\nOtherwise preserve alternatives or an open question. When sources appear to\nconflict, preserve the competing readings with evidence. A later date or\npositive wording does not automatically approve or supersede a rule.\nDocument kind describes provenance; it does not determine the status of every\nembedded statement. Reader interpretations are distinct from literal excerpts.\n\nEach claim needs exact evidence from TARGET. Context may additionally support\na condition or reference resolution. Cite source_id and an exact contiguous\nquote, preserving all characters, whitespace, line breaks and punctuation.\nDo not merge nonadjacent phrases or rewrite a quotation. A confident assertion\nor repeated reading is not independent evidence of truth.\n\nDo not use external knowledge or remembered product behavior. No claim is\nrequired when the target supports none. Empty claims and unresolved questions\nare valid. Do not add a confidence probability or a process graph.\nReturn JSON only. The JSON schema follows.\n\n{\"$schema\": \"https://json-schema.org/draft/2020-12/schema\", \"additionalProperties\": false, \"properties\": {\"claims\": {\"items\": {\"additionalProperties\": false, \"properties\": {\"action\": {\"type\": [\"string\", \"null\"]}, \"alternatives\": {\"items\": {\"additionalProperties\": false, \"properties\": {\"evidence\": {\"items\": {\"additionalProperties\": false, \"properties\": {\"quote\": {\"minLength\": 1, \"type\": \"string\"}, \"source_id\": {\"type\": \"string\"}}, \"required\": [\"source_id\", \"quote\"], \"type\": \"object\"}, \"type\": \"array\"}, \"reading\": {\"type\": \"string\"}}, \"required\": [\"reading\", \"evidence\"], \"type\": \"object\"}, \"type\": \"array\"}, \"condition\": {\"type\": [\"string\", \"null\"]}, \"evidence\": {\"items\": {\"additionalProperties\": false, \"properties\": {\"quote\": {\"minLength\": 1, \"type\": \"string\"}, \"source_id\": {\"type\": \"string\"}}, \"required\": [\"source_id\", \"quote\"], \"type\": \"object\"}, \"type\": \"array\"}, \"modality\": {\"enum\": [\"assertion\", \"obligation\", \"permission\", \"prohibition\", \"possibility\", \"intention\", \"preference\", null], \"type\": [\"string\", \"null\"]}, \"negation\": {\"type\": [\"boolean\", \"null\"]}, \"object\": {\"type\": [\"string\", \"null\"]}, \"open_questions\": {\"items\": {\"type\": \"string\"}, \"type\": \"array\"}, \"participant\": {\"type\": [\"string\", \"null\"]}, \"reference_resolutions\": {\"items\": {\"additionalProperties\": false, \"properties\": {\"evidence\": {\"items\": {\"additionalProperties\": false, \"properties\": {\"quote\": {\"minLength\": 1, \"type\": \"string\"}, \"source_id\": {\"type\": \"string\"}}, \"required\": [\"source_id\", \"quote\"], \"type\": \"object\"}, \"type\": \"array\"}, \"mention\": {\"type\": \"string\"}, \"resolution\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"mention\", \"resolution\", \"evidence\"], \"type\": \"object\"}, \"type\": \"array\"}, \"result\": {\"type\": [\"string\", \"null\"]}}, \"required\": [\"participant\", \"action\", \"object\", \"condition\", \"result\", \"negation\", \"modality\", \"reference_resolutions\", \"evidence\", \"alternatives\", \"open_questions\"], \"type\": \"object\"}, \"type\": \"array\"}}, \"required\": [\"claims\"], \"title\": \"Evidence-grounded target reading v1\", \"type\": \"object\"}"
+    },
+    {
+      "role": "user",
+      "content": "{\n  \"TARGET\": {\n    \"source_id\": \"front-desk:P007-S01\",\n    \"text\": \"For the end-of-shift list we have been marking the application connected when\\nthe internet works.\"\n  },\n  \"LOCAL_CONTEXT\": {\n    \"source_id\": \"T01:local\",\n    \"text\": \"For the end-of-shift list we have been marking the application connected when\\nthe internet works. If the static address is still with network, put the follow-up\\nin the comment and pass it to the next shift. Please don't lose these in the pile\\nof new applications. The new terms use \\\"all services\\\" for completion; I have not\\nupdated this bit of the sheet yet because the team still asks which screen they\\nare supposed to close.\",\n    \"span\": {\n      \"char_start\": 1529,\n      \"char_end\": 1955,\n      \"byte_start\": 1531,\n      \"byte_end\": 1957,\n      \"line_start\": 29,\n      \"line_end\": 34\n    }\n  },\n  \"DOCUMENT_PROVENANCE\": {\n    \"document_kind\": \"Pilot desk sheet\",\n    \"source_id\": \"front-desk:P001\",\n    \"quote\": \"Copied from the pilot desk sheet, 24 November. Please add anything the next shift\\nneeds rather than leaving it only in a personal chat.\"\n  },\n  \"ADDITIONAL_SOURCES\": []\n}\n"
+    }
+  ],
+  "format": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Evidence-grounded target reading v1",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "participant": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "action": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "object": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "condition": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "result": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "negation": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "modality": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "assertion",
+                "obligation",
+                "permission",
+                "prohibition",
+                "possibility",
+                "intention",
+                "preference",
+                null
+              ]
+            },
+            "reference_resolutions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "mention": {
+                    "type": "string"
+                  },
+                  "resolution": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "evidence": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "source_id": {
+                          "type": "string"
+                        },
+                        "quote": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "source_id",
+                        "quote"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "mention",
+                  "resolution",
+                  "evidence"
+                ]
+              }
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "source_id": {
+                    "type": "string"
+                  },
+                  "quote": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "quote"
+                ]
+              }
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "reading": {
+                    "type": "string"
+                  },
+                  "evidence": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "source_id": {
+                          "type": "string"
+                        },
+                        "quote": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "source_id",
+                        "quote"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "reading",
+                  "evidence"
+                ]
+              }
+            },
+            "open_questions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "participant",
+            "action",
+            "object",
+            "condition",
+            "result",
+            "negation",
+            "modality",
+            "reference_resolutions",
+            "evidence",
+            "alternatives",
+            "open_questions"
+          ]
+        }
+      }
+    },
+    "required": [
+      "claims"
+    ]
+  },
+  "stream": false,
+  "think": false,
+  "keep_alive": "10m",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 1536,
+    "num_thread": 8,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "top_k": 1,
+    "top_p": 1,
+    "repeat_penalty": 1.0
+  }
+}

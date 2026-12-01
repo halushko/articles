@@ -1,0 +1,51 @@
+{
+  "claims": [
+    {
+      "participant": "front-desk",
+      "action": "mark",
+      "object": "application connected",
+      "condition": "internet works",
+      "result": "end-of-shift list",
+      "negation": null,
+      "modality": "assertion",
+      "reference_resolutions": [
+        {
+          "mention": "internet works",
+          "resolution": "the internet works",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            },
+            {
+              "source_id": "T01:local",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+        },
+        {
+          "source_id": "T01:local",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close."
+        }
+      ],
+      "alternatives": [
+        {
+          "reading": "internet is working",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "open_questions": []
+    }
+  ]
+}

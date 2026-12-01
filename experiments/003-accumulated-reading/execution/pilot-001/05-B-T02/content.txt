@@ -1,0 +1,47 @@
+{
+  "claims": [
+    {
+      "participant": "Sales",
+      "action": "take forward",
+      "object": "automatic close",
+      "condition": "put into a card",
+      "result": "date is the actual connection date",
+      "negation": null,
+      "modality": "assertion",
+      "reference_resolutions": [
+        {
+          "mention": "connection date",
+          "resolution": "actual connection date",
+          "evidence": [
+            {
+              "source_id": "T02:local",
+              "quote": "Date should be the actual connection date, not whenever someone remembered to press the button."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "connection-catch-up:P010-S01",
+          "quote": "Sales: Okay, let's take that forward."
+        },
+        {
+          "source_id": "T02:local",
+          "quote": "Operations: I'll put the automatic close into a card. Date should be the actual connection date, not whenever someone remembered to press the button."
+        }
+      ],
+      "alternatives": [
+        {
+          "reading": "Sales: Okay, let's take that forward.",
+          "evidence": [
+            {
+              "source_id": "connection-catch-up:P010-S01",
+              "quote": "Sales: Okay, let's take that forward."
+            }
+          ]
+        }
+      ],
+      "open_questions": []
+    }
+  ]
+}

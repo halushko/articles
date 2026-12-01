@@ -1,0 +1,88 @@
+{
+  "selected": [
+    {
+      "id": "close-on-connection:P003-S01",
+      "document_id": "close-on-connection",
+      "path": "corpus/close-on-connection.md",
+      "start_char": 480,
+      "score": 2.422800725770297,
+      "shared_terms": [
+        "connection",
+        "date"
+      ],
+      "decision": "selected"
+    },
+    {
+      "id": "first-invoice:P004-S02",
+      "document_id": "first-invoice",
+      "path": "corpus/first-invoice.md",
+      "start_char": 811,
+      "score": 2.211704349740466,
+      "shared_terms": [
+        "connection",
+        "sales"
+      ],
+      "decision": "selected"
+    }
+  ],
+  "ranking": [
+    {
+      "id": "close-on-connection:P003-S01",
+      "document_id": "close-on-connection",
+      "path": "corpus/close-on-connection.md",
+      "start_char": 480,
+      "score": 2.422800725770297,
+      "shared_terms": [
+        "connection",
+        "date"
+      ],
+      "decision": "selected"
+    },
+    {
+      "id": "first-invoice:P004-S02",
+      "document_id": "first-invoice",
+      "path": "corpus/first-invoice.md",
+      "start_char": 811,
+      "score": 2.211704349740466,
+      "shared_terms": [
+        "connection",
+        "sales"
+      ],
+      "decision": "selected"
+    },
+    {
+      "id": "checking-the-first-connections:P006-S03",
+      "document_id": "checking-the-first-connections",
+      "path": "corpus/checking-the-first-connections.md",
+      "start_char": 1538,
+      "score": 1.502557224917302,
+      "shared_terms": [
+        "connection",
+        "date"
+      ],
+      "decision": "record_limit"
+    }
+  ],
+  "rendered": [
+    {
+      "source_id": "close-on-connection:P003-S01",
+      "path": "corpus/close-on-connection.md",
+      "document_kind": "Proposed story",
+      "statement_status": "unreviewed excerpt; approval unknown",
+      "status_source_id": "close-on-connection:P001",
+      "status_quote": "Status: Proposed. Entered 30 November after the connection catch-up.\nOwner: Operations. Acceptance wording still being discussed.",
+      "quote": "Please keep the connection date from the network result."
+    },
+    {
+      "source_id": "first-invoice:P004-S02",
+      "path": "corpus/first-invoice.md",
+      "document_kind": "Finance correspondence",
+      "statement_status": "unreviewed excerpt; approval unknown",
+      "status_source_id": "first-invoice:P001",
+      "status_quote": "Finance note circulated on 28 November. The paragraphs about late static delivery\nare questions for the next catch-up, rather than a new charging policy.",
+      "quote": "The\ninvoice contains the extra, but sales say \"provided at connection\"."
+    }
+  ],
+  "rendered_utf8_bytes": 1003,
+  "reason": "selected"
+}

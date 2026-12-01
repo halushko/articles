@@ -1,0 +1,32 @@
+{
+  "request_id": "A/T01",
+  "ordinal": 1,
+  "started_at": "2026-12-01T08:38:08.194046+00:00",
+  "request_sha256": "35c020997f6bbbb744aa3b2782d0d6386218f005d3fc1e4262c7c2997dd1655b",
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.18",
+  "timeout_seconds": 180,
+  "endpoint": "http://127.0.0.1:11435/api/chat",
+  "inference_attempts": 1,
+  "http_status": 200,
+  "response_headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 08:39:15 GMT",
+    "Connection": "close",
+    "Transfer-Encoding": "chunked"
+  },
+  "ended_at": "2026-12-01T08:39:15.298277+00:00",
+  "wall_seconds": 67.49915,
+  "response_sha256": "f4a2e30c296d00a9891f0dd33bf642ee8a90eec424220dcc7a82a5bb3841ddc7",
+  "ollama_metrics": {
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 67493370941,
+    "load_duration": 14422657907,
+    "prompt_eval_count": 1221,
+    "prompt_eval_duration": 15415623000,
+    "eval_count": 537,
+    "eval_duration": 37639858000
+  }
+}

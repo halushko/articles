@@ -1,0 +1,16 @@
+{
+  "started_at": "2026-12-01T08:38:04.847978+00:00",
+  "order": [
+    "A/T01",
+    "A/T02",
+    "B/T01",
+    "C/T01",
+    "B/T02",
+    "C/T02"
+  ],
+  "results": [],
+  "preflight_errors": [],
+  "max_wall_seconds": 1200,
+  "research_commit": "03aad7d9534d7e6c3350897cd2b4a4c345f1fa4e",
+  "agent_annotation_sha256": "acb2a707a07a245bc1b377f9f670e00f31ef4e0a1a20e4cbff6b67ca7b1a6c4d"
+}

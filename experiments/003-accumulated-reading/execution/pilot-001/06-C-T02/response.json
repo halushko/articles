@@ -1,0 +1,17 @@
+{
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-01T08:41:42.246788269Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"claims\": [\n    {\n      \"participant\": \"Sales\",\n      \"action\": \"take forward\",\n      \"object\": \"automatic close\",\n      \"condition\": \"put the automatic close into a card\",\n      \"result\": \"take that forward\",\n      \"negation\": null,\n      \"modality\": \"assertion\",\n      \"reference_resolutions\": [\n        {\n          \"mention\": \"connection date\",\n          \"resolution\": \"actual connection date\",\n          \"evidence\": [\n            {\n              \"source_id\": \"close-on-connection:P003-S01\",\n              \"quote\": \"Please keep the connection date from the network result.\"\n            }\n          ]\n        }\n      ],\n      \"evidence\": [\n        {\n          \"source_id\": \"connection-catch-up:P010-S01\",\n          \"quote\": \"Sales: Okay, let's take that forward.\"\n        }\n      ],\n      \"alternatives\": [\n        {\n          \"reading\": \"take that forward\",\n          \"evidence\": [\n            {\n              \"source_id\": \"connection-catch-up:P010-S01\",\n              \"quote\": \"Sales: Okay, let's take that forward.\"\n            }\n          ]\n        }\n      ],\n      \"open_questions\": [\n        \"What is the connection date from the network result?\"\n      ]\n    }\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 27974015104,
+  "load_duration": 3324184,
+  "prompt_eval_count": 1419,
+  "prompt_eval_cached_count": 1157,
+  "prompt_eval_duration": 3922472000,
+  "eval_count": 281,
+  "eval_duration": 24030302000
+}

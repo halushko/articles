@@ -1,0 +1,45 @@
+{
+  "claims": [
+    {
+      "participant": "Operations",
+      "action": "write connected",
+      "object": "shift list",
+      "condition": "internet works",
+      "result": "mark application connected",
+      "negation": null,
+      "modality": "assertion",
+      "reference_resolutions": [
+        {
+          "mention": "connected",
+          "resolution": "application connected",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "front-desk:P007-S01",
+          "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+        }
+      ],
+      "alternatives": [
+        {
+          "reading": "mark application connected",
+          "evidence": [
+            {
+              "source_id": "front-desk:P007-S01",
+              "quote": "For the end-of-shift list we have been marking the application connected when\nthe internet works."
+            }
+          ]
+        }
+      ],
+      "open_questions": [
+        "Does 'connected' refer to the application or the internet connection?"
+      ]
+    }
+  ]
+}

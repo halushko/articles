@@ -1,0 +1,41 @@
+{
+  "front-desk:P007-S01": {
+    "document_id": "front-desk",
+    "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+    "span": {
+      "char_start": 1529,
+      "char_end": 1626,
+      "byte_start": 1531,
+      "byte_end": 1628,
+      "line_start": 29,
+      "line_end": 30
+    },
+    "role": "target"
+  },
+  "T01:local": {
+    "document_id": "front-desk",
+    "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+    "span": {
+      "char_start": 1529,
+      "char_end": 1955,
+      "byte_start": 1531,
+      "byte_end": 1957,
+      "line_start": 29,
+      "line_end": 34
+    },
+    "role": "local_context"
+  },
+  "front-desk:P001": {
+    "document_id": "front-desk",
+    "text": "Copied from the pilot desk sheet, 24 November. Please add anything the next shift\nneeds rather than leaving it only in a personal chat.",
+    "span": {
+      "char_start": 35,
+      "char_end": 170,
+      "byte_start": 37,
+      "byte_end": 172,
+      "line_start": 3,
+      "line_end": 4
+    },
+    "role": "provenance"
+  }
+}
