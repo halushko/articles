@@ -1,0 +1,682 @@
+[
+  {
+    "sentence_id": "front-desk:P001-S01",
+    "text": "Copied from the pilot desk sheet, 24 November.",
+    "source_span": {
+      "char_start": 35,
+      "char_end": 81,
+      "byte_start": 37,
+      "byte_end": 83,
+      "line_start": 3,
+      "line_end": 3
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P001-S02",
+    "text": "Please add anything the next shift\nneeds rather than leaving it only in a personal chat.",
+    "source_span": {
+      "char_start": 82,
+      "char_end": 170,
+      "byte_start": 84,
+      "byte_end": 172,
+      "line_start": 3,
+      "line_end": 4
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      2,
+      7,
+      10
+    ],
+    "lexical_signals": [
+      {
+        "index": 12,
+        "text": "only",
+        "span": {
+          "char_start": 146,
+          "char_end": 150,
+          "byte_start": 148,
+          "byte_end": 152,
+          "line_start": 4,
+          "line_end": 4
+        }
+      }
+    ],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal",
+      "lexical_signals_require_scope_review"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P002-S01",
+    "text": "Take the request when you start dealing with it, otherwise two of us end up\ncalling the same person.",
+    "source_span": {
+      "char_start": 172,
+      "char_end": 272,
+      "byte_start": 174,
+      "byte_end": 274,
+      "line_start": 6,
+      "line_end": 7
+    },
+    "linked_expression_ids": [
+      "P002-actions-L01"
+    ],
+    "unrepresented_sensitive_heads": [
+      15
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P002-S02",
+    "text": "Check the flat as well as the building.",
+    "source_span": {
+      "char_start": 273,
+      "char_end": 312,
+      "byte_start": 275,
+      "byte_end": 314,
+      "line_start": 7,
+      "line_end": 7
+    },
+    "linked_expression_ids": [
+      "P002-actions-L02",
+      "P002-actions-L03"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P002-S03",
+    "text": "We have already\nhad an address come back with a different entrance and it looked like a duplicate.",
+    "source_span": {
+      "char_start": 313,
+      "char_end": 411,
+      "byte_start": 315,
+      "byte_end": 413,
+      "line_start": 7,
+      "line_end": 8
+    },
+    "linked_expression_ids": [
+      "P002-actions-L04"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P002-S04",
+    "text": "The customer can correct the details when we ask a question.",
+    "source_span": {
+      "char_start": 412,
+      "char_end": 472,
+      "byte_start": 414,
+      "byte_end": 474,
+      "line_start": 9,
+      "line_end": 9
+    },
+    "linked_expression_ids": [
+      "P002-actions-L05"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P003-S01",
+    "text": "The gigabit selection is a wish until the address has been checked.",
+    "source_span": {
+      "char_start": 474,
+      "char_end": 541,
+      "byte_start": 476,
+      "byte_end": 543,
+      "line_start": 11,
+      "line_end": 11
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      6,
+      12
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P003-S02",
+    "text": "For buildings\nwhere we only have a hundred, call or send the lower option back.",
+    "source_span": {
+      "char_start": 542,
+      "char_end": 621,
+      "byte_start": 544,
+      "byte_end": 623,
+      "line_start": 11,
+      "line_end": 12
+    },
+    "linked_expression_ids": [
+      "P003-actions-L02"
+    ],
+    "unrepresented_sensitive_heads": [
+      6,
+      10
+    ],
+    "lexical_signals": [
+      {
+        "index": 5,
+        "text": "only",
+        "span": {
+          "char_start": 565,
+          "char_end": 569,
+          "byte_start": 567,
+          "byte_end": 571,
+          "line_start": 12,
+          "line_end": 12
+        }
+      }
+    ],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal",
+      "lexical_signals_require_scope_review"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P003-S03",
+    "text": "Do the same for\nthe white IP if it is unavailable.",
+    "source_span": {
+      "char_start": 622,
+      "char_end": 672,
+      "byte_start": 624,
+      "byte_end": 674,
+      "line_start": 12,
+      "line_end": 13
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      1
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P003-S04",
+    "text": "The customer needs to see the new monthly\namount.",
+    "source_span": {
+      "char_start": 673,
+      "char_end": 722,
+      "byte_start": 675,
+      "byte_end": 724,
+      "line_start": 13,
+      "line_end": 14
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      3,
+      5
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P003-S05",
+    "text": "Avoid agreeing a different package only in an internal note.",
+    "source_span": {
+      "char_start": 723,
+      "char_end": 783,
+      "byte_start": 725,
+      "byte_end": 785,
+      "line_start": 14,
+      "line_end": 14
+    },
+    "linked_expression_ids": [
+      "P003-actions-L03"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [
+      {
+        "index": 1,
+        "text": "Avoid",
+        "span": {
+          "char_start": 723,
+          "char_end": 728,
+          "byte_start": 725,
+          "byte_end": 730,
+          "line_start": 14,
+          "line_end": 14
+        }
+      },
+      {
+        "index": 6,
+        "text": "only",
+        "span": {
+          "char_start": 758,
+          "char_end": 762,
+          "byte_start": 760,
+          "byte_end": 764,
+          "line_start": 14,
+          "line_end": 14
+        }
+      }
+    ],
+    "warnings": [
+      "lexical_signals_require_scope_review"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P004-S01",
+    "text": "The date on the form is the day the person would like us to come.",
+    "source_span": {
+      "char_start": 785,
+      "char_end": 850,
+      "byte_start": 787,
+      "byte_end": 852,
+      "line_start": 16,
+      "line_end": 16
+    },
+    "linked_expression_ids": [
+      "P004-actions-L01"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P004-S02",
+    "text": "The date from\nthe technical check is when network think it can be done.",
+    "source_span": {
+      "char_start": 851,
+      "char_end": 922,
+      "byte_start": 853,
+      "byte_end": 924,
+      "line_start": 16,
+      "line_end": 17
+    },
+    "linked_expression_ids": [
+      "P004-actions-L02"
+    ],
+    "unrepresented_sensitive_heads": [
+      14
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P004-S03",
+    "text": "Put the agreed window\non the request once the customer has accepted.",
+    "source_span": {
+      "char_start": 923,
+      "char_end": 991,
+      "byte_start": 925,
+      "byte_end": 993,
+      "line_start": 17,
+      "line_end": 18
+    },
+    "linked_expression_ids": [
+      "P004-actions-L03"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P004-S04",
+    "text": "For remote work there is still a\npromised time, even though nobody needs to wait for an engineer.",
+    "source_span": {
+      "char_start": 992,
+      "char_end": 1089,
+      "byte_start": 994,
+      "byte_end": 1091,
+      "line_start": 18,
+      "line_end": 19
+    },
+    "linked_expression_ids": [
+      "P004-actions-L04"
+    ],
+    "unrepresented_sensitive_heads": [
+      16
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P005-S01",
+    "text": "When moving a slot, write the reason for the customer.",
+    "source_span": {
+      "char_start": 1091,
+      "char_end": 1145,
+      "byte_start": 1093,
+      "byte_end": 1147,
+      "line_start": 21,
+      "line_end": 21
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      6
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P005-S02",
+    "text": "A note saying \"rescheduled\"\ndoes not tell them whether they need to be home tomorrow.",
+    "source_span": {
+      "char_start": 1146,
+      "char_end": 1231,
+      "byte_start": 1148,
+      "byte_end": 1233,
+      "line_start": 21,
+      "line_end": 22
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      3,
+      9,
+      13,
+      15
+    ],
+    "lexical_signals": [
+      {
+        "index": 8,
+        "text": "not",
+        "span": {
+          "char_start": 1179,
+          "char_end": 1182,
+          "byte_start": 1181,
+          "byte_end": 1184,
+          "line_start": 22,
+          "line_end": 22
+        }
+      }
+    ],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal",
+      "lexical_signals_require_scope_review"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P005-S03",
+    "text": "Keep the old arrangement\nvisible for the next person who opens the request.",
+    "source_span": {
+      "char_start": 1232,
+      "char_end": 1307,
+      "byte_start": 1234,
+      "byte_end": 1309,
+      "line_start": 22,
+      "line_end": 23
+    },
+    "linked_expression_ids": [
+      "P005-actions-L02"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P006-S01",
+    "text": "Once the contract and money are sorted, pass the connection for execution.",
+    "source_span": {
+      "char_start": 1309,
+      "char_end": 1383,
+      "byte_start": 1311,
+      "byte_end": 1385,
+      "line_start": 25,
+      "line_end": 25
+    },
+    "linked_expression_ids": [
+      "P006-actions-L02"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P006-S02",
+    "text": "A red\npayment attempt can mean a bank rejection or a provider problem.",
+    "source_span": {
+      "char_start": 1384,
+      "char_end": 1454,
+      "byte_start": 1386,
+      "byte_end": 1456,
+      "line_start": 25,
+      "line_end": 26
+    },
+    "linked_expression_ids": [
+      "P006-actions-L03"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P006-S03",
+    "text": "If they paid\nalready, check the invoice before asking them to repeat it.",
+    "source_span": {
+      "char_start": 1455,
+      "char_end": 1527,
+      "byte_start": 1457,
+      "byte_end": 1529,
+      "line_start": 26,
+      "line_end": 27
+    },
+    "linked_expression_ids": [
+      "P006-actions-L01"
+    ],
+    "unrepresented_sensitive_heads": [
+      10
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P007-S01",
+    "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+    "source_span": {
+      "char_start": 1529,
+      "char_end": 1626,
+      "byte_start": 1531,
+      "byte_end": 1628,
+      "line_start": 29,
+      "line_end": 30
+    },
+    "linked_expression_ids": [
+      "P007-actions-L01"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P007-S02",
+    "text": "If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift.",
+    "source_span": {
+      "char_start": 1627,
+      "char_end": 1735,
+      "byte_start": 1629,
+      "byte_end": 1737,
+      "line_start": 30,
+      "line_end": 31
+    },
+    "linked_expression_ids": [
+      "P007-actions-L02",
+      "P007-actions-L03"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P007-S03",
+    "text": "Please don't lose these in the pile\nof new applications.",
+    "source_span": {
+      "char_start": 1736,
+      "char_end": 1792,
+      "byte_start": 1738,
+      "byte_end": 1794,
+      "line_start": 31,
+      "line_end": 32
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      4
+    ],
+    "lexical_signals": [
+      {
+        "index": 3,
+        "text": "n't",
+        "span": {
+          "char_start": 1745,
+          "char_end": 1748,
+          "byte_start": 1747,
+          "byte_end": 1750,
+          "line_start": 31,
+          "line_end": 31
+        }
+      }
+    ],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal",
+      "lexical_signals_require_scope_review"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P007-S04",
+    "text": "The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+    "source_span": {
+      "char_start": 1793,
+      "char_end": 1955,
+      "byte_start": 1795,
+      "byte_end": 1957,
+      "line_start": 32,
+      "line_end": 34
+    },
+    "linked_expression_ids": [
+      "P007-actions-L04",
+      "P007-actions-L05"
+    ],
+    "unrepresented_sensitive_heads": [
+      28,
+      31
+    ],
+    "lexical_signals": [
+      {
+        "index": 14,
+        "text": "not",
+        "span": {
+          "char_start": 1849,
+          "char_end": 1852,
+          "byte_start": 1851,
+          "byte_end": 1854,
+          "line_start": 32,
+          "line_end": 32
+        }
+      }
+    ],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal",
+      "lexical_signals_require_scope_review"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P008-S01",
+    "text": "Customer-facing notes and our own comments are different fields.",
+    "source_span": {
+      "char_start": 1957,
+      "char_end": 2021,
+      "byte_start": 1959,
+      "byte_end": 2023,
+      "line_start": 36,
+      "line_end": 36
+    },
+    "linked_expression_ids": [
+      "P008-actions-L01"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P008-S02",
+    "text": "Anything about\ncalling back, a delay or a changed date needs to reach the customer.",
+    "source_span": {
+      "char_start": 2022,
+      "char_end": 2105,
+      "byte_start": 2024,
+      "byte_end": 2107,
+      "line_start": 36,
+      "line_end": 37
+    },
+    "linked_expression_ids": [],
+    "unrepresented_sensitive_heads": [
+      12,
+      14
+    ],
+    "lexical_signals": [],
+    "warnings": [
+      "sensitive_source_structure_without_linked_proposal"
+    ],
+    "not_a_semantic_omission_verdict": true
+  },
+  {
+    "sentence_id": "front-desk:P008-S03",
+    "text": "Equipment\ndetails and shift handover can stay in the desk notes.",
+    "source_span": {
+      "char_start": 2106,
+      "char_end": 2170,
+      "byte_start": 2108,
+      "byte_end": 2172,
+      "line_start": 37,
+      "line_end": 38
+    },
+    "linked_expression_ids": [
+      "P008-actions-L02"
+    ],
+    "unrepresented_sensitive_heads": [],
+    "lexical_signals": [],
+    "warnings": [],
+    "not_a_semantic_omission_verdict": true
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "protected_files_checked": 1017,
+  "sentences": 28,
+  "tokens_with_original_byte_mapping": 434,
+  "reader_lines": 27,
+  "pre_run_lock": "unchanged",
+  "prior_materials": "unchanged",
+  "checks": "passed",
+  "semantic_correctness": "not tested"
+}

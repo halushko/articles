@@ -1,0 +1,3 @@
+Loading parser from serialized file /tools/englishPCFG.ser.gz ... done [3.1 sec].
+JAVA=17.0.21.1+2 MAX_HEAP=2147483648
+VERIFIED_PCFG_ONLY doPCFG=true doDep=false reranker=null class=edu.stanford.nlp.parser.lexparser.LexicalizedParser

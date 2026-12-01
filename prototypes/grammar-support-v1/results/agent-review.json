@@ -1,0 +1,227 @@
+{
+  "status": "Post-run analytical annotation by agent; requires human verification; not independent gold",
+  "expression_reviews": [
+    {
+      "id": "P001-actions-L01",
+      "assessment": "Unmatched instruction echo, not a source action. The alignment failure is useful; grammar does not diagnose why the reader echoed instructions."
+    },
+    {
+      "id": "P001-actions-L02",
+      "assessment": "No-proposal marker retained. Source P001-S02 contains a request to add information; source audit flags its uncovered structure. This marker alone is not evidence of an empty paragraph."
+    },
+    {
+      "id": "P002-actions-L01",
+      "assessment": "Valid short label. Attached when-clause should accompany any assertion. Parser makes Take a ccomp of end: suspicious attachment across otherwise; imperative detection consequently misses it."
+    },
+    {
+      "id": "P002-actions-L02",
+      "assessment": "Valid short label. Imperative executor is not named. This warning is a limitation of actor inference, not a Qwen error."
+    },
+    {
+      "id": "P002-actions-L03",
+      "assessment": "Valid compressed coordination label; gapped alignment has two determiner choices. Missing-argument warning partly reflects another coordinated object, not a faulty label."
+    },
+    {
+      "id": "P002-actions-L04",
+      "assessment": "Text-grounded but unfinished historical description, not a useful complete action assertion. Need the address/entrance and duplicate appearance; argument warning useful but incomplete."
+    },
+    {
+      "id": "P002-actions-L05",
+      "assessment": "Valid label retains can and customer. Details and when we ask a question must accompany the assertion; attached-clause warning useful."
+    },
+    {
+      "id": "P003-actions-L01",
+      "assessment": "No alignment: checked has source POS VBN but reader Check and source address order differ. This bounded ordered matcher cannot recover the passive-to-active paraphrase. Manual candidate only: P003-S01; actor unknown and until-state relation must not become a command."
+    },
+    {
+      "id": "P003-actions-L02",
+      "assessment": "Valid label, but absence of candidate warning misses the for-buildings/where-only-have-a-hundred context attached outside send. Source audit flags surrounding structure. Dependency locality is insufficient."
+    },
+    {
+      "id": "P003-actions-L03",
+      "assessment": "Useful warning: agreeing is xcomp of Avoid; only and internal note are retained as review context. Standalone Agree could reverse the instruction if promoted to an assertion. Do not infer that all agreement is forbidden or establish only-scope automatically."
+    },
+    {
+      "id": "P004-actions-L01",
+      "assessment": "Nominal label may be useful, but omits is the day/person would like us to come. Copular head day and attached clause provide descriptive-state context, not an imperative."
+    },
+    {
+      "id": "P004-actions-L02",
+      "assessment": "Nominal label omits technical estimate meaning. Clausal support retained, but network think and passive it need semantic clarification; no actor inferred."
+    },
+    {
+      "id": "P004-actions-L03",
+      "assessment": "Valid label; once the customer has accepted must remain attached without automatic business-precondition promotion. agreed also gets a verbal candidate; not proof of a separate agreement event."
+    },
+    {
+      "id": "P004-actions-L04",
+      "assessment": "Grounded state description. even though nobody needs to wait is contrast/context, not a prerequisite; attached-clause warning is a carry-along notice."
+    },
+    {
+      "id": "P005-actions-L01",
+      "assessment": "Unmapped: quoted rescheduled is tagged NN, so source lemma remains rescheduled. Manual candidate P005-S02 only; not tell and whether are critical, but no automatic reschedule-to-report link was recovered. This is a real limitation, not a proven reader error."
+    },
+    {
+      "id": "P005-actions-L02",
+      "assessment": "Valid shortened command; visible is an important result-state omitted from the label. Complement and relative-clause warnings are useful; next person is beneficiary/context, not automatically executor."
+    },
+    {
+      "id": "P005-actions-L03",
+      "assessment": "No-proposal marker occurs alongside actual proposals; retained without claiming the paragraph has no actions. P005-S01 and S02 remain source-audit review targets."
+    },
+    {
+      "id": "P006-actions-L01",
+      "assessment": "Valid label. If paid already and before asking to repeat are attached context. Warning useful, without deciding the referent of it or payment policy."
+    },
+    {
+      "id": "P006-actions-L02",
+      "assessment": "Valid label. Once contract and money are sorted and for execution should accompany it. Passive sorted does not establish who sorts them."
+    },
+    {
+      "id": "P006-actions-L03",
+      "assessment": "Nominal label misses can mean and the alternative bank/provider explanations. Modality warning useful: red is not proof of bank rejection."
+    },
+    {
+      "id": "P007-actions-L01",
+      "assessment": "Label grounded through marking lemma, but historical practice have been marking and when internet works must remain. Syntax alone does not distinguish practice from approved rule."
+    },
+    {
+      "id": "P007-actions-L02",
+      "assessment": "Grounded compressed label. Keep if-clause and next-shift continuation. Parser also treats follow in follow-up as a verb candidate: suspicious POS/segmentation analysis, not a separate action to accept."
+    },
+    {
+      "id": "P007-actions-L03",
+      "assessment": "Grounded compressed coordinated action. Missing-argument warning useful; local frames miss inheritance of the shared if-clause for pass. No automatic identity of it established."
+    },
+    {
+      "id": "P007-actions-L04",
+      "assessment": "Grounded label, but imperative-looking Use is actually source declarative use with subject new terms. Subject/parallel context should remain; not evidence of approval or a new instruction."
+    },
+    {
+      "id": "P007-actions-L05",
+      "assessment": "Grounded but gapped: original not updated this bit of the sheet yet. Negation retained in label; restrictor warning must not be counted as lost negation. because/team asks context remains. Parser tags screen VBP and which as subject: suspected parse error."
+    },
+    {
+      "id": "P008-actions-L01",
+      "assessment": "Legitimate object label, insufficient assertion. Copular fields and coordinated own comments recover a state distinction. No evidence this label is a bad extraction merely because nonverbal."
+    },
+    {
+      "id": "P008-actions-L02",
+      "assessment": "Legitimate object label. Under stay, equipment details/shift handover are subjects, can is modality, desk notes location. Warning identifies missing assertion context; desk notes must not become actor."
+    }
+  ],
+  "source_reviews": [
+    {
+      "sentence_id": "front-desk:P001-S01",
+      "assessment": "Metadata fragment. Copied tagged NNP rather than participle: suspected parse error; no missing business action can be concluded."
+    },
+    {
+      "sentence_id": "front-desk:P001-S02",
+      "assessment": "Unrepresented request to add information. Source audit catches imperative/only structures; referent it and intended scope unresolved."
+    },
+    {
+      "sentence_id": "front-desk:P002-S01",
+      "assessment": "When relation retained; otherwise attachment and missed imperative are suspicious. Not a process order inference."
+    },
+    {
+      "sentence_id": "front-desk:P002-S02",
+      "assessment": "Coordination captured with short labels; executor unspecified. No semantic error established."
+    },
+    {
+      "sentence_id": "front-desk:P002-S03",
+      "assessment": "Historical example retained incompletely by reader; syntax supplies address/entrance/duplicate context, not identity resolution."
+    },
+    {
+      "sentence_id": "front-desk:P002-S04",
+      "assessment": "Modal and when-clause present. Grammatical subject customer need not support claims beyond this clause."
+    },
+    {
+      "sentence_id": "front-desk:P003-S01",
+      "assessment": "Wish plus until/passive checked; unmatched active reader label not automatically recovered."
+    },
+    {
+      "sentence_id": "front-desk:P003-S02",
+      "assessment": "Lower-option label lacks preceding availability context at candidate level; audit finds uncovered structure."
+    },
+    {
+      "sentence_id": "front-desk:P003-S03",
+      "assessment": "No reader label linked. If clause found, but same/it resolution remains outside grammar."
+    },
+    {
+      "sentence_id": "front-desk:P003-S04",
+      "assessment": "No reader label linked; needs-to-see obligation-like language flagged, force/authority not determined."
+    },
+    {
+      "sentence_id": "front-desk:P003-S05",
+      "assessment": "Avoid-xcomp and only provide useful review context; exact scope requires human reading."
+    },
+    {
+      "sentence_id": "front-desk:P004-S01",
+      "assessment": "Descriptive date definition, not event command; would-like embedding matters."
+    },
+    {
+      "sentence_id": "front-desk:P004-S02",
+      "assessment": "Estimate and passive done: grammatical structure is tentative on nonstandard network think wording."
+    },
+    {
+      "sentence_id": "front-desk:P004-S03",
+      "assessment": "Once-clause retained. agreed token does not warrant creating another event."
+    },
+    {
+      "sentence_id": "front-desk:P004-S04",
+      "assessment": "Existential promised-time state and concessive even though retained; not a business precondition."
+    },
+    {
+      "sentence_id": "front-desk:P005-S01",
+      "assessment": "Unlinked write reason command; source audit flags moving/time structure."
+    },
+    {
+      "sentence_id": "front-desk:P005-S02",
+      "assessment": "Quoted label plus negative reporting statement: source audit catches structure, but no recovered reader reschedule link."
+    },
+    {
+      "sentence_id": "front-desk:P005-S03",
+      "assessment": "Visible is result-state; who-opens relative is contextual, not executor of keep."
+    },
+    {
+      "sentence_id": "front-desk:P006-S01",
+      "assessment": "Once and sorted passive precede pass; no actor assigned from passive subject."
+    },
+    {
+      "sentence_id": "front-desk:P006-S02",
+      "assessment": "Can mean alternatives: parser retains grammatical modality, not causal diagnosis."
+    },
+    {
+      "sentence_id": "front-desk:P006-S03",
+      "assessment": "If and before clauses retained, pronouns still unresolved."
+    },
+    {
+      "sentence_id": "front-desk:P007-S01",
+      "assessment": "Historical have-been-marking practice; grammar does not establish policy status."
+    },
+    {
+      "sentence_id": "front-desk:P007-S02",
+      "assessment": "Conditional coordination partially captured; suspicious follow-up VB analysis and incomplete condition propagation."
+    },
+    {
+      "sentence_id": "front-desk:P007-S03",
+      "assessment": "No saved label: source audit flags negative imperative. these remains unresolved."
+    },
+    {
+      "sentence_id": "front-desk:P007-S04",
+      "assessment": "Parallel claims, not updated, because and report nesting retained; screen VBP is suspicious. Layered subjects do not establish author or approval."
+    },
+    {
+      "sentence_id": "front-desk:P008-S01",
+      "assessment": "Copular state exists despite nominal reader label; no missing-event assumption."
+    },
+    {
+      "sentence_id": "front-desk:P008-S02",
+      "assessment": "Unlinked needs-to-reach statement flagged. about phrase groups several objects; no semantic completeness proof."
+    },
+    {
+      "sentence_id": "front-desk:P008-S03",
+      "assessment": "Can stay describes permission/possibility, not an action by desk notes. Modality warning useful."
+    }
+  ]
+}

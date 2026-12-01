@@ -1,0 +1,10 @@
+{
+  "source_sentences": 28,
+  "source_parse_errors": 0,
+  "reader_lines": 27,
+  "mapped_lines": 22,
+  "no_proposal_markers": 2,
+  "unmapped_lines": 3,
+  "source_sentences_with_audit_flags": 15,
+  "llm_calls": 0
+}
