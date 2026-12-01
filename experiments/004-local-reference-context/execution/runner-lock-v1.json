@@ -1,0 +1,22 @@
+{
+  "version": "004-runner-v1",
+  "protocol_commit": "3d6207c61829dd0f1d045a946d5bab865af6b631",
+  "files": [
+    {
+      "path": "run_pilot.py",
+      "sha256": "74db4753aead4b70fd0b2b2c65e11045221c0e004794904d8141ffc2a47d7939"
+    },
+    {
+      "path": "test_runner.py",
+      "sha256": "be931f958980a4cb569c68611b054144b59bcf586b056f9183028cf2e5106702"
+    },
+    {
+      "path": "execution/.gitattributes",
+      "sha256": "3e3ee4d0fb17f9b1dea3db81a05f767bb96bf9a9b43e8ebf7793198f10f58a69"
+    },
+    {
+      "path": "execution/RUNNER-v1.md",
+      "sha256": "4f3f8a78ddb5d0f0a2975aa59cff8777ee2ebdf29f41348b9dfc8544f0edabc6"
+    }
+  ]
+}
