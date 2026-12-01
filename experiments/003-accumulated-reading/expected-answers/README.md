@@ -1,0 +1,1 @@
+No expected answers have been supplied. Future independently adjudicated reference answers belong here, never in requests or retrieval inputs. Blank source-first forms are in ../manual/. Examples demonstrate experimental construction, not semantic correctness.

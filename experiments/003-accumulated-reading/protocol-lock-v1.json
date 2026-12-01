@@ -1,0 +1,170 @@
+{
+  "version": "003-reading-v1",
+  "state": "prepared_not_run",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "c8f3730b4d13cf64edd293f1e7a4f3e23f25c8ede1b083853ae8620fcba9a35a"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b"
+    },
+    {
+      "path": "INVESTIGATOR_NOTES.md",
+      "sha256": "414535f8973a766e1f45ee08b7d433035ac1c36baf3148654141639ba6d640c3"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "21e2cbe94ed2b7d01a39c54716fa4818614f4a6c8529081bb63a99474306e40b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5f3296e2e859202aeb2597c62fca023c0f9571696275c34e82905226e4a9225f"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "c9f9ed5af020cd81054978992016e80ec29f9e6a75534fac0fcb61de230d699b"
+    },
+    {
+      "path": "examples.md",
+      "sha256": "676f1bc42f51c9c38833a385574272689888843b064908de984858fbc76a3fb1"
+    },
+    {
+      "path": "expected-answers/README.md",
+      "sha256": "a5bfea326396007d8e978d6f09fa56ac58a4f56c24fccd3ee74692301dae396b"
+    },
+    {
+      "path": "manual/comparison.json",
+      "sha256": "449760a1fc9b1ec299682e0f6ded17e76124c6873305849575eccd7a9c5a2924"
+    },
+    {
+      "path": "manual/source-annotation.json",
+      "sha256": "c420c7ce2fa80ad5dc7f90fcf894e53ee7599dfdabf1ad34ca2f608eb8cd58c4"
+    },
+    {
+      "path": "prepare.py",
+      "sha256": "68d12e2248691c91dd655142b8ebe17af5df7e97fa313d8e3ee3e46050dee992"
+    },
+    {
+      "path": "prepared/context-T01.json",
+      "sha256": "74b8557f6604d621a6d6bb27ff18b3a7c813a0b06b6331a6bef1ccb1fb4f5509"
+    },
+    {
+      "path": "prepared/context-T02.json",
+      "sha256": "f9fdeb52a5daae3e8a08790f129baf35c038ac84dc135df563ac6a73a21cc158"
+    },
+    {
+      "path": "prepared/memory.json",
+      "sha256": "7ea9cb891ddd487f218ebbdcde022993ec9c1cf1ca3a06169d174c81b4ae79a6"
+    },
+    {
+      "path": "prepared/source-metadata.json",
+      "sha256": "3bfaac66e0a2027e05a8286aeb89b5109b6ed0859eeb73462088fe4a269d5c62"
+    },
+    {
+      "path": "prepared/targets.json",
+      "sha256": "eb3d54d18a8f4cd0dfc77b7173ba36dcf4a748ab98f09d2ce9deb823595446d8"
+    },
+    {
+      "path": "preservation-manifest.json",
+      "sha256": "fa7bce70dc0ea2e063d805cf5357f942639685f4b867aedd6ec316c57aaeaaca"
+    },
+    {
+      "path": "protocol/instruction-v1.txt",
+      "sha256": "174c22293a7a725fbd3848ea6cba3abcf86ea4a39414dca405532d8d0a8148a9"
+    },
+    {
+      "path": "protocol/memory.schema.json",
+      "sha256": "ea7afa470b61466c138c18ba2e3ebdcae72941a663ba69075227b0800fc12911"
+    },
+    {
+      "path": "protocol/reading.schema.json",
+      "sha256": "2241189639e00c25c6ecedef46896d65c18cd4f0d46f9a280ad8c9029029abf2"
+    },
+    {
+      "path": "protocol/selection-v1.json",
+      "sha256": "76070db6c4439388597f20d9b74b1154f46b20322279d32fbff0b5b68b146167"
+    },
+    {
+      "path": "protocol/settings-v1.json",
+      "sha256": "82f4b26f57a323125ad8ec679f01c29d406b7b4812c57619b12a8b11faa70f8a"
+    },
+    {
+      "path": "protocol/stopwords-v1.txt",
+      "sha256": "1224abbc5a0ed146f938a2340af7018487d89097a3ea302e92d79beb95f462c8"
+    },
+    {
+      "path": "requests/A/T01.json",
+      "sha256": "35c020997f6bbbb744aa3b2782d0d6386218f005d3fc1e4262c7c2997dd1655b"
+    },
+    {
+      "path": "requests/A/T02.json",
+      "sha256": "cb3755c81dc03e1a577ed1343b8316fa8b389a7c810da67d6c6ac26f73db27f9"
+    },
+    {
+      "path": "requests/B/T01.json",
+      "sha256": "35c020997f6bbbb744aa3b2782d0d6386218f005d3fc1e4262c7c2997dd1655b"
+    },
+    {
+      "path": "requests/B/T02.json",
+      "sha256": "cb3755c81dc03e1a577ed1343b8316fa8b389a7c810da67d6c6ac26f73db27f9"
+    },
+    {
+      "path": "requests/C/T01.json",
+      "sha256": "3ea4197de7dbf4d1de1695b9d2c35adc0d7c4406131df312bf0ed87f85ce7e43"
+    },
+    {
+      "path": "requests/C/T02.json",
+      "sha256": "6bde1543541d2afd6477f1ef7219b363a7569e30443dab724dbe077401707819"
+    },
+    {
+      "path": "source/corpus/checking-the-first-connections.md",
+      "sha256": "970308531ddd18f8a6c127fb99aa797ead64c1dc6eb4bd38cda5badf54942f28"
+    },
+    {
+      "path": "source/corpus/close-on-connection.md",
+      "sha256": "a496bf5aad89245824235cd8a36bde1a1bca5146468c36dc30e4a892f1b5175e"
+    },
+    {
+      "path": "source/corpus/connection-catch-up.md",
+      "sha256": "1a38e86837f84e445362a115d784b284d60f0354089c43326162c2b1e677da26"
+    },
+    {
+      "path": "source/corpus/evening-shift.md",
+      "sha256": "8a88738a0f8dff3744be836f86845ffc26377893d9bf36671b25e5ae17de6fb5"
+    },
+    {
+      "path": "source/corpus/first-invoice.md",
+      "sha256": "ff72a3012137dffa49d3cf6fcd65bf1168fd0f8f2ef08bdc46e81c1b42f87f4f"
+    },
+    {
+      "path": "source/corpus/front-desk.md",
+      "sha256": "e26acb6625edab2b68dc6364a3055d4995223831b1718cbc586fdf0aeff3b367"
+    },
+    {
+      "path": "source/corpus/internet-at-home.md",
+      "sha256": "a8581d29cc20d5485b5484e01e4b9d56f8f4f14a6f319d142901a60118564069"
+    },
+    {
+      "path": "source/corpus/network-handover.md",
+      "sha256": "2d3ccd957cbdda3398b41d6ab9ab63fef25e9f3b991b957742de37eb756d689f"
+    },
+    {
+      "path": "source/corpus/starting-service.md",
+      "sha256": "b73ac856d784622a0daaf6c77e0351ebca80585878c9566a6d781540b2ea30b4"
+    },
+    {
+      "path": "source/documentation.json",
+      "sha256": "051e718a81adca365f352102d09d91b315e74eea882ff6c8da43e1e2fb5f8d19"
+    },
+    {
+      "path": "source/manifest.json",
+      "sha256": "865ec5233b485009f715957b160048705f75f6ec363a20181b23557751e19233"
+    },
+    {
+      "path": "test_prepare.py",
+      "sha256": "04d5cdc9c5aeda1bd8070ed5da3295b2e929ff363f775234e873d32c09aeb2b2"
+    }
+  ]
+}

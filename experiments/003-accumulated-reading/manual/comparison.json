@@ -1,0 +1,68 @@
+{
+  "allowed_labels": [
+    "error_corrected",
+    "error_persisted",
+    "correct_parse_degraded",
+    "justified_uncertainty_preserved",
+    "unsupported_inference_introduced",
+    "stable_correct",
+    "evidence_supported_resolution",
+    "unassessable"
+  ],
+  "comparisons": [
+    {
+      "target_id": "T01",
+      "pair": "A->B",
+      "aligned_units": [],
+      "unmatched_units": [],
+      "labels": [],
+      "rationale": null,
+      "annotator": null
+    },
+    {
+      "target_id": "T01",
+      "pair": "A->C",
+      "aligned_units": [],
+      "unmatched_units": [],
+      "labels": [],
+      "rationale": null,
+      "annotator": null
+    },
+    {
+      "target_id": "T01",
+      "pair": "B->C",
+      "aligned_units": [],
+      "unmatched_units": [],
+      "labels": [],
+      "rationale": null,
+      "annotator": null
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->B",
+      "aligned_units": [],
+      "unmatched_units": [],
+      "labels": [],
+      "rationale": null,
+      "annotator": null
+    },
+    {
+      "target_id": "T02",
+      "pair": "A->C",
+      "aligned_units": [],
+      "unmatched_units": [],
+      "labels": [],
+      "rationale": null,
+      "annotator": null
+    },
+    {
+      "target_id": "T02",
+      "pair": "B->C",
+      "aligned_units": [],
+      "unmatched_units": [],
+      "labels": [],
+      "rationale": null,
+      "annotator": null
+    }
+  ]
+}

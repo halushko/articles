@@ -1,0 +1,68 @@
+{
+  "title": "Лінія — working documents",
+  "documents": [
+    {
+      "id": "internet-at-home",
+      "title": "Internet at home",
+      "kind": "Customer website copy",
+      "language": "en",
+      "path": "corpus/internet-at-home.md"
+    },
+    {
+      "id": "starting-service",
+      "title": "Starting service with Лінія",
+      "kind": "Service conditions · agreed",
+      "language": "en",
+      "path": "corpus/starting-service.md"
+    },
+    {
+      "id": "front-desk",
+      "title": "Front desk — things to remember",
+      "kind": "Pilot desk sheet",
+      "language": "en",
+      "path": "corpus/front-desk.md"
+    },
+    {
+      "id": "network-handover",
+      "title": "Addresses, ports and static addresses",
+      "kind": "Network handover",
+      "language": "en",
+      "path": "corpus/network-handover.md"
+    },
+    {
+      "id": "first-invoice",
+      "title": "First invoice / a couple of points",
+      "kind": "Finance correspondence",
+      "language": "en",
+      "path": "corpus/first-invoice.md"
+    },
+    {
+      "id": "connection-catch-up",
+      "title": "Connection catch-up",
+      "kind": "Unreviewed call notes",
+      "language": "en",
+      "path": "corpus/connection-catch-up.md"
+    },
+    {
+      "id": "close-on-connection",
+      "title": "LINEA-17 — close the request",
+      "kind": "Proposed story",
+      "language": "en",
+      "path": "corpus/close-on-connection.md"
+    },
+    {
+      "id": "checking-the-first-connections",
+      "title": "Checking the first connections",
+      "kind": "QA notebook",
+      "language": "en",
+      "path": "corpus/checking-the-first-connections.md"
+    },
+    {
+      "id": "evening-shift",
+      "title": "Зміна, вечір",
+      "kind": "Shift message",
+      "language": "uk",
+      "path": "corpus/evening-shift.md"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+Read only the supplied source fragments and return JSON using the schema.
+Extract claims about TARGET, using LOCAL_CONTEXT and ADDITIONAL_SOURCES only
+as evidence for interpreting that target. These labels and source identifiers
+are not part of the original text. Do not extract unrelated context-only claims.
+
+Keep the participant, action, object, condition, result, negation and modality
+separate. Missing information remains null. Interpretations are hypotheses until
+supported by cited original text. Do not turn a document label, date, speaker
+or audience into an actor unless the source establishes that role.
+
+Resolve a reference only when the supplied fragments support that resolution.
+Otherwise preserve alternatives or an open question. When sources appear to
+conflict, preserve the competing readings with evidence. A later date or
+positive wording does not automatically approve or supersede a rule.
+Document kind describes provenance; it does not determine the status of every
+embedded statement. Reader interpretations are distinct from literal excerpts.
+
+Each claim needs exact evidence from TARGET. Context may additionally support
+a condition or reference resolution. Cite source_id and an exact contiguous
+quote, preserving all characters, whitespace, line breaks and punctuation.
+Do not merge nonadjacent phrases or rewrite a quotation. A confident assertion
+or repeated reading is not independent evidence of truth.
+
+Do not use external knowledge or remembered product behavior. No claim is
+required when the target supports none. Empty claims and unresolved questions
+are valid. Do not add a confidence probability or a process graph.
+Return JSON only. The JSON schema follows.

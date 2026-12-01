@@ -1,0 +1,47 @@
+{
+  "max_context_records": 2,
+  "max_context_utf8_bytes": 1800,
+  "max_input_utf8_bytes": 6000,
+  "minimum_shared_terms": 2,
+  "distinct_other_documents": true,
+  "score": "sum(log(1+(N-df+0.5)/(df+0.5)) for distinct shared terms) / sqrt(candidate_term_count)",
+  "tie_break": [
+    "source path ascending",
+    "source start_char ascending",
+    "record ID ascending"
+  ],
+  "query": "target text + fixed local context only; no model output, manual annotation or expected answer",
+  "memory": "one literal sentence per source record, no generated interpretation",
+  "no_context_policy": "retain empty packet and reason; do not relax threshold or request another model call",
+  "pilot_targets": [
+    {
+      "id": "T01",
+      "document_id": "front-desk",
+      "sentence_starts_with": "For the end-of-shift list",
+      "local_context": "containing paragraph"
+    },
+    {
+      "id": "T02",
+      "document_id": "connection-catch-up",
+      "sentence_starts_with": "Sales: Okay, let's take that forward.",
+      "local_context": "preceding paragraph plus containing paragraph"
+    }
+  ],
+  "order": [
+    "A/T01",
+    "A/T02",
+    "B/T01",
+    "C/T01",
+    "B/T02",
+    "C/T02"
+  ],
+  "passes": 2,
+  "max_requests": 6,
+  "max_request_wall_seconds": 180,
+  "max_pilot_wall_seconds": 1200,
+  "max_generated_tokens_total": 9216,
+  "max_prompt_tokens_conservative": 37536,
+  "max_total_tokens_conservative": 46752,
+  "chat_template_reserve_tokens_per_request": 256,
+  "notes": "Prompt bound uses UTF-8 byte count as a conservative byte-BPE proxy plus a template reserve. Actual token counts require runtime measurement; no measured token budget is claimed."
+}

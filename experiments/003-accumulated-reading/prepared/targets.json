@@ -1,0 +1,54 @@
+[
+  {
+    "id": "T01",
+    "document_id": "front-desk",
+    "source_id": "front-desk:P007-S01",
+    "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works.",
+    "span": {
+      "char_start": 1529,
+      "char_end": 1626,
+      "byte_start": 1531,
+      "byte_end": 1628,
+      "line_start": 29,
+      "line_end": 30
+    },
+    "local_context": {
+      "source_id": "T01:local",
+      "text": "For the end-of-shift list we have been marking the application connected when\nthe internet works. If the static address is still with network, put the follow-up\nin the comment and pass it to the next shift. Please don't lose these in the pile\nof new applications. The new terms use \"all services\" for completion; I have not\nupdated this bit of the sheet yet because the team still asks which screen they\nare supposed to close.",
+      "span": {
+        "char_start": 1529,
+        "char_end": 1955,
+        "byte_start": 1531,
+        "byte_end": 1957,
+        "line_start": 29,
+        "line_end": 34
+      }
+    }
+  },
+  {
+    "id": "T02",
+    "document_id": "connection-catch-up",
+    "source_id": "connection-catch-up:P010-S01",
+    "text": "Sales: Okay, let's take that forward.",
+    "span": {
+      "char_start": 1421,
+      "char_end": 1458,
+      "byte_start": 1421,
+      "byte_end": 1458,
+      "line_start": 31,
+      "line_end": 31
+    },
+    "local_context": {
+      "source_id": "T02:local",
+      "text": "Operations: I'll put the automatic close into a card. Date should be the actual\nconnection date, not whenever someone remembered to press the button.\n\nSales: Okay, let's take that forward.",
+      "span": {
+        "char_start": 1270,
+        "char_end": 1458,
+        "byte_start": 1270,
+        "byte_end": 1458,
+        "line_start": 28,
+        "line_end": 31
+      }
+    }
+  }
+]

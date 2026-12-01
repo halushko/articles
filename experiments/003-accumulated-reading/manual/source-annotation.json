@@ -1,0 +1,105 @@
+{
+  "instruction": "Complete from original sources before viewing model answers where feasible; null means not annotated.",
+  "targets": [
+    {
+      "target_id": "T01",
+      "annotator": null,
+      "source_scope": null,
+      "dimensions": {
+        "participant": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "action": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "condition": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "negation": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "modality": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "reference_resolution": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "evidence_sufficiency": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        }
+      },
+      "adjudication": null
+    },
+    {
+      "target_id": "T02",
+      "annotator": null,
+      "source_scope": null,
+      "dimensions": {
+        "participant": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "action": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "condition": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "negation": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "modality": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "reference_resolution": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        },
+        "evidence_sufficiency": {
+          "value": null,
+          "evidence": [],
+          "alternatives": [],
+          "unresolved": []
+        }
+      },
+      "adjudication": null
+    }
+  ]
+}

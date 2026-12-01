@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "term_or_object": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "surface_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "canonical_entity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "surface_terms",
+        "canonical_entity"
+      ]
+    },
+    "literal_statement": {
+      "type": "string"
+    },
+    "quote": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object"
+    },
+    "status": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document_kind": {
+          "type": "string"
+        },
+        "utterance_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "literal_record_state": {
+          "type": "string",
+          "enum": [
+            "unreviewed_source_excerpt"
+          ]
+        }
+      },
+      "required": [
+        "document_kind",
+        "utterance_type",
+        "decision_status",
+        "literal_record_state"
+      ]
+    },
+    "reader_interpretation": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "If populated later, must be labelled hypothesis, retain provenance and remain separate from literal text."
+    },
+    "unresolved_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "mention": {
+            "type": "string"
+          },
+          "span": {
+            "type": "object"
+          },
+          "resolution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "mention",
+          "span",
+          "resolution"
+        ]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "term_or_object",
+    "literal_statement",
+    "quote",
+    "source",
+    "status",
+    "reader_interpretation",
+    "unresolved_links"
+  ]
+}
